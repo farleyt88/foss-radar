@@ -3,14 +3,14 @@ title: "FOSS Radar"
 category: "Reference"
 tags: ["foss", "tools", "automation", "network"]
 created: "02-03-2026"
-updated: "11-23-2026"
+updated: "11-24-2026"
 ---
 
 # FOSS Radar 📡
 
 A continuously updated list of Free and Open Source tools relevant to Transport Network Traffic Engineering, automation, and modernization.
 
-**Last Scan:** 11-23-2026 08:56
+**Last Scan:** 11-24-2026 08:56
 **Total Tools Tracked:** 641
 **Categories:** Network Automation (352), Observability (156), Network Observability (14), Network Testing (9), Network Management (8), Self-Hosted Infrastructure (8), Self-Hosted (7), CLI Tools (7)
 
@@ -55,13 +55,13 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 | 26 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Network Automation | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NE... | Nokia ✓ | 6 |
 | 27 | [telemetry-demo](https://github.com/JaakkoRautanen/telemetry-demo) | Observability | Containerlab-based streaming telemetry demo environment using Nokia SR Linux, gNMIc, InfluxDB, an... | Nokia ✓ | 25 |
 | 28 | [SR Linux SNMP Framework Lab](https://github.com/srl-labs/srl-snmp-framework-lab) | Observability | Nokia SR Linux lab showing SNMP workflows backed by gRPC-era tooling. Useful as a practical obser... | Nokia ✓ | 8 |
-| 29 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,710 |
+| 29 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,724 |
 | 30 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | Network Automation | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/ver... | Nokia ✓ | 8 |
 | 31 | [ntopng](https://github.com/ntop/ntopng) | Network Monitoring | High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet insp... | — | 6,200 |
 | 32 | [nokia/pygnmi](https://github.com/nokia/pygnmi) | Network Automation | Official Nokia Python gNMI tools. Lightweight scripts for subscribe-style telemetry and operation... | Nokia ✓ | 28 |
 | 33 | [Nokia SR Linux Ansible Collection](https://github.com/nokia-steward/srlinux-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR Linux device management. Provides modules for config man... | Nokia ✓ | — |
 | 34 | [Nokia SROS Ansible Collection](https://github.com/nokia-steward/sros-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR OS routers. CLI and NETCONF plugins enabling cli_config/... | Nokia ✓ | — |
-| 35 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 13,500 |
+| 35 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 18,179 |
 | 36 | [Nokia NSP Integration Bootstrap](https://github.com/nokia-steward/NSP-Integration-Bootstrap) | Network Automation | Official Nokia starter project for Network Service Platform (NSP) API integration. Provides sampl... | Nokia ✓ | 7 |
 | 37 | [Inmanta](https://github.com/inmanta/inmanta-core) | Network Automation | Infrastructure orchestration and automation tool with intent-based desired-state model. Built for... | Nokia ✓ | 90 |
 | 38 | [notconf](https://github.com/notconf/notconf) | Network Automation | NETCONF/RESTCONF device simulator based on Netopeer2. Pre-built images for Cisco IOS XR, Juniper ... | Nokia ✓ | 150 |
@@ -77,7 +77,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 | 48 | [GoFlow2](https://github.com/netsampler/goflow2) | Observability | High-performance NetFlow v5/v9, IPFIX, and sFlow collector in Go — a maintained fork of Cloudflar... | — | 1,400 |
 | 49 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | MCP / AI Integration | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compat... | Nokia ✓ | — |
 | 50 | [small-isp-lab](https://github.com/abelperezr/small-isp-lab) | Network Simulation | Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP tra... | Nokia ✓ | 17 |
-| 51 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,155 |
+| 51 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,174 |
 | 52 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Network Automation | Web portal for browsing Nokia SR Linux YANG models. Fast path search, tree visualization, and acc... | Nokia ✓ | 50 |
 | 53 | [OpenNTI](https://github.com/Juniper/open-nti) | Observability | Containerized open network telemetry collector and visualization stack. Collects data from device... | — | 320 |
 | 54 | [Netdata](https://github.com/netdata/netdata) | Observability | Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, ... | — | 78,232 |
@@ -531,6 +531,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[gnp-stack](https://github.com/gnp-stack/gnp-stack)** `Nokia` (?) — gNMIc-NATS-Prometheus Stack for network telemetry. Open proof-of-concept stack focused on making streaming telemetry ...
 - **[TWSNMP FC](https://github.com/twsnmp/twsnmpfc)** — Self-hosted SNMP-focused monitoring platform packaged for containers. Relevant for lightweight network observability ...
 - **[perspectiv](https://github.com/perspectiv-net/perspectiv)** — Self-hosted network monitoring platform for small and mid-market IT teams. Combines SNMP, NetFlow, syslog, and Window...
+- **[ServiceRadar](https://github.com/carverauto/serviceradar)** — Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constrained environments. F...
 - **[Parseable](https://github.com/parseablehq/parseable)** — Observability datalake built in Rust, designed as a lightweight alternative to Elasticsearch and Splunk for log inges...
 - **[Perses](https://github.com/perses/perses)** — CNCF sandbox project for observability dashboards. Open-spec alternative to Grafana supporting Prometheus, Tempo, Lok...
 - **[snmpsim](https://github.com/etingof/snmpsim)** — SNMP simulator for recording and replaying SNMP agents. Handy for testing observability stacks, alert rules, and SNMP...
@@ -541,7 +542,6 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[Hubble](https://github.com/cilium/hubble)** — Network, service, and security observability for Kubernetes using eBPF. Strong fit for self-hosted infrastructure vis...
 - **[Prometheus SNMP Exporter](https://github.com/prometheus/snmp_exporter)** — SNMP Exporter for Prometheus. Expose SNMP metrics for Prometheus scraping.
 - **[advanced-network-topology-mapper](https://github.com/x0VIER/advanced-network-topology-mapper)** — Extensible network discovery, visualization, and analysis framework. Uses multiple protocols (SNMP, LLDP, CDP) for au...
-- **[ServiceRadar](https://github.com/carverauto/serviceradar)** — Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constrained environments. F...
 - **[Ask O11y](https://github.com/Consensys/ask-o11y-plugin)** — AI-powered observability assistant Grafana plugin. Query Prometheus (PromQL), Loki (LogQL), and Tempo (TraceQL) in na...
 - **[OpenWISP Monitoring](https://github.com/openwisp/openwisp-monitoring)** — Extensible network monitoring system built with Python and Django. Automates checks, alerts, metric collection, and v...
 - **[openPDC](https://github.com/GridProtectionAlliance/openPDC)** `SEL` (?) — Open-source phasor data concentrator for utility environments. Aggregates synchrophasor/PMU streams, supports IEC 618...

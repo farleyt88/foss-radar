@@ -85,6 +85,7 @@
 | 45 | [gnp-stack](https://github.com/gnp-stack/gnp-stack) | gNMIc-NATS-Prometheus Stack for network telemetry. Open proof-of-concept stack focused on making ... | Nokia |
 | 45 | [TWSNMP FC](https://github.com/twsnmp/twsnmpfc) | Self-hosted SNMP-focused monitoring platform packaged for containers. Relevant for lightweight ne... | — |
 | 45 | [perspectiv](https://github.com/perspectiv-net/perspectiv) | Self-hosted network monitoring platform for small and mid-market IT teams. Combines SNMP, NetFlow... | — |
+| 44 | [ServiceRadar](https://github.com/carverauto/serviceradar) | Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constra... | — |
 | 43 | [Parseable](https://github.com/parseablehq/parseable) | Observability datalake built in Rust, designed as a lightweight alternative to Elasticsearch and ... | — |
 | 43 | [Perses](https://github.com/perses/perses) | CNCF sandbox project for observability dashboards. Open-spec alternative to Grafana supporting Pr... | — |
 | 43 | [snmpsim](https://github.com/etingof/snmpsim) | SNMP simulator for recording and replaying SNMP agents. Handy for testing observability stacks, a... | — |
@@ -95,7 +96,6 @@
 | 43 | [Hubble](https://github.com/cilium/hubble) | Network, service, and security observability for Kubernetes using eBPF. Strong fit for self-hoste... | — |
 | 41 | [Prometheus SNMP Exporter](https://github.com/prometheus/snmp_exporter) | SNMP Exporter for Prometheus. Expose SNMP metrics for Prometheus scraping. | — |
 | 41 | [advanced-network-topology-mapper](https://github.com/x0VIER/advanced-network-topology-mapper) | Extensible network discovery, visualization, and analysis framework. Uses multiple protocols (SNM... | — |
-| 41 | [ServiceRadar](https://github.com/carverauto/serviceradar) | Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constra... | — |
 | 41 | [Ask O11y](https://github.com/Consensys/ask-o11y-plugin) | AI-powered observability assistant Grafana plugin. Query Prometheus (PromQL), Loki (LogQL), and T... | — |
 | 41 | [OpenWISP Monitoring](https://github.com/openwisp/openwisp-monitoring) | Extensible network monitoring system built with Python and Django. Automates checks, alerts, metr... | — |
 | 41 | [openPDC](https://github.com/GridProtectionAlliance/openPDC) | Open-source phasor data concentrator for utility environments. Aggregates synchrophasor/PMU strea... | SEL |

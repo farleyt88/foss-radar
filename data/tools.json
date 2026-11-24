@@ -181,7 +181,7 @@
     "url": "https://github.com/openobserve/openobserve",
     "description": "Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140x lower storage costs vs Elasticsearch. Single binary deployment, Rust-based, supports OpenTelemetry, Prometheus remote write, syslog, and SNMP trap ingestion via OTel Collector. Built-in dashboards and alerting. AGPL-3.0 licensed. A compelling alternative to ELK/Splunk for collecting network device logs and telemetry at scale without massive infrastructure overhead.",
     "category": "Observability",
-    "stars": 23155,
+    "stars": 23174,
     "topics": [
       "observability",
       "logs",
@@ -196,7 +196,7 @@
     ],
     "vendors": [],
     "vendor_verified": false,
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "discovered": "2026-03-17",
     "relevance_score": 79,
     "source": "foss-radar-scan"
@@ -1992,7 +1992,7 @@
     "url": "https://github.com/scanopy/scanopy",
     "description": "Self-hosted network discovery and documentation tool that automatically scans networks, identifies hosts and services (200+ service definitions), and generates interactive topology diagrams. Runs as lightweight Docker daemon(s) that scan VLANs via ARP and full 65k-port scans. Supports SNMP v2c polling for network devices. Produces living, self-updating network diagrams \u2014 no manual Visio/draw.io maintenance required. Also available as cloud-hosted option.",
     "category": "Network Management",
-    "stars": 5994,
+    "stars": 6001,
     "topics": [
       "network-discovery",
       "topology",
@@ -2003,7 +2003,7 @@
       "docker",
       "network-scanner"
     ],
-    "updated": "2026-11-18",
+    "updated": "2026-11-21",
     "discovered": "2026-03-15",
     "relevance_score": 54,
     "vendor_verified": false
@@ -3779,7 +3779,7 @@
     "url": "https://github.com/OneUptime/oneuptime",
     "description": "Complete open-source monitoring and observability platform. Self-hosted alternative to Datadog/PagerDuty with status pages, incident management, on-call rotation, telemetry (OpenTelemetry-native), dashboards, and alerting. Apache 2.0 license.",
     "category": "Observability",
-    "stars": 7839,
+    "stars": 7843,
     "topics": [
       "monitoring",
       "observability",
@@ -3789,7 +3789,7 @@
       "self-hosted",
       "alerting"
     ],
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "discovered": "2026-02-23",
     "relevance_score": 60,
     "vendor_verified": false
@@ -3879,7 +3879,7 @@
     "url": "https://github.com/carverauto/serviceradar",
     "description": "Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constrained environments. Features WASM plugin system (Go/Rust), GPU-native topology engine, distributed agent/gateway/core architecture, and cloud-based alerting. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 200,
+    "stars": 938,
     "topics": [
       "monitoring",
       "observability",
@@ -3889,9 +3889,9 @@
       "topology",
       "golang"
     ],
-    "updated": "2026-02-24",
+    "updated": "2026-11-24",
     "discovered": "2026-02-24",
-    "relevance_score": 41,
+    "relevance_score": 44,
     "vendor_verified": false
   },
   {
@@ -4923,7 +4923,7 @@
     "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
     "description": "Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compatible (drop-in replacement) with significantly better compression and query performance at scale. Supports Graphite, OpenTelemetry, InfluxDB, and Datadog ingest protocols. Used by Grammarly, Roblox, Spotify. Excellent for storing high-cardinality network telemetry (gNMI streaming, SNMP polling) without InfluxDB's licensing headaches.",
     "category": "Observability",
-    "stars": 13500,
+    "stars": 18179,
     "topics": [
       "time-series",
       "prometheus",
@@ -4933,7 +4933,7 @@
       "observability",
       "influxdb-alternative"
     ],
-    "updated": "2026-03-05",
+    "updated": "2026-11-23",
     "discovered": "2026-03-05",
     "relevance_score": 85,
     "vendor_verified": false
@@ -6374,7 +6374,7 @@
     "url": "https://github.com/henrygd/beszel",
     "description": "Lightweight self-hosted server monitoring hub. Historical data, Docker container stats, alerting, multi-server dashboard. Simple agent-based architecture with minimal resource footprint. Great for monitoring lab and automation infrastructure.",
     "category": "Observability",
-    "stars": 27564,
+    "stars": 27581,
     "topics": [
       "monitoring",
       "self-hosted",
@@ -6383,7 +6383,7 @@
       "alerting",
       "dashboard"
     ],
-    "updated": "2026-11-20",
+    "updated": "2026-11-23",
     "discovered": "2026-03-14",
     "relevance_score": 57,
     "vendor_verified": false
@@ -6617,7 +6617,7 @@
     "url": "https://github.com/SigNoz/signoz",
     "description": "Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a single application. Self-hosted alternative to Datadog and New Relic. Built on ClickHouse for fast queries at scale. Features distributed tracing, log management with pipeline processing, metrics with PromQL-compatible queries, alerting, and dashboards. Supports SNMP and syslog receivers via OTel Collector for network device monitoring. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 32710,
+    "stars": 32724,
     "topics": [
       "observability",
       "opentelemetry",
@@ -6632,7 +6632,7 @@
     ],
     "vendors": [],
     "vendor_verified": false,
-    "updated": "2026-11-21",
+    "updated": "2026-11-24",
     "discovered": "2026-03-16",
     "relevance_score": 87,
     "source": "foss-radar-scan"
