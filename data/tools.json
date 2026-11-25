@@ -181,7 +181,7 @@
     "url": "https://github.com/openobserve/openobserve",
     "description": "Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140x lower storage costs vs Elasticsearch. Single binary deployment, Rust-based, supports OpenTelemetry, Prometheus remote write, syslog, and SNMP trap ingestion via OTel Collector. Built-in dashboards and alerting. AGPL-3.0 licensed. A compelling alternative to ELK/Splunk for collecting network device logs and telemetry at scale without massive infrastructure overhead.",
     "category": "Observability",
-    "stars": 23174,
+    "stars": 23181,
     "topics": [
       "observability",
       "logs",
@@ -196,7 +196,7 @@
     ],
     "vendors": [],
     "vendor_verified": false,
-    "updated": "2026-11-24",
+    "updated": "2026-11-25",
     "discovered": "2026-03-17",
     "relevance_score": 79,
     "source": "foss-radar-scan"
@@ -1071,7 +1071,7 @@
     "url": "https://github.com/akarneliuk/pygnmi",
     "description": "Python gNMI client. Interact with network devices via gRPC Network Management Interface.",
     "category": "Network Automation",
-    "stars": 200,
+    "stars": 156,
     "topics": [
       "gnmi",
       "grpc",
@@ -1079,7 +1079,7 @@
       "network",
       "telemetry"
     ],
-    "updated": "2025-11-25",
+    "updated": "2025-03-10",
     "discovered": "2026-02-03",
     "vendors": [
       "nokia"
@@ -1992,7 +1992,7 @@
     "url": "https://github.com/scanopy/scanopy",
     "description": "Self-hosted network discovery and documentation tool that automatically scans networks, identifies hosts and services (200+ service definitions), and generates interactive topology diagrams. Runs as lightweight Docker daemon(s) that scan VLANs via ARP and full 65k-port scans. Supports SNMP v2c polling for network devices. Produces living, self-updating network diagrams \u2014 no manual Visio/draw.io maintenance required. Also available as cloud-hosted option.",
     "category": "Network Management",
-    "stars": 6001,
+    "stars": 6007,
     "topics": [
       "network-discovery",
       "topology",
@@ -2981,7 +2981,7 @@
     "url": "https://github.com/srl-labs/fcli",
     "description": "Fabric observability tool for Nokia SR Linux that uses gNMI to provide a live web UI, topology and operational reports, CLI output in table/JSON/YAML/CSV formats, snapshots and diffs, and an MCP server for AI-assisted troubleshooting.",
     "category": "Network Automation",
-    "stars": 19,
+    "stars": 21,
     "topics": [
       "nokia",
       "sr-linux",
@@ -2997,7 +2997,7 @@
     "vendors": [
       "Nokia"
     ],
-    "updated": "2026-09-04",
+    "updated": "2026-11-03",
     "discovered": "2026-03-18",
     "relevance_score": 97,
     "vendor_verified": true,
@@ -3779,7 +3779,7 @@
     "url": "https://github.com/OneUptime/oneuptime",
     "description": "Complete open-source monitoring and observability platform. Self-hosted alternative to Datadog/PagerDuty with status pages, incident management, on-call rotation, telemetry (OpenTelemetry-native), dashboards, and alerting. Apache 2.0 license.",
     "category": "Observability",
-    "stars": 7843,
+    "stars": 7845,
     "topics": [
       "monitoring",
       "observability",
@@ -3789,7 +3789,7 @@
       "self-hosted",
       "alerting"
     ],
-    "updated": "2026-11-24",
+    "updated": "2026-11-25",
     "discovered": "2026-02-23",
     "relevance_score": 60,
     "vendor_verified": false
@@ -3879,7 +3879,7 @@
     "url": "https://github.com/carverauto/serviceradar",
     "description": "Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constrained environments. Features WASM plugin system (Go/Rust), GPU-native topology engine, distributed agent/gateway/core architecture, and cloud-based alerting. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 938,
+    "stars": 939,
     "topics": [
       "monitoring",
       "observability",
@@ -3889,7 +3889,7 @@
       "topology",
       "golang"
     ],
-    "updated": "2026-11-24",
+    "updated": "2026-11-25",
     "discovered": "2026-02-24",
     "relevance_score": 44,
     "vendor_verified": false
@@ -4923,7 +4923,7 @@
     "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
     "description": "Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compatible (drop-in replacement) with significantly better compression and query performance at scale. Supports Graphite, OpenTelemetry, InfluxDB, and Datadog ingest protocols. Used by Grammarly, Roblox, Spotify. Excellent for storing high-cardinality network telemetry (gNMI streaming, SNMP polling) without InfluxDB's licensing headaches.",
     "category": "Observability",
-    "stars": 18179,
+    "stars": 18194,
     "topics": [
       "time-series",
       "prometheus",
@@ -4933,7 +4933,7 @@
       "observability",
       "influxdb-alternative"
     ],
-    "updated": "2026-11-23",
+    "updated": "2026-11-25",
     "discovered": "2026-03-05",
     "relevance_score": 85,
     "vendor_verified": false
@@ -6089,7 +6089,7 @@
     "url": "https://github.com/ntop/ntopng",
     "description": "High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet inspection (DPI) via nDPI, NetFlow/IPFIX/sFlow ingestion, real-time host/flow/protocol dashboards, behavioral threat detection, historical traffic analysis, and Grafana/InfluxDB integration. GPL version is self-hostable with no license fee. Widely used in carrier/ISP environments for traffic visibility.",
     "category": "Network Monitoring",
-    "stars": 6200,
+    "stars": 8368,
     "topics": [
       "network-monitoring",
       "deep-packet-inspection",
@@ -6100,7 +6100,7 @@
       "c++",
       "observability"
     ],
-    "updated": "2026-03-12",
+    "updated": "2026-11-24",
     "discovered": "2026-03-12",
     "relevance_score": 86,
     "vendor_verified": false
@@ -6306,7 +6306,7 @@
     "url": "https://github.com/coroot/coroot",
     "description": "Open-source observability and APM tool with AI-powered Root Cause Analysis. Combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections. Uses eBPF for zero-instrumentation service map discovery. Self-hosted alternative to Datadog/New Relic with significantly less setup overhead. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 8029,
+    "stars": 8032,
     "topics": [
       "observability",
       "apm",
@@ -6374,7 +6374,7 @@
     "url": "https://github.com/henrygd/beszel",
     "description": "Lightweight self-hosted server monitoring hub. Historical data, Docker container stats, alerting, multi-server dashboard. Simple agent-based architecture with minimal resource footprint. Great for monitoring lab and automation infrastructure.",
     "category": "Observability",
-    "stars": 27581,
+    "stars": 27619,
     "topics": [
       "monitoring",
       "self-hosted",
@@ -6617,7 +6617,7 @@
     "url": "https://github.com/SigNoz/signoz",
     "description": "Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a single application. Self-hosted alternative to Datadog and New Relic. Built on ClickHouse for fast queries at scale. Features distributed tracing, log management with pipeline processing, metrics with PromQL-compatible queries, alerting, and dashboards. Supports SNMP and syslog receivers via OTel Collector for network device monitoring. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 32724,
+    "stars": 32735,
     "topics": [
       "observability",
       "opentelemetry",
@@ -6632,7 +6632,7 @@
     ],
     "vendors": [],
     "vendor_verified": false,
-    "updated": "2026-11-24",
+    "updated": "2026-11-25",
     "discovered": "2026-03-16",
     "relevance_score": 87,
     "source": "foss-radar-scan"
@@ -10623,7 +10623,7 @@
     "vendors": [
       "Nokia"
     ],
-    "updated": "2024-02-04",
+    "updated": "2020-08-03",
     "discovered": "2026-04-25",
     "vendor_verified": true,
     "source": "foss-radar-scan",
@@ -12184,7 +12184,7 @@
       "Nokia"
     ],
     "vendor_verified": true,
-    "updated": "2026-06-09",
+    "updated": "2026-10-19",
     "discovered": "2026-08-03",
     "relevance_score": 87
   },
