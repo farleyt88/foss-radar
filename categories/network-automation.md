@@ -246,6 +246,7 @@
 | 29 | [vMark](https://github.com/xmas-ar/vMark) | Carrier Ethernet demarcation management system for vMark-node endpoints. Includes Docker deployme... | — |
 | 29 | [Finsy](https://github.com/byllyfish/finsy) | Async Python P4Runtime controller library with integrated gNMI support for managing programmable ... | — |
 | 28 | [eNMS](https://github.com/eNMS-automation/eNMS) | Vendor-agnostic NMS for carrier-grade network visualization and automation. | — |
+| 28 | [netlab](https://github.com/ipspace/netlab) | Infrastructure-as-code for network labs. YAML topology to VirtualBox/libvirt/containerlab. | — |
 | 28 | [NetClaw](https://github.com/automateyournetwork/netclaw) | CCIE-level AI network engineering agent built on OpenClaw with 82 skills and 37 MCP server backen... | — |
 | 28 | [pyribbon](https://github.com/commitconfirm/pyribbon) | Python module for Sonus/Ribbon SBC REST API. Query data, create/update resources, perform reboots... | Ribbon |
 | 28 | [libiec61850](https://github.com/mz-automation/libiec61850) | Open-source (GPLv3) C library implementing IEC 61850 client and server protocols including MMS, G... | SEL |
@@ -291,7 +292,6 @@
 | 21 | [TTP](https://github.com/dmulyalin/ttp) | Template Text Parser - parse semi-structured text using templates. TextFSM alternative. | — |
 | 21 | [Genie Parser](https://github.com/CiscoTestAutomation/genieparser) | Cisco Genie device output parsers. 2000+ parsers for network device CLI output. | — |
 | 21 | [diffsync](https://github.com/networktocode/diffsync) | Library for synchronizing data between sources. Network data reconciliation. | — |
-| 21 | [netlab](https://github.com/ipspace/netlab) | Infrastructure-as-code for network labs. YAML topology to VirtualBox/libvirt/containerlab. | — |
 | 21 | [salt-sproxy](https://github.com/mirceaulinic/salt-sproxy) | Salt plugin for network automation at scale without running Proxy Minions. | — |
 | 21 | [Rconfig](https://github.com/rconfig/rconfig) | Free, open source network device configuration management. Customizable to your needs. | — |
 | 21 | [Infoblox Python Client](https://github.com/infobloxopen/infoblox-client) | Python wrapper for Infoblox REST API. | — |
