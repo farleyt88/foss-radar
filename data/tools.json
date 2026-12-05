@@ -181,7 +181,7 @@
     "url": "https://github.com/openobserve/openobserve",
     "description": "Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140x lower storage costs vs Elasticsearch. Single binary deployment, Rust-based, supports OpenTelemetry, Prometheus remote write, syslog, and SNMP trap ingestion via OTel Collector. Built-in dashboards and alerting. AGPL-3.0 licensed. A compelling alternative to ELK/Splunk for collecting network device logs and telemetry at scale without massive infrastructure overhead.",
     "category": "Observability",
-    "stars": 23283,
+    "stars": 23297,
     "topics": [
       "observability",
       "logs",
@@ -1992,7 +1992,7 @@
     "url": "https://github.com/scanopy/scanopy",
     "description": "Self-hosted network discovery and documentation tool that automatically scans networks, identifies hosts and services (200+ service definitions), and generates interactive topology diagrams. Runs as lightweight Docker daemon(s) that scan VLANs via ARP and full 65k-port scans. Supports SNMP v2c polling for network devices. Produces living, self-updating network diagrams \u2014 no manual Visio/draw.io maintenance required. Also available as cloud-hosted option.",
     "category": "Network Management",
-    "stars": 6043,
+    "stars": 6045,
     "topics": [
       "network-discovery",
       "topology",
@@ -3779,7 +3779,7 @@
     "url": "https://github.com/OneUptime/oneuptime",
     "description": "Complete open-source monitoring and observability platform. Self-hosted alternative to Datadog/PagerDuty with status pages, incident management, on-call rotation, telemetry (OpenTelemetry-native), dashboards, and alerting. Apache 2.0 license.",
     "category": "Observability",
-    "stars": 7873,
+    "stars": 7875,
     "topics": [
       "monitoring",
       "observability",
@@ -3879,7 +3879,7 @@
     "url": "https://github.com/carverauto/serviceradar",
     "description": "Zero-trust distributed network monitoring platform for infrastructure in hard-to-reach or constrained environments. Features WASM plugin system (Go/Rust), GPU-native topology engine, distributed agent/gateway/core architecture, and cloud-based alerting. Apache 2.0 licensed.",
     "category": "Observability",
-    "stars": 940,
+    "stars": 941,
     "topics": [
       "monitoring",
       "observability",
@@ -4247,7 +4247,7 @@
     "url": "https://github.com/automateyournetwork/netclaw",
     "description": "CCIE-level AI network engineering agent built on OpenClaw with 82 skills and 37 MCP server backends. Covers Cisco, Juniper, Arista, F5, Meraki, SD-WAN, NSO, CML, ContainerLab, Grafana, Prometheus, BGP/OSPF, GitHub config-as-code, and ITSM gating with immutable audit trails.",
     "category": "Network Automation",
-    "stars": 740,
+    "stars": 739,
     "topics": [
       "network-automation",
       "ai-agent",
@@ -4923,7 +4923,7 @@
     "url": "https://github.com/VictoriaMetrics/VictoriaMetrics",
     "description": "Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compatible (drop-in replacement) with significantly better compression and query performance at scale. Supports Graphite, OpenTelemetry, InfluxDB, and Datadog ingest protocols. Used by Grammarly, Roblox, Spotify. Excellent for storing high-cardinality network telemetry (gNMI streaming, SNMP polling) without InfluxDB's licensing headaches.",
     "category": "Observability",
-    "stars": 18316,
+    "stars": 18325,
     "topics": [
       "time-series",
       "prometheus",
@@ -6089,7 +6089,7 @@
     "url": "https://github.com/ntop/ntopng",
     "description": "High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet inspection (DPI) via nDPI, NetFlow/IPFIX/sFlow ingestion, real-time host/flow/protocol dashboards, behavioral threat detection, historical traffic analysis, and Grafana/InfluxDB integration. GPL version is self-hostable with no license fee. Widely used in carrier/ISP environments for traffic visibility.",
     "category": "Network Monitoring",
-    "stars": 8383,
+    "stars": 8384,
     "topics": [
       "network-monitoring",
       "deep-packet-inspection",
@@ -6374,7 +6374,7 @@
     "url": "https://github.com/henrygd/beszel",
     "description": "Lightweight self-hosted server monitoring hub. Historical data, Docker container stats, alerting, multi-server dashboard. Simple agent-based architecture with minimal resource footprint. Great for monitoring lab and automation infrastructure.",
     "category": "Observability",
-    "stars": 27850,
+    "stars": 27880,
     "topics": [
       "monitoring",
       "self-hosted",
