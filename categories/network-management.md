@@ -6,7 +6,7 @@
 
 | Score | Tool | Description | Vendors |
 |------:|------|-------------|---------|
-| 69 | [TWSNMP FK](https://github.com/twsnmp/twsnmpfk) | Next-generation Network Management System built with Go, Svelte, and Wails for a lightweight desk... | — |
+| 65 | [TWSNMP FK](https://github.com/twsnmp/twsnmpfk) | Next-generation Network Management System built with Go, Svelte, and Wails for a lightweight desk... | — |
 | 59 | [NOC Project](https://github.com/nocproject/noc) | Open-source Operation Support System (OSS) designed for telecom companies, ISPs, and enterprise N... | — |
 | 54 | [Scanopy](https://github.com/scanopy/scanopy) | Self-hosted network discovery and documentation tool that automatically scans networks, identifie... | — |
 | 51 | [OpenNetworkDiagram](https://github.com/jcreek/OpenNetworkDiagram) | Declarative, self-hosted containerized tool for visualizing and managing network architecture dia... | — |
