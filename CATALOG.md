@@ -3,15 +3,15 @@ title: "FOSS Radar"
 category: "Reference"
 tags: ["foss", "tools", "automation", "network"]
 created: "02-03-2026"
-updated: "12-10-2026"
+updated: "12-11-2026"
 ---
 
 # FOSS Radar 📡
 
 A continuously updated list of Free and Open Source tools relevant to Transport Network Traffic Engineering, automation, and modernization.
 
-**Last Scan:** 12-10-2026 08:57
-**Total Tools Tracked:** 641
+**Last Scan:** 12-11-2026 08:56
+**Total Tools Tracked:** 642
 **Categories:** Network Automation (352), Observability (156), Network Observability (14), Network Testing (9), Network Management (8), Self-Hosted Infrastructure (8), Self-Hosted (7), CLI Tools (7)
 
 > **Scoring note:** Vendor bonus (+40/vendor) applies ONLY to tools with confirmed, verified support
@@ -55,13 +55,13 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 | 26 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Network Automation | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NE... | Nokia ✓ | 6 |
 | 27 | [telemetry-demo](https://github.com/JaakkoRautanen/telemetry-demo) | Observability | Containerlab-based streaming telemetry demo environment using Nokia SR Linux, gNMIc, InfluxDB, an... | Nokia ✓ | 25 |
 | 28 | [SR Linux SNMP Framework Lab](https://github.com/srl-labs/srl-snmp-framework-lab) | Observability | Nokia SR Linux lab showing SNMP workflows backed by gRPC-era tooling. Useful as a practical obser... | Nokia ✓ | 8 |
-| 29 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,826 |
+| 29 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,832 |
 | 30 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | Network Automation | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/ver... | Nokia ✓ | 8 |
-| 31 | [ntopng](https://github.com/ntop/ntopng) | Network Monitoring | High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet insp... | — | 8,399 |
+| 31 | [ntopng](https://github.com/ntop/ntopng) | Network Monitoring | High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet insp... | — | 8,403 |
 | 32 | [nokia/pygnmi](https://github.com/nokia/pygnmi) | Network Automation | Official Nokia Python gNMI tools. Lightweight scripts for subscribe-style telemetry and operation... | Nokia ✓ | 28 |
 | 33 | [Nokia SR Linux Ansible Collection](https://github.com/nokia-steward/srlinux-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR Linux device management. Provides modules for config man... | Nokia ✓ | — |
 | 34 | [Nokia SROS Ansible Collection](https://github.com/nokia-steward/sros-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR OS routers. CLI and NETCONF plugins enabling cli_config/... | Nokia ✓ | — |
-| 35 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 18,403 |
+| 35 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 18,412 |
 | 36 | [Nokia NSP Integration Bootstrap](https://github.com/nokia-steward/NSP-Integration-Bootstrap) | Network Automation | Official Nokia starter project for Network Service Platform (NSP) API integration. Provides sampl... | Nokia ✓ | 7 |
 | 37 | [Inmanta](https://github.com/inmanta/inmanta-core) | Network Automation | Infrastructure orchestration and automation tool with intent-based desired-state model. Built for... | Nokia ✓ | 90 |
 | 38 | [notconf](https://github.com/notconf/notconf) | Network Automation | NETCONF/RESTCONF device simulator based on Netopeer2. Pre-built images for Cisco IOS XR, Juniper ... | Nokia ✓ | 150 |
@@ -77,7 +77,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 | 48 | [GoFlow2](https://github.com/netsampler/goflow2) | Observability | High-performance NetFlow v5/v9, IPFIX, and sFlow collector in Go — a maintained fork of Cloudflar... | — | 1,400 |
 | 49 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | MCP / AI Integration | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compat... | Nokia ✓ | — |
 | 50 | [small-isp-lab](https://github.com/abelperezr/small-isp-lab) | Network Simulation | Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP tra... | Nokia ✓ | 17 |
-| 51 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,381 |
+| 51 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,391 |
 | 52 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Network Automation | Web portal for browsing Nokia SR Linux YANG models. Fast path search, tree visualization, and acc... | Nokia ✓ | 50 |
 | 53 | [OpenNTI](https://github.com/Juniper/open-nti) | Observability | Containerized open network telemetry collector and visualization stack. Collects data from device... | — | 320 |
 | 54 | [Netdata](https://github.com/netdata/netdata) | Observability | Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, ... | — | 78,232 |
@@ -660,6 +660,16 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[ICS Incident Response Framework](https://github.com/ridpath/ics-incident-response-framework)** — Open-source incident response automation for ICS/SCADA environments. Playbook-driven engine for detecting and respond...
 - **[Octelium](https://github.com/octelium/octelium)** — Next-gen FOSS self-hosted unified zero trust secure access platform. Operates as remote access VPN, ZTNA platform, AP...
 
+### Network Simulation (7 tools)
+
+- **[nl6](https://github.com/labmonkeys-space/nl6)** `Ciena` ✓ — Scalable network simulator for SNMP, SSH, REST, NetFlow v5/v9, IPFIX, sFlow, syslog, and gNMI, including Ciena Wavese...
+- **[small-isp-lab](https://github.com/abelperezr/small-isp-lab)** `Nokia` ✓ — Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP traffic engineering, IP...
+- **[rconfig-sim](https://github.com/rconfig/rconfig-sim)** `Ciena` ✓ — High-density network device simulator for load-testing NMS and configuration collection at scale, with Cisco IOS, Jun...
+- **[TopoViewer](https://github.com/asadarafat/topoViewer)** `Nokia` (?) — Network topology visualization tool that converts Containerlab topology data into interactive Cytoscape.js graphs. Go...
+- **[vscode-containerlab](https://github.com/srl-labs/vscode-containerlab)** `Nokia` (?) — VS Code extension for containerlab. Auto-discovers .clab.yml topologies, tree view with color-coded lab states, conte...
+- **[clab_mpls_frr](https://github.com/martimy/clab_mpls_frr)** — MPLS network lab implementations using FRRouting and Containerlab. Covers manual MPLS, LDP label distribution, and L3...
+- **[Clabernetes](https://github.com/clabernetes/clabernetes)** `Nokia` (?) — Containerlab but in Kubernetes. Deploys containerlab network topologies on K8s clusters, enabling scalable multi-node...
+
 ### CLI Tools (7 tools)
 
 - **[network-secret](https://github.com/antoinekh/network-secret)** `Nokia` ✓ — CLI, Python package, and client-side web utility to encode, decode, hash, and verify Juniper/HPE Junos, Nokia SR OS, ...
@@ -689,15 +699,6 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[rkik](https://github.com/aguacero7/rkik)** — Rusty Klock Inspection Kit — Rust CLI for stateless inspection of NTP, NTS, and PTP sources. Handy for validating tim...
 - **[ptp-trace](https://github.com/holoplot/ptp-trace)** — Rust TUI for tracing and inspecting IEEE 1588 / PTP traffic. Handy for timing and synchronization troubleshooting in ...
 - **[NTPsec](https://github.com/ntpsec/ntpsec)** — Security-focused refactor of the classic NTP suite. Useful for self-hosted, utility-grade timing infrastructure where...
-
-### Network Simulation (6 tools)
-
-- **[nl6](https://github.com/labmonkeys-space/nl6)** `Ciena` ✓ — Scalable network simulator for SNMP, SSH, REST, NetFlow v5/v9, IPFIX, sFlow, syslog, and gNMI, including Ciena Wavese...
-- **[small-isp-lab](https://github.com/abelperezr/small-isp-lab)** `Nokia` ✓ — Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP traffic engineering, IP...
-- **[TopoViewer](https://github.com/asadarafat/topoViewer)** `Nokia` (?) — Network topology visualization tool that converts Containerlab topology data into interactive Cytoscape.js graphs. Go...
-- **[vscode-containerlab](https://github.com/srl-labs/vscode-containerlab)** `Nokia` (?) — VS Code extension for containerlab. Auto-discovers .clab.yml topologies, tree view with color-coded lab states, conte...
-- **[clab_mpls_frr](https://github.com/martimy/clab_mpls_frr)** — MPLS network lab implementations using FRRouting and Containerlab. Covers manual MPLS, LDP label distribution, and L3...
-- **[Clabernetes](https://github.com/clabernetes/clabernetes)** `Nokia` (?) — Containerlab but in Kubernetes. Deploys containerlab network topologies on K8s clusters, enabling scalable multi-node...
 
 ### Utility / Substation Automation (6 tools)
 
