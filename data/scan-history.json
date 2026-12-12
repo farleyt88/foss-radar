@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-04-16T23:47:18.321612",
-    "new": 0,
-    "updated": 0,
-    "deduped": 0,
-    "total": 506
-  },
-  {
     "timestamp": "2026-04-16T23:49:27.354528",
     "new": 0,
     "updated": 3,
@@ -696,6 +689,13 @@
     "timestamp": "2026-12-11T08:56:27.764496+00:00",
     "new": 0,
     "updated": 1,
+    "deduped": 0,
+    "total": 642
+  },
+  {
+    "timestamp": "2026-12-12T08:55:31.052198+00:00",
+    "new": 0,
+    "updated": 0,
     "deduped": 0,
     "total": 642
   }
