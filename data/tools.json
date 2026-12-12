@@ -13260,5 +13260,28 @@
     "updated": "2026-11-22",
     "discovered": "2026-12-11",
     "relevance_score": 71
+  },
+  {
+    "name": "Network Topology Exporter",
+    "url": "https://github.com/grafana/network-topology-exporter",
+    "description": "AGPL-3.0 Go exporter from Grafana that discovers network topology over SNMP by walking LLDP, CDP, BGP, OSPF, FDB, IS-IS, and MPLS-TE tables. Emits Prometheus topology metrics, JSON change-event logs, optional OTLP metrics/logs/traces, and an RFC 8345/8346 YANG-JSON topology document for NETCONF/RESTCONF-aware tooling.",
+    "category": "Network Visualization",
+    "stars": 4,
+    "topics": [
+      "topology",
+      "snmp",
+      "lldp",
+      "mpls",
+      "is-is",
+      "yang",
+      "prometheus",
+      "otlp",
+      "grafana",
+      "observability"
+    ],
+    "updated": "2026-12-12",
+    "discovered": "2026-12-12",
+    "vendor_verified": false,
+    "relevance_score": 85
   }
 ]
