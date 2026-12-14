@@ -1,6 +1,6 @@
 # Network Automation
 
-**352 tools** — sorted by relevance score.
+**353 tools** — sorted by relevance score.
 
 [← Back to FOSS Radar](../README.md)
 
@@ -12,6 +12,7 @@
 | 107 | [NetBox DeviceType Library](https://github.com/netbox-community/devicetype-library) | Community-sourced device type definitions for NetBox. 51 Ciena and 30 Nokia device types confirme... | Ciena, Nokia ✅ |
 | 101 | [pydantify](https://github.com/pydantify/pydantify) | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF paylo... | Nokia ✅ |
 | 101 | [NetGauze](https://github.com/NetGauze/NetGauze) | High-performance Rust libraries and daemons for network protocol parsing and telemetry collection... | Nokia ✅ |
+| 99 | [pygnmi-ng](https://github.com/jpcuckovi/pygnmi) | Maintained BSD-3-Clause fork of pyGNMI (successor to the stale akarneliuk/pygnmi), published on P... | Nokia ✅ |
 | 98 | [gnmic](https://github.com/openconfig/gnmic) | gNMI CLI client and collector. Subscribe to telemetry streams, configure devices via gRPC. | Nokia ✅ |
 | 97 | [fcli](https://github.com/srl-labs/fcli) | Fabric observability tool for Nokia SR Linux that uses gNMI to provide a live web UI, topology an... | Nokia ✅ |
 | 97 | [Nokia Ansible Networking Collections](https://github.com/nokia-steward/ansible-networking-collections) | Official Nokia Ansible collections for automating SR OS and related platforms, including CLI/NETC... | Nokia ✅ |

@@ -13283,5 +13283,29 @@
     "discovered": "2026-12-12",
     "vendor_verified": false,
     "relevance_score": 85
+  },
+  {
+    "name": "pygnmi-ng",
+    "url": "https://github.com/jpcuckovi/pygnmi",
+    "description": "Maintained BSD-3-Clause fork of pyGNMI (successor to the stale akarneliuk/pygnmi), published on PyPI as pygnmi-ng. Pure-Python gNMI client for network functions and telemetry collection with gNMI 0.10.0 support, commit-confirmed extension and union_replace for set(); README documents validation against Nokia SR Linux 26.7.2 and Arista cEOS.",
+    "category": "Network Automation",
+    "stars": 1,
+    "topics": [
+      "gnmi",
+      "grpc",
+      "openconfig",
+      "python",
+      "network-automation",
+      "commit-confirmed",
+      "srlinux",
+      "telemetry"
+    ],
+    "vendors": [
+      "Nokia"
+    ],
+    "vendor_verified": true,
+    "updated": "2026-12-03",
+    "discovered": "2026-12-14",
+    "relevance_score": 99
   }
 ]
