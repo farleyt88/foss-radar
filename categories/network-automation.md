@@ -1,6 +1,6 @@
 # Network Automation
 
-**353 tools** — sorted by relevance score.
+**354 tools** — sorted by relevance score.
 
 [← Back to FOSS Radar](../README.md)
 
@@ -20,6 +20,7 @@
 | 95 | [Ciena YANG Modules](https://github.com/ciena/yang) | Official Ciena YANG data models for NETCONF/RESTCONF automation of Ciena platforms (SAOS, WaveSer... | Ciena ✅ |
 | 95 | [Nokia OpenConfig Ansible Collection](https://github.com/nokia-steward/openconfig-ansible-collection) | Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. Provides connec... | Nokia ✅ |
 | 95 | [Ciena gNMI C++ Client](https://github.com/ciena/gNMI-cpp-client) | Official sample gNMI client from Ciena written in C++. Useful as a reference implementation for b... | Ciena ✅ |
+| 95 | [nokia-yang-mcp](https://github.com/coolexer/nokia-yang-mcp) | MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's publish... | Nokia ✅ |
 | 93 | [ncclient](https://github.com/ncclient/ncclient) | Python library for NETCONF clients. The standard NETCONF library for Python. | Nokia ✅ |
 | 91 | [NAPALM-SROS](https://github.com/napalm-automation-community/napalm-sros) | Community NAPALM driver for Nokia SR OS. Provides unified API for config management and operation... | Nokia ✅ |
 | 91 | [ciena.waveserver5](https://github.com/ciena/ciena.waveserver5) | Official Ansible collection for Ciena Waveserver 5 optical transport appliances. Provides NETCONF... | Ciena ✅ |

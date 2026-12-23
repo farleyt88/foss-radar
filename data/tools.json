@@ -13307,5 +13307,50 @@
     "updated": "2026-12-03",
     "discovered": "2026-12-14",
     "relevance_score": 99
+  },
+  {
+    "name": "Patrolli",
+    "url": "https://github.com/bangunindo/patrolli",
+    "description": "AGPL-3.0 Rust monitoring and telemetry platform for network devices. Collects syslog, NetFlow/sFlow, SNMP traps and OTLP, polls with SNMP get/walk, Prometheus scrape and ICMP ping, converts everything to OpenTelemetry (Arrow end to end), and delivers to files, Kafka, ClickHouse, or any OTLP endpoint. Runs single-node from one YAML file or clustered with a REST API and web UI.",
+    "category": "Observability",
+    "stars": 17,
+    "topics": [
+      "snmp",
+      "syslog",
+      "netflow",
+      "sflow",
+      "opentelemetry",
+      "observability",
+      "network-monitoring",
+      "rust"
+    ],
+    "updated": "2026-12-23",
+    "discovered": "2026-12-23",
+    "vendor_verified": false,
+    "relevance_score": 77
+  },
+  {
+    "name": "nokia-yang-mcp",
+    "url": "https://github.com/coolexer/nokia-yang-mcp",
+    "description": "MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's published YANG browser data for SR OS 26.7.R1 and SR Linux 26.7.1. Checks YANG path and feature support per hardware platform, builds feature support matrices, and suggests gNMI/NETCONF candidate paths as a read-only guardrail before automation touches a router.",
+    "category": "Network Automation",
+    "stars": 0,
+    "topics": [
+      "yang",
+      "gnmi",
+      "netconf",
+      "mcp",
+      "nokia",
+      "sros",
+      "srlinux",
+      "network-automation"
+    ],
+    "vendors": [
+      "Nokia"
+    ],
+    "vendor_verified": true,
+    "updated": "2026-09-25",
+    "discovered": "2026-12-23",
+    "relevance_score": 95
   }
 ]

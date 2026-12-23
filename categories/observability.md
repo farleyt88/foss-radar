@@ -1,6 +1,6 @@
 # Observability
 
-**156 tools** — sorted by relevance score.
+**157 tools** — sorted by relevance score.
 
 [← Back to FOSS Radar](../README.md)
 
@@ -21,6 +21,7 @@
 | 79 | [OpenObserve](https://github.com/openobserve/openobserve) | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — |
 | 79 | [OpenNTI](https://github.com/Juniper/open-nti) | Containerized open network telemetry collector and visualization stack. Collects data from device... | — |
 | 79 | [Netdata](https://github.com/netdata/netdata) | Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, ... | — |
+| 77 | [Patrolli](https://github.com/bangunindo/patrolli) | AGPL-3.0 Rust monitoring and telemetry platform for network devices. Collects syslog, NetFlow/sFl... | — |
 | 75 | [Akvorado](https://github.com/akvorado/akvorado) | Flow collector, enricher and visualizer. Receives NetFlow/IPFIX and sFlow, enriches with SNMP int... | — |
 | 75 | [terraform-provider-snmp-v1alpha1](https://github.com/nokia-eda/terraform-provider-snmp-v1alpha1) | Official Nokia EDA Terraform provider for SNMP resources. Relevant for codifying legacy-friendly ... | Nokia ✅ |
 | 74 | [pmacct](https://github.com/pmacct/pmacct) | Multi-purpose passive network monitoring toolset supporting NetFlow, IPFIX, sFlow, libpcap, BGP, ... | — |

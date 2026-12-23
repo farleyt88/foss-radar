@@ -10,9 +10,9 @@ updated: "12-23-2026"
 
 A continuously updated list of Free and Open Source tools relevant to Transport Network Traffic Engineering, automation, and modernization.
 
-**Last Scan:** 12-23-2026 10:22
-**Total Tools Tracked:** 644
-**Categories:** Network Automation (353), Observability (156), Network Observability (14), Network Testing (9), Network Management (8), Self-Hosted Infrastructure (8), Self-Hosted (7), CLI Tools (7)
+**Last Scan:** 12-23-2026 10:24
+**Total Tools Tracked:** 646
+**Categories:** Network Automation (354), Observability (157), Network Observability (14), Network Testing (9), Network Management (8), Self-Hosted Infrastructure (8), Self-Hosted (7), CLI Tools (7)
 
 > **Scoring note:** Vendor bonus (+40/vendor) applies ONLY to tools with confirmed, verified support
 > for target vendors (Ciena SAOS 6x/8x/10, Nokia SR OS/SR Linux, Ribbon, Aviat). Marked with ✓ in the
@@ -48,45 +48,45 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 | 19 | [Ciena YANG Modules](https://github.com/ciena/yang) | Network Automation | Official Ciena YANG data models for NETCONF/RESTCONF automation of Ciena platforms (SAOS, WaveSer... | Ciena ✓ | 5 |
 | 20 | [Nokia OpenConfig Ansible Collection](https://github.com/nokia-steward/openconfig-ansible-collection) | Network Automation | Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. Provides connec... | Nokia ✓ | 1 |
 | 21 | [Ciena gNMI C++ Client](https://github.com/ciena/gNMI-cpp-client) | Network Automation | Official sample gNMI client from Ciena written in C++. Useful as a reference implementation for b... | Ciena ✓ | 5 |
-| 22 | [ncclient](https://github.com/ncclient/ncclient) | Network Automation | Python library for NETCONF clients. The standard NETCONF library for Python. | Nokia ✓ | 500 |
-| 23 | [NAPALM-SROS](https://github.com/napalm-automation-community/napalm-sros) | Network Automation | Community NAPALM driver for Nokia SR OS. Provides unified API for config management and operation... | Nokia ✓ | 30 |
-| 24 | [ciena.waveserver5](https://github.com/ciena/ciena.waveserver5) | Network Automation | Official Ansible collection for Ciena Waveserver 5 optical transport appliances. Provides NETCONF... | Ciena ✓ | 2 |
-| 25 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | Observability | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics.... | Nokia ✓ | 27 |
-| 26 | [NAPALM SR Linux](https://github.com/napalm-automation-community/napalm-srlinux) | Network Automation | Community NAPALM driver for Nokia SR Linux OS. Uses gNMI and JSON-RPC to provide the unified NAPA... | Nokia ✓ | 30 |
-| 27 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Network Automation | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NE... | Nokia ✓ | 6 |
-| 28 | [telemetry-demo](https://github.com/JaakkoRautanen/telemetry-demo) | Observability | Containerlab-based streaming telemetry demo environment using Nokia SR Linux, gNMIc, InfluxDB, an... | Nokia ✓ | 25 |
-| 29 | [SR Linux SNMP Framework Lab](https://github.com/srl-labs/srl-snmp-framework-lab) | Observability | Nokia SR Linux lab showing SNMP workflows backed by gRPC-era tooling. Useful as a practical obser... | Nokia ✓ | 8 |
-| 30 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,884 |
-| 31 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | Network Automation | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/ver... | Nokia ✓ | 8 |
-| 32 | [ntopng](https://github.com/ntop/ntopng) | Network Monitoring | High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet insp... | — | 8,424 |
-| 33 | [nokia/pygnmi](https://github.com/nokia/pygnmi) | Network Automation | Official Nokia Python gNMI tools. Lightweight scripts for subscribe-style telemetry and operation... | Nokia ✓ | 28 |
-| 34 | [Nokia SR Linux Ansible Collection](https://github.com/nokia-steward/srlinux-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR Linux device management. Provides modules for config man... | Nokia ✓ | — |
-| 35 | [Nokia SROS Ansible Collection](https://github.com/nokia-steward/sros-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR OS routers. CLI and NETCONF plugins enabling cli_config/... | Nokia ✓ | — |
-| 36 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 18,406 |
-| 37 | [Nokia NSP Integration Bootstrap](https://github.com/nokia-steward/NSP-Integration-Bootstrap) | Network Automation | Official Nokia starter project for Network Service Platform (NSP) API integration. Provides sampl... | Nokia ✓ | 7 |
-| 38 | [Network Topology Exporter](https://github.com/grafana/network-topology-exporter) | Network Visualization | AGPL-3.0 Go exporter from Grafana that discovers network topology over SNMP by walking LLDP, CDP,... | — | 4 |
-| 39 | [Inmanta](https://github.com/inmanta/inmanta-core) | Network Automation | Infrastructure orchestration and automation tool with intent-based desired-state model. Built for... | Nokia ✓ | 90 |
-| 40 | [notconf](https://github.com/notconf/notconf) | Network Automation | NETCONF/RESTCONF device simulator based on Netopeer2. Pre-built images for Cisco IOS XR, Juniper ... | Nokia ✓ | 150 |
-| 41 | [ANX (Advanced NETCONF Explorer)](https://github.com/cisco-ie/anx) | Network Automation | Graphical explorer for YANG models on NETCONF devices. Features include model retrieval, tree vis... | — | 200 |
-| 42 | [nokia-sros-automation](https://github.com/karneliuk-com/nokia-sros-automation) | Network Automation | Demo collection of Python scripts showing Nokia SR OS automation via all major interfaces: pySROS... | Nokia ✓ | 15 |
-| 43 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | Network Automation | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. Provides str... | Nokia ✓ | 15 |
-| 44 | [napalm-ciena-saos](https://github.com/napalm-automation-community/napalm-ciena-saos) | Network Automation | NAPALM community driver for Ciena SAOS devices. Enables get_facts, get_config, save_config, and g... | Ciena ✓ | 15 |
-| 45 | [SROS gRPC Services](https://github.com/nokia-steward/SROS-grpc-services) | Network Automation | Official Nokia repository providing an interactive gRPC shell (grpc_shell) and Python service lib... | Nokia ✓ | 40 |
-| 46 | [Convergence](https://github.com/byrn-baker/Convergence) | Observability | Network observability platform with Nautobot integration, built on OpenTelemetry Collector, Victo... | — | 6 |
-| 47 | [pySROS](https://github.com/nokia-steward/pysros) | Network Automation | Python 3 library for Nokia Service Router Operating System (SR OS). Model-driven NETCONF manageme... | Nokia ✓ | — |
-| 48 | [nokia-netconf-yang-operations](https://github.com/karneliuk-com/nokia-netconf-yang-operations) | Network Automation | Practical examples for operating Nokia SR OS routers via NETCONF/YANG. Python automation demos wi... | Nokia ✓ | 3 |
-| 49 | [ktranslate](https://github.com/kentik/ktranslate) | Network Observability | Network data collection and translation system by Kentik Labs. Pulls SNMP, flow (NetFlow/sFlow/IP... | — | 250 |
-| 50 | [GoFlow2](https://github.com/netsampler/goflow2) | Observability | High-performance NetFlow v5/v9, IPFIX, and sFlow collector in Go — a maintained fork of Cloudflar... | — | 1,400 |
-| 51 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | MCP / AI Integration | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compat... | Nokia ✓ | — |
-| 52 | [small-isp-lab](https://github.com/abelperezr/small-isp-lab) | Network Simulation | Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP tra... | Nokia ✓ | 17 |
-| 53 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,482 |
-| 54 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Network Automation | Web portal for browsing Nokia SR Linux YANG models. Fast path search, tree visualization, and acc... | Nokia ✓ | 50 |
-| 55 | [OpenNTI](https://github.com/Juniper/open-nti) | Observability | Containerized open network telemetry collector and visualization stack. Collects data from device... | — | 320 |
-| 56 | [Netdata](https://github.com/netdata/netdata) | Observability | Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, ... | — | 78,232 |
-| 57 | [Nokia 7x50 Protobufs](https://github.com/nokia-steward/7x50_protobufs) | Network Automation | Official Nokia SR OS protobuf definitions for 7250 IXR, 7450 ESS, 7750 SR, 7950 XRS, and VSR plat... | Nokia ✓ | 14 |
-| 58 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | Network Automation | Official Nokia repository of YANG models for configuration and management across Nokia products, ... | Nokia ✓ | 18 |
-| 59 | [srl-grpc-tunnel](https://github.com/karimra/srl-grpc-tunnel) | Network Automation | SR Linux NDK application that adds OpenConfig gRPC tunnel support to Nokia SR Linux. Useful for g... | Nokia ✓ | 4 |
-| 60 | [srlinux-ndk-py](https://github.com/nokia-steward/srlinux-ndk-py) | Network Automation | Python bindings for Nokia SR Linux NetOps Development Kit (NDK). Build custom agents that run nat... | Nokia ✓ | 12 |
+| 22 | [nokia-yang-mcp](https://github.com/coolexer/nokia-yang-mcp) | Network Automation | MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's publish... | Nokia ✓ | — |
+| 23 | [ncclient](https://github.com/ncclient/ncclient) | Network Automation | Python library for NETCONF clients. The standard NETCONF library for Python. | Nokia ✓ | 500 |
+| 24 | [NAPALM-SROS](https://github.com/napalm-automation-community/napalm-sros) | Network Automation | Community NAPALM driver for Nokia SR OS. Provides unified API for config management and operation... | Nokia ✓ | 30 |
+| 25 | [ciena.waveserver5](https://github.com/ciena/ciena.waveserver5) | Network Automation | Official Ansible collection for Ciena Waveserver 5 optical transport appliances. Provides NETCONF... | Ciena ✓ | 2 |
+| 26 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | Observability | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics.... | Nokia ✓ | 27 |
+| 27 | [NAPALM SR Linux](https://github.com/napalm-automation-community/napalm-srlinux) | Network Automation | Community NAPALM driver for Nokia SR Linux OS. Uses gNMI and JSON-RPC to provide the unified NAPA... | Nokia ✓ | 30 |
+| 28 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Network Automation | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NE... | Nokia ✓ | 6 |
+| 29 | [telemetry-demo](https://github.com/JaakkoRautanen/telemetry-demo) | Observability | Containerlab-based streaming telemetry demo environment using Nokia SR Linux, gNMIc, InfluxDB, an... | Nokia ✓ | 25 |
+| 30 | [SR Linux SNMP Framework Lab](https://github.com/srl-labs/srl-snmp-framework-lab) | Observability | Nokia SR Linux lab showing SNMP workflows backed by gRPC-era tooling. Useful as a practical obser... | Nokia ✓ | 8 |
+| 31 | [SigNoz](https://github.com/SigNoz/signoz) | Observability | Open-source OpenTelemetry-native observability platform with logs, traces, and metrics in a singl... | — | 32,884 |
+| 32 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | Network Automation | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/ver... | Nokia ✓ | 8 |
+| 33 | [ntopng](https://github.com/ntop/ntopng) | Network Monitoring | High-speed web-based network traffic analysis and flow monitoring tool. Supports deep packet insp... | — | 8,424 |
+| 34 | [nokia/pygnmi](https://github.com/nokia/pygnmi) | Network Automation | Official Nokia Python gNMI tools. Lightweight scripts for subscribe-style telemetry and operation... | Nokia ✓ | 28 |
+| 35 | [Nokia SR Linux Ansible Collection](https://github.com/nokia-steward/srlinux-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR Linux device management. Provides modules for config man... | Nokia ✓ | — |
+| 36 | [Nokia SROS Ansible Collection](https://github.com/nokia-steward/sros-ansible-integration) | Network Automation | Official Nokia Ansible collection for SR OS routers. CLI and NETCONF plugins enabling cli_config/... | Nokia ✓ | — |
+| 37 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Observability | Fast, cost-effective, and scalable time series database and monitoring solution. Prometheus-compa... | — | 18,406 |
+| 38 | [Nokia NSP Integration Bootstrap](https://github.com/nokia-steward/NSP-Integration-Bootstrap) | Network Automation | Official Nokia starter project for Network Service Platform (NSP) API integration. Provides sampl... | Nokia ✓ | 7 |
+| 39 | [Network Topology Exporter](https://github.com/grafana/network-topology-exporter) | Network Visualization | AGPL-3.0 Go exporter from Grafana that discovers network topology over SNMP by walking LLDP, CDP,... | — | 4 |
+| 40 | [Inmanta](https://github.com/inmanta/inmanta-core) | Network Automation | Infrastructure orchestration and automation tool with intent-based desired-state model. Built for... | Nokia ✓ | 90 |
+| 41 | [notconf](https://github.com/notconf/notconf) | Network Automation | NETCONF/RESTCONF device simulator based on Netopeer2. Pre-built images for Cisco IOS XR, Juniper ... | Nokia ✓ | 150 |
+| 42 | [ANX (Advanced NETCONF Explorer)](https://github.com/cisco-ie/anx) | Network Automation | Graphical explorer for YANG models on NETCONF devices. Features include model retrieval, tree vis... | — | 200 |
+| 43 | [nokia-sros-automation](https://github.com/karneliuk-com/nokia-sros-automation) | Network Automation | Demo collection of Python scripts showing Nokia SR OS automation via all major interfaces: pySROS... | Nokia ✓ | 15 |
+| 44 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | Network Automation | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. Provides str... | Nokia ✓ | 15 |
+| 45 | [napalm-ciena-saos](https://github.com/napalm-automation-community/napalm-ciena-saos) | Network Automation | NAPALM community driver for Ciena SAOS devices. Enables get_facts, get_config, save_config, and g... | Ciena ✓ | 15 |
+| 46 | [SROS gRPC Services](https://github.com/nokia-steward/SROS-grpc-services) | Network Automation | Official Nokia repository providing an interactive gRPC shell (grpc_shell) and Python service lib... | Nokia ✓ | 40 |
+| 47 | [Convergence](https://github.com/byrn-baker/Convergence) | Observability | Network observability platform with Nautobot integration, built on OpenTelemetry Collector, Victo... | — | 6 |
+| 48 | [pySROS](https://github.com/nokia-steward/pysros) | Network Automation | Python 3 library for Nokia Service Router Operating System (SR OS). Model-driven NETCONF manageme... | Nokia ✓ | — |
+| 49 | [nokia-netconf-yang-operations](https://github.com/karneliuk-com/nokia-netconf-yang-operations) | Network Automation | Practical examples for operating Nokia SR OS routers via NETCONF/YANG. Python automation demos wi... | Nokia ✓ | 3 |
+| 50 | [ktranslate](https://github.com/kentik/ktranslate) | Network Observability | Network data collection and translation system by Kentik Labs. Pulls SNMP, flow (NetFlow/sFlow/IP... | — | 250 |
+| 51 | [GoFlow2](https://github.com/netsampler/goflow2) | Observability | High-performance NetFlow v5/v9, IPFIX, and sFlow collector in Go — a maintained fork of Cloudflar... | — | 1,400 |
+| 52 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | MCP / AI Integration | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compat... | Nokia ✓ | — |
+| 53 | [small-isp-lab](https://github.com/abelperezr/small-isp-lab) | Network Simulation | Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP tra... | Nokia ✓ | 17 |
+| 54 | [OpenObserve](https://github.com/openobserve/openobserve) | Observability | Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140... | — | 23,482 |
+| 55 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Network Automation | Web portal for browsing Nokia SR Linux YANG models. Fast path search, tree visualization, and acc... | Nokia ✓ | 50 |
+| 56 | [OpenNTI](https://github.com/Juniper/open-nti) | Observability | Containerized open network telemetry collector and visualization stack. Collects data from device... | — | 320 |
+| 57 | [Netdata](https://github.com/netdata/netdata) | Observability | Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, ... | — | 78,232 |
+| 58 | [Nokia 7x50 Protobufs](https://github.com/nokia-steward/7x50_protobufs) | Network Automation | Official Nokia SR OS protobuf definitions for 7250 IXR, 7450 ESS, 7750 SR, 7950 XRS, and VSR plat... | Nokia ✓ | 14 |
+| 59 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | Network Automation | Official Nokia repository of YANG models for configuration and management across Nokia products, ... | Nokia ✓ | 18 |
+| 60 | [srl-grpc-tunnel](https://github.com/karimra/srl-grpc-tunnel) | Network Automation | SR Linux NDK application that adds OpenConfig gRPC tunnel support to Nokia SR Linux. Useful for g... | Nokia ✓ | 4 |
 
 ---
 
@@ -95,7 +95,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 *Vendor tags: ✓ = verified, (?) = auto-tagged, needs verification*
 
 
-### Network Automation (353 tools)
+### Network Automation (354 tools)
 
 - **[NAPALM](https://github.com/napalm-automation/napalm)** `Ciena` `Nokia` ✓ — Network Automation and Programmability Abstraction Layer. Multi-vendor network device interaction via unified API.
 - **[OpenConfig Feature Profiles](https://github.com/openconfig/featureprofiles)** `Nokia` `Ciena` ✓ — OpenConfig path definitions and Ondatra test suites for validating network device behavior. Covers gNMI, gNOI, gRIBI,...
@@ -111,6 +111,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[Ciena YANG Modules](https://github.com/ciena/yang)** `Ciena` ✓ — Official Ciena YANG data models for NETCONF/RESTCONF automation of Ciena platforms (SAOS, WaveServer, etc.). Actively...
 - **[Nokia OpenConfig Ansible Collection](https://github.com/nokia-steward/openconfig-ansible-collection)** `Nokia` ✓ — Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. Provides connection plugins and mod...
 - **[Ciena gNMI C++ Client](https://github.com/ciena/gNMI-cpp-client)** `Ciena` ✓ — Official sample gNMI client from Ciena written in C++. Useful as a reference implementation for building or testing g...
+- **[nokia-yang-mcp](https://github.com/coolexer/nokia-yang-mcp)** `Nokia` ✓ — MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's published YANG browser data...
 - **[ncclient](https://github.com/ncclient/ncclient)** `Nokia` ✓ — Python library for NETCONF clients. The standard NETCONF library for Python.
 - **[NAPALM-SROS](https://github.com/napalm-automation-community/napalm-sros)** `Nokia` ✓ — Community NAPALM driver for Nokia SR OS. Provides unified API for config management and operational data retrieval vi...
 - **[ciena.waveserver5](https://github.com/ciena/ciena.waveserver5)** `Ciena` ✓ — Official Ansible collection for Ciena Waveserver 5 optical transport appliances. Provides NETCONF-based modules for A...
@@ -451,7 +452,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[selprotopy](https://github.com/engineerjoe440/selprotopy)** `SEL` ✓ — Python bindings for Schweitzer Engineering Laboratories (SEL) proprietary protocols — SEL Fast Meter, SEL Fast Messag...
 - **[vrnetlab](https://github.com/vrnetlab/vrnetlab)** — Run virtual routers in Docker for labbing, development and testing.
 
-### Observability (156 tools)
+### Observability (157 tools)
 
 - **[GtExporter](https://github.com/automixer/gtexporter)** `Nokia` `Ciena` ✓ — YANG data-model-aware gNMI streaming telemetry exporter for Prometheus. Subscribes to OpenConfig-compliant devices an...
 - **[MDT Dialout Collector](https://github.com/network-analytics/mdt-dialout-collector)** `Nokia` `Cisco` ✓ — Multi-vendor Model-Driven Telemetry (MDT) collector using gRPC dialout mode. Accepts streaming telemetry from network...
@@ -468,6 +469,7 @@ A continuously updated list of Free and Open Source tools relevant to Transport 
 - **[OpenObserve](https://github.com/openobserve/openobserve)** — Open-source observability platform for logs, metrics, traces, and frontend monitoring. Claims 140x lower storage cost...
 - **[OpenNTI](https://github.com/Juniper/open-nti)** — Containerized open network telemetry collector and visualization stack. Collects data from devices via CLI/Netconf, J...
 - **[Netdata](https://github.com/netdata/netdata)** — Real-time infrastructure monitoring with AI-powered anomaly detection. Supports SNMP monitoring, thousands of integra...
+- **[Patrolli](https://github.com/bangunindo/patrolli)** — AGPL-3.0 Rust monitoring and telemetry platform for network devices. Collects syslog, NetFlow/sFlow, SNMP traps and O...
 - **[Akvorado](https://github.com/akvorado/akvorado)** — Flow collector, enricher and visualizer. Receives NetFlow/IPFIX and sFlow, enriches with SNMP interface names and geo...
 - **[terraform-provider-snmp-v1alpha1](https://github.com/nokia-eda/terraform-provider-snmp-v1alpha1)** `Nokia` ✓ — Official Nokia EDA Terraform provider for SNMP resources. Relevant for codifying legacy-friendly observability and mo...
 - **[pmacct](https://github.com/pmacct/pmacct)** — Multi-purpose passive network monitoring toolset supporting NetFlow, IPFIX, sFlow, libpcap, BGP, BMP, RPKI, IGP, and ...
