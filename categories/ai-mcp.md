@@ -17,6 +17,7 @@ MCP servers and AI assistants aimed at network operations. 24 tools, highest sco
 | 52 | [network-mcp-docker-suite](https://github.com/pamosima/network-mcp-docker-suite) | - | 63 | Dec 2026 | Docker-based MCP server suite for AI-driven network operations. |
 | 51 | [h-cli](https://github.com/h-network/h-cli) | - | 3 | Aug 2026 | AI-powered network infrastructure management CLI with SSH, NETCONF, NetBox, and EVE-NG integration. |
 | 50 | [NetworkOps Platform](https://github.com/E-Conners-Lab/NetworkOps_Platform) | - | 11 | Nov 2026 | AI-powered network automation platform using NetBox and Model Context Protocol (MCP). |
+| 50 | [pyATS MCP Server](https://github.com/automateyournetwork/pyATS_MCP) | - | 92 | Dec 2026 | Model Context Protocol (MCP) server wrapping Cisco pyATS and Genie for structured network device interaction. |
 | 48 | [Ask O11y](https://github.com/Consensys/ask-o11y-plugin) | - | 49 | Dec 2026 | AI-powered observability assistant Grafana plugin. |
 | 48 | [MCP-Telecom](https://github.com/Avinash-Amudala/MCP-Telecom) | - | 1 | Apr 2026 | MCP server for network equipment that gives AI agents read-only access to Nokia SR OS, Cisco IOS-XR, Juniper Junos... |
 | 48 | [phpipam-mcp-server](https://github.com/InfraMCP/phpipam-mcp-server) | - | 4 | Dec 2026 | MCP server for phpIPAM IP address management - enables AI assistants to query/manage subnets, VLANs, VRFs, and IP... |
@@ -26,7 +27,6 @@ MCP servers and AI assistants aimed at network operations. 24 tools, highest sco
 | 41 | [MCPyATS](https://github.com/automateyournetwork/MCPyATS) | - | 71 | Jun 2025 | VibeOps framework combining MCP (Model Context Protocol), Google A2A (Agent-to-Agent), LangGraph, and Cisco pyATS into... |
 | 40 | [ssh-mcp-server](https://github.com/InfraMCP/ssh-mcp-server) | - | - | Oct 2026 | MCP server for AI-driven remote Linux server management over SSH - command execution, service management, system health... |
 | 37 | [Nautobot MCP Server](https://github.com/kvncampos/nautobot_mcp) | - | 16 | Apr 2026 | Model Context Protocol (MCP) server for Nautobot with semantic endpoint discovery and dynamic API requests. |
-| 30 | [pyATS MCP Server](https://github.com/automateyournetwork/pyATS_MCP) | - | 92 | Dec 2026 | Model Context Protocol (MCP) server wrapping Cisco pyATS and Genie for structured network device interaction. |
+| 30 | [NetContext-MCP](https://github.com/hgursel/netcontext-mcp) | - | - | Nov 2025 | MCP server enabling AI assistants (Claude Desktop, LM Studio, etc.) to execute commands on network devices via SSH. |
 | 24 | [mcp-server-sros](https://github.com/mohamedhafez87/mcp-server-sros) | - | 1 | Jun 2025 | MCP (Model Context Protocol) server for Nokia SR OS devices. |
 | 17 | [mcp-api-sros](https://github.com/drupertifranco/mcp-api-sros) | - | - | Jul 2025 | FastAPI + MCP server for Nokia SR OS that manages IP prefixes via pySROS-style workflows. |
-| 10 | [NetContext-MCP](https://github.com/hgursel/netcontext-mcp) | - | - | Nov 2025 | MCP server enabling AI assistants (Claude Desktop, LM Studio, etc.) to execute commands on network devices via SSH. |

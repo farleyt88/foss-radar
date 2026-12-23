@@ -29,6 +29,8 @@ Model-driven management: clients, libraries, YANG models and tooling. 80 tools, 
 | 62 | [libnetconf2](https://github.com/CESNET/libnetconf2) | - | 229 | Dec 2026 | C NETCONF library from CESNET. |
 | 61 | [gnmi-gateway](https://github.com/openconfig/gnmi-gateway) | - | 158 | Sep 2026 | Distributed, highly available gNMI telemetry gateway from OpenConfig. |
 | 61 | [nokia-netconf-yang-operations](https://github.com/karneliuk-com/nokia-netconf-yang-operations) | Nokia | 4 | Nov 2022 | Practical examples for operating Nokia SR OS routers via NETCONF/YANG. |
+| 61 | [OpenConfig gNOI](https://github.com/openconfig/gnoi) | - | 197 | Nov 2026 | OpenConfig gRPC Network Operations Interface implementation and definitions for operational tasks such as certificate... |
+| 60 | [Infix](https://github.com/kernelkit/infix) | - | 104 | Dec 2026 | Immutable, YANG-native Linux NOS that turns any ARM or x86 device (Raspberry Pi to enterprise switches) into a... |
 | 60 | [OpenConfig Public Models](https://github.com/openconfig/public) | - | 1k | Dec 2026 | Official vendor-neutral YANG model and documentation repository developed by network operators for programmatic network... |
 | 59 | [pyang](https://github.com/mbj4668/pyang) | - | 573 | Nov 2026 | YANG validator and converter. |
 | 58 | [Lemming](https://github.com/openconfig/lemming) | - | 47 | Dec 2026 | OpenConfig reference device implementation supporting gNMI, gNOI, gRIBI, P4RT, BGP, and IS-IS. |
@@ -42,35 +44,33 @@ Model-driven management: clients, libraries, YANG models and tooling. 80 tools, 
 | 57 | [gNXI Tools](https://github.com/google/gnxi) | - | 288 | Aug 2026 | Google's gRPC Network Management/Operations Interface Tools. |
 | 57 | [Goyang](https://github.com/openconfig/goyang) | - | 244 | Oct 2026 | OpenConfig YANG parser/compiler for Go. |
 | 57 | [Inmanta](https://github.com/inmanta/inmanta-core) | - | 28 | Dec 2026 | Infrastructure orchestration and automation tool with intent-based desired-state model. |
+| 57 | [ncdiff](https://github.com/CiscoTestAutomation/ncdiff) | - | 26 | Nov 2026 | Lightweight NETCONF diff engine (open sourced by Cisco). |
+| 57 | [yang.ncdiff](https://github.com/CiscoTestAutomation/yang) | - | 22 | Dec 2026 | NETCONF/YANG test framework with config diff capabilities. |
 | 56 | [damianoneill/net](https://github.com/damianoneill/net) | - | 18 | Jul 2026 | Go library implementing network management protocols including NETCONF, NETCONF notifications, SNMP, and CLI transport... |
 | 56 | [gNMIc Operator](https://github.com/gnmic/operator) | - | 12 | Dec 2026 | Kubernetes operator for deploying and managing gNMIc telemetry collectors at scale. |
 | 56 | [gribigo](https://github.com/openconfig/gribigo) | - | 16 | Dec 2026 | OpenConfig gRIBI client and in-memory server in Go. |
 | 56 | [lighty.io](https://github.com/PANTHEONtech/lighty) | - | 149 | Dec 2026 | Lightweight OpenDaylight runtime library for SDN. |
-| 56 | [OpenConfig gNOI](https://github.com/openconfig/gnoi) | - | 197 | Nov 2026 | OpenConfig gRPC Network Operations Interface implementation and definitions for operational tasks such as certificate... |
 | 56 | [srl-grpc-tunnel](https://github.com/karimra/srl-grpc-tunnel) | Nokia | 4 | Mar 2024 | SR Linux NDK application that adds OpenConfig gRPC tunnel support to Nokia SR Linux. |
 | 56 | [ygnmi](https://github.com/openconfig/ygnmi) | - | 13 | Oct 2026 | OpenConfig Go gNMI client library built on ygot-generated code. |
 | 55 | [Clixon](https://github.com/clicon/clixon) | - | 262 | Dec 2026 | YANG-based embedded framework for building NETCONF/RESTCONF/CLI into devices or apps. |
 | 55 | [Containerz (gNOI)](https://github.com/openconfig/containerz) | - | 7 | Nov 2026 | OpenConfig reference implementation for the gNOI Containerz service, enables deploying, starting, stopping, listing... |
-| 55 | [Infix](https://github.com/kernelkit/infix) | - | 104 | Dec 2026 | Immutable, YANG-native Linux NOS that turns any ARM or x86 device (Raspberry Pi to enterprise switches) into a... |
 | 55 | [OpenROADM MSA](https://github.com/OpenROADM/OpenROADM_MSA_Public) | - | 81 | Oct 2026 | Open ROADM Multi-Source Agreement YANG models and specifications for disaggregated optical transport (DWDM/ROADM). |
 | 54 | [ANX (Advanced NETCONF Explorer)](https://github.com/cisco-ie/anx) | - | 206 | Aug 2025 | Graphical explorer for YANG models on NETCONF devices. |
+| 54 | [Ondatra](https://github.com/openconfig/ondatra) | - | 72 | Dec 2026 | Open Network Device Automated Test Runner and API by OpenConfig. |
 | 54 | [yangson](https://github.com/CZ-NIC/yangson) | - | 56 | Dec 2026 | YANG data modeling language parser and validator. |
 | 53 | [Clixon Controller](https://github.com/clicon/clixon-controller) | - | 38 | Dec 2026 | Open-source NETCONF/YANG network controller for multi-vendor device management. |
 | 53 | [pyGNMI](https://github.com/akarneliuk/pygnmi) | - | 156 | Mar 2025 | Python gNMI client. Interact with network devices via gRPC Network Management Interface. |
 | 53 | [StratoWeave](https://github.com/stratoweave/stratoweave) | - | 42 | Dec 2026 | Open-source intent-based network orchestration platform contributed by Deutsche Telekom to Linux Foundation Networking. |
-| 52 | [ncdiff](https://github.com/CiscoTestAutomation/ncdiff) | - | 26 | Nov 2026 | Lightweight NETCONF diff engine (open sourced by Cisco). |
 | 52 | [netconf-cli](https://github.com/CESNET/netconf-cli) | - | 21 | Nov 2026 | Interactive console for working with YANG data. |
 | 52 | [OpenConfig Reference](https://github.com/openconfig/reference) | - | 162 | Apr 2026 | Reference implementations, specifications, and tooling for OpenConfig-based network management. |
 | 52 | [replayer](https://github.com/openconfig/replayer) | - | 2 | Sep 2026 | OpenConfig replay library for gNMI, gRIBI, and gNOI event logs. |
 | 52 | [SDC (sdctl)](https://github.com/sdcio/sdctl) | - | 2 | Nov 2026 | Schema Driven Configuration - cloud-native declarative config management for network devices using YANG schemas. |
 | 52 | [Splice](https://github.com/Open-Ireland-Testbed/splice) | - | 2 | Dec 2026 | Vendor-agnostic bridge that discovers NETCONF/YANG devices and exposes their telemetry through a gNMI server, with... |
-| 52 | [yang.ncdiff](https://github.com/CiscoTestAutomation/yang) | - | 22 | Dec 2026 | NETCONF/YANG test framework with config diff capabilities. |
 | 51 | [Arista OpenMgmt](https://github.com/aristanetworks/openmgmt) | - | 86 | May 2026 | Documentation and examples for OpenConfig, NETCONF, RESTCONF, gNMI with Arista EOS. |
 | 50 | [Rousette](https://github.com/CESNET/rousette) | - | 9 | Dec 2026 | Full RFC 8040 RESTCONF server built on top of sysrepo YANG datastore. |
 | 50 | [sysrepo-cpp](https://github.com/sysrepo/sysrepo-cpp) | - | 10 | Dec 2026 | C++23 RAII bindings for sysrepo's YANG-based datastore, covering data edits and retrieval, change/RPC/action... |
 | 50 | [YangScope](https://github.com/jkobierczynski/YangScope) | - | - | Oct 2026 | Cross-platform Qt and libyang YANG explorer with offline schema browsing, NETCONF over SSH, gNMI Get/Set/Subscribe... |
 | 49 | [oc-pyang](https://github.com/openconfig/oc-pyang) | - | 34 | Apr 2026 | OpenConfig plugins for the pyang YANG parser/validator. |
-| 49 | [Ondatra](https://github.com/openconfig/ondatra) | - | 72 | Dec 2026 | Open Network Device Automated Test Runner and API by OpenConfig. |
 | 49 | [yang-to-ngsi-ld](https://github.com/giros-dit/yang-to-ngsi-ld) | - | 4 | Jun 2026 | Research tool that translates YANG data models to NGSI-LD format to enable Network Digital Twin (NDT) solutions. |
 | 49 | [YAPYANG](https://github.com/nomios-opensource/yapyang) | - | 6 | Dec 2026 | Python package that helps translate YANG data models to Python. |
 | 48 | [netconf-go](https://github.com/nights99/netconf-go) | - | 3 | Oct 2026 | NETCONF CLI with tab completion and dynamic YANG module download. |

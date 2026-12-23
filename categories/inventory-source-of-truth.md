@@ -15,6 +15,7 @@ NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest sco
 | 57 | [NetBox FMS](https://github.com/jsenecal/netbox-fms) | - | 28 | Dec 2026 | NetBox fiber management plugin for cable construction, strand and splice planning, analyzed fiber paths, circuit... |
 | 57 | [netbox-wdm](https://github.com/jsenecal/netbox-wdm) | - | 19 | Dec 2026 | NetBox plugin for ITU DWDM/CWDM channel plans, ROADM editing, modular WDM chassis, wavelength services, and end-to-end... |
 | 56 | [NetBox Optical](https://github.com/eronlloyd/netbox-optical) | - | 17 | Dec 2026 | NetBox plugin for optical network modeling and testing. |
+| 56 | [Validity](https://github.com/amyasnikov/validity) | - | 185 | Oct 2026 | NetBox plugin for writing compliance 'auto-tests' for network devices. |
 | 55 | [Grist](https://github.com/gristlabs/grist-core) | - | 12.2k | Dec 2026 | Relational spreadsheet with Python formulas and a REST API. |
 | 55 | [netbox-librenms-plugin](https://github.com/bonzo81/netbox-librenms-plugin) | - | 116 | Dec 2026 | NetBox plugin that syncs data bidirectionally between LibreNMS and NetBox. |
 | 55 | [Orb Agent (NetBox Labs)](https://github.com/netboxlabs/orb-agent) | - | 113 | Dec 2026 | Lightweight network observability and discovery agent from NetBox Labs, part of the NetBox Discovery solution. |
@@ -29,7 +30,6 @@ NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest sco
 | 47 | [phpIPAM](https://github.com/phpipam/phpipam) | - | 2.8k | Dec 2026 | Open-source web IP address management (IPAM). |
 | 46 | [NetBox Lifecycle](https://github.com/DanSheps/netbox-lifecycle) | - | 126 | Nov 2026 | NetBox plugin for tracking hardware End-of-Life (EOL), End-of-Support (EOS), and support contracts. |
 | 46 | [Network Importer](https://github.com/networktocode/network-importer) | - | 181 | Nov 2025 | Tool/library to analyze and synchronize an existing network with a Network Source of Truth (SOT). |
-| 46 | [Validity](https://github.com/amyasnikov/validity) | - | 185 | Oct 2026 | NetBox plugin for writing compliance 'auto-tests' for network devices. |
 | 44 | [NetBox Device View](https://github.com/peterbaumert/netbox-device-view) | - | 70 | Dec 2026 | NetBox plugin that renders a visual CSS grid representation of a device's physical ports and interfaces on the device... |
 | 44 | [netbox-branching](https://github.com/netboxlabs/netbox-branching) | - | 162 | Dec 2026 | Official NetBox Labs plugin implementing git-like branching functionality for NetBox. |
 | 43 | [netcfgbu](https://github.com/jeremyschulman/netcfgbu) | - | 105 | Feb 2021 | Async network configuration backup tool using SSH. |
@@ -42,5 +42,5 @@ NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest sco
 | 36 | [Rackula](https://github.com/RackulaLives/Rackula) | - | 1.9k | Dec 2026 | Open-source drag-and-drop rack layout designer that runs entirely in the browser. |
 | 34 | [nipap](https://github.com/SpriteLink/NIPAP) | - | 591 | Dec 2026 | Sleek, intuitive and powerful IP address management system for large-scale networks. |
 | 34 | [NSoT](https://github.com/dropbox/nsot) | - | 409 | Feb 2024 | Network Source of Truth database by Dropbox. |
+| 33 | [Kuwaiba](https://sourceforge.net/projects/kuwaiba/) | - | - | - | Enterprise-grade open source network inventory and CMDB specifically designed for telecom and IT infrastructure. |
 | 33 | [NetBox MCP RW](https://github.com/alexkiwi1/netbox-mcp-rw) | - | 18 | Sep 2025 | First Model Context Protocol (MCP) server with full read AND write capabilities for NetBox. |
-| 23 | [Kuwaiba](https://sourceforge.net/projects/kuwaiba/) | - | - | - | Enterprise-grade open source network inventory and CMDB specifically designed for telecom and IT infrastructure. |

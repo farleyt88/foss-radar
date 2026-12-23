@@ -126,15 +126,21 @@ FOCUS_GROUPS = [
      r"ntp|timing|protection relays?"),
     ("telemetry and monitoring", 20,
      r"telemetry|snmp|netflow|sflow|ipfix|syslog|prometheus|grafana|telegraf|influxdb|"
-     r"opentelemetry|monitoring|observability|exporter|time[- ]series|metrics"),
+     r"opentelemetry|monitoring|observability|exporter|time[- ]series|metrics|traceroute|"
+     r"otdr|fib(er|re)|pcaps?|packet captures?|wireshark"),
     ("network automation", 20,
      r"ansible|nornir|napalm|netmiko|scrapli|network automation|netdevops|provisioning|"
-     r"config(uration)? (backups?|management)|oxidized|rancid|batfish|containerlab"),
+     r"config(uration)? (backups?|management|compliance|parsers?)|oxidized|rancid|batfish|"
+     r"containerlab|network devices?|network config(uration)?s?|show commands?|cli output|"
+     r"textfsm|ntc-templates|ttp|pyats|genie|acls?"),
     ("alarms, logs and events", 20,
      r"alarms?|fault management|snmp traps?|event correlation|alertmanager|alerting|on-call|"
      r"logs?|logging"),
     ("routing", 15,
      r"bgp|ospf|rpki|bmp|looking glass|route servers?|routing"),
+    ("labs and emulation", 15,
+     r"emulat\w*|simulat\w*|virtual routers?|network labs?|traffic generators?|gns3|eve-ng|"
+     r"mininet|network tests?|network testing"),
     ("inventory and topology", 15,
      r"netbox|nautobot|source of truth|ipam|inventory|topology|grist|lldp|diagrams?"),
     ("mentions a target vendor", 10,

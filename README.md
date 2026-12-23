@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->632<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->625<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -37,9 +37,9 @@ If you're on my team, start with the top 25, then check the vendor list for what
 | 20 | [rconfig-sim](https://github.com/rconfig/rconfig-sim) | 75 | Labs, Emulation & Testing | Ciena | 10 | High-density network device simulator for load-testing NMS and configuration collection at scale... |
 | 21 | [SR Linux Container Image](https://github.com/nokia/srlinux-container-image) | 75 | Labs, Emulation & Testing | Nokia | 104 | Official Nokia repository for the freely distributed SR Linux container image. |
 | 22 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | 75 | NETCONF, YANG & gNMI | Nokia | 11 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
-| 23 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | 74 | NETCONF, YANG & gNMI | Nokia | 6 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and... |
-| 24 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | 73 | Telemetry & Monitoring | Nokia | 32 | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics. |
-| 25 | [fcling](https://github.com/srl-labs/fcling) | 73 | Telemetry & Monitoring | Nokia | 3 | Async gNMI CLI and streaming observability engine for Nokia SR Linux fabrics. |
+| 23 | [moler](https://github.com/nokia-steward/moler) | 74 | Automation & Config Management | Nokia | 59 | Nokia's Python library for building automated network tests. |
+| 24 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | 74 | NETCONF, YANG & gNMI | Nokia | 6 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and... |
+| 25 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | 73 | Telemetry & Monitoring | Nokia | 32 | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics. |
 <!-- /radar:top -->
 
 Everything else is in [CATALOG.md](CATALOG.md), or browse by area below.
@@ -98,7 +98,7 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [Timing & Sync](categories/timing-sync.md) | 9 | PTP, NTP and synchronization. |
 | [Utility & OT Protocols](categories/utility-ot.md) | 19 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
 | [AI & MCP Tools](categories/ai-mcp.md) | 24 | MCP servers and AI assistants aimed at network operations. |
-| [Platform & Self-Hosted](categories/platform-self-hosted.md) | 16 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
+| [Platform & Self-Hosted](categories/platform-self-hosted.md) | 9 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
 <!-- /radar:areas -->
 
 ## By vendor
@@ -166,7 +166,7 @@ Every tool gets a score out of 100, built from three parts:
 | Part | Max | What earns points |
 |------|----:|-------------------|
 | Vendor fit | 30 | 20 for verified support for one of our vendors, 30 for two or more. |
-| Network focus | 30 | The weight of the strongest match: 25 for model-driven management (NETCONF/YANG/gNMI), transport (MPLS, EVPN, optical, microwave) or utility/OT and timing, 20 for telemetry, automation or alarms and logs, 15 for routing or inventory and topology. Plus 5 if it touches more than one. Piling more keywords into a description doesn't raise it. |
+| Network focus | 30 | The weight of the strongest match: 25 for model-driven management (NETCONF/YANG/gNMI), transport (MPLS, EVPN, optical, microwave) or utility/OT and timing, 20 for telemetry, automation or alarms and logs, 15 for routing, labs or inventory and topology. Plus 5 if it touches more than one. Piling more keywords into a description doesn't raise it. |
 | Project health | 40 | Stars on a log scale (up to 20), how recently it was pushed to (up to 12), a recognized license (5) and not being a fork (3). |
 
 A few rules behind it:

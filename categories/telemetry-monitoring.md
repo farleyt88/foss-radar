@@ -14,6 +14,7 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 71 | [Nokia SONiC Platform Support](https://github.com/nokia-steward/sonic-platform) | Nokia | 12 | Dec 2026 | Official Nokia SONiC platform monitoring implementation for Nokia data-center hardware, including platform health and... |
 | 70 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | - | 18.4k | Dec 2026 | Fast, cost-effective, and scalable time series database and monitoring solution. |
 | 68 | [nDPI](https://github.com/ntop/nDPI) | - | 4.7k | Dec 2026 | Open Deep Packet Inspection library from ntop, used under the hood in ntopng, Wireshark, and dozens of commercial... |
+| 66 | [ttl](https://github.com/lance0/ttl) | - | 1.5k | Dec 2026 | Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. |
 | 65 | [Beszel](https://github.com/henrygd/beszel) | - | 28.3k | Dec 2026 | Lightweight self-hosted server monitoring hub. |
 | 65 | [Coroot](https://github.com/coroot/coroot) | - | 8.1k | Dec 2026 | Open-source observability and APM tool with AI-powered Root Cause Analysis. |
 | 65 | [Grafana](https://github.com/grafana/grafana) | - | 78.7k | Dec 2026 | Dashboards and alerting for metrics, logs and traces. |
@@ -32,7 +33,6 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 62 | [Icinga](https://github.com/Icinga/icinga2) | - | 2.3k | Dec 2026 | Network monitoring with real-time graphing, topology maps, bandwidth monitoring, and trend prediction. |
 | 62 | [LibreNMS](https://github.com/librenms/librenms) | - | 5.1k | Dec 2026 | Auto-discovering network monitoring with alerting. |
 | 62 | [OneUptime](https://github.com/OneUptime/oneuptime) | - | 7.9k | Dec 2026 | Complete open-source monitoring and observability platform. |
-| 61 | [ttl](https://github.com/lance0/ttl) | - | 1.5k | Dec 2026 | Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. |
 | 60 | [Checkmate](https://github.com/bluewave-labs/Checkmate) | - | 11.2k | Dec 2026 | Self-hosted open-source uptime and infrastructure monitoring platform. |
 | 60 | [InfluxDB](https://github.com/influxdata/influxdb) | - | 31.9k | Dec 2026 | Time-series database for metrics, events, and real-time analytics. |
 | 60 | [Kubeshark](https://github.com/kubeshark/kubeshark) | - | 12.2k | Dec 2026 | Cluster-wide network observability for Kubernetes. |
@@ -43,6 +43,7 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 60 | [suzieq](https://github.com/netenglabs/suzieq) | - | 912 | Dec 2026 | Software for network observability and understanding. |
 | 60 | [Telegraf](https://github.com/influxdata/telegraf) | - | 18k | Dec 2026 | Plugin-driven agent for collecting and reporting metrics. |
 | 60 | [terraform-provider-snmp-v1alpha1](https://github.com/nokia-eda/terraform-provider-snmp-v1alpha1) | Nokia | - | Oct 2026 | Official Nokia EDA Terraform provider for SNMP resources. |
+| 60 | [Trippy](https://github.com/fujiapple852/trippy) | - | 8.3k | Dec 2026 | Modern network diagnostic tool combining traceroute and ping with a beautiful TUI. |
 | 60 | [Upright](https://github.com/basecamp/upright) | - | 854 | Dec 2026 | Self-hosted synthetic monitoring system from 37signals (Basecamp/HEY). |
 | 59 | [NetClaw](https://github.com/automateyournetwork/netclaw) | - | 765 | Dec 2026 | CCIE-level AI network engineering agent built on OpenClaw with 82 skills and 37 MCP server backends. |
 | 59 | [OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) | - | 5.1k | Dec 2026 | Extended OpenTelemetry Collector distribution with a large receiver/exporter ecosystem. |
@@ -107,10 +108,13 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 49 | [Shawk](https://github.com/yuuki/shawk) | - | 59 | Dec 2026 | Socket-based tracing system for discovering network service dependencies. |
 | 49 | [srl-sros-telemetry-lab](https://github.com/srl-labs/srl-sros-telemetry-lab) | - | 28 | Sep 2025 | Interactive streaming telemetry lab with Nokia SR Linux and SR OS in a Clos fabric topology. |
 | 49 | [Steward](https://github.com/braedonsaunders/steward) | - | 6 | Oct 2026 | Self-hosted IT operations control plane for small networks. |
+| 49 | [Thola](https://github.com/inexio/thola) | - | 299 | Dec 2025 | Go-based tool for monitoring network devices, primarily via SNMP. |
 | 48 | [flowcus](https://github.com/consi/flowcus) | - | 32 | Nov 2026 | High-performance NetFlow/IPFIX collector with an embedded database and query interface. |
 | 48 | [Lagident](https://github.com/nook24/lagident) | - | 213 | Jan 2026 | Lightweight latency and packet-loss monitor that continuously pings targets and helps surface anomalies across a... |
 | 48 | [mermin](https://github.com/elastiflow/mermin) | - | 38 | Dec 2026 | Kubernetes-native network observability tool that uses eBPF to auto-instrument network traffic and export it as Flow... |
+| 48 | [networkdevice-monitor](https://github.com/robotneo/networkdevice-monitor) | - | 176 | May 2025 | Self-hosted network device monitoring stack built on Prometheus and SNMP Exporter. |
 | 48 | [Theia](https://github.com/antrea-io/theia) | - | 45 | Dec 2026 | Open source network observability platform for Kubernetes from the Antrea project. |
+| 48 | [Trishul SNMP Studio](https://github.com/tosumitdhaka/trishul-snmp) | - | 3 | Dec 2026 | Modern web-based SNMP management platform. |
 | 47 | [NetObserv CLI](https://github.com/netobserv/netobserv-cli) | - | 26 | Dec 2026 | Kubernetes/OpenShift CLI tool for network observability. |
 | 47 | [Sparrow](https://github.com/telekom/sparrow) | - | 25 | Dec 2026 | Infrastructure and network information monitoring tool from Deutsche Telekom. |
 | 47 | [SRv6 FlexAlgo Telemetry Lab](https://github.com/sros-labs/srv6-flexalgo-telemetry-lab) | - | 15 | Jan 2026 | Containerlab demo for Nokia SR OS SRv6 + FlexAlgo with gNMIc, Prometheus, and Grafana. |
@@ -123,12 +127,10 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 46 | [vMark](https://github.com/xmas-ar/vMark) | - | 6 | Jun 2025 | Carrier Ethernet demarcation management system for vMark-node endpoints. |
 | 45 | [Lachesis](https://github.com/bigstack-oss/lachesis) | - | 10 | Nov 2026 | eBPF network telemetry daemon for OVN-based OpenStack that attributes traffic per tenant, zone, and direction... |
 | 45 | [OpenTelemetry Infinity](https://github.com/netboxlabs/opentelemetry-infinity) | - | 11 | Dec 2026 | Wrapper/orchestrator for spinning up ephemeral otelcol-contrib instances via REST policies. |
+| 45 | [pcaptoparquet](https://github.com/nokia-steward/pcaptoparquet) | - | 7 | Sep 2026 | CLI and Python package that converts PCAP captures to Parquet, CSV, or JSON for analysis, with GTP-U and VXLAN decoding... |
 | 45 | [sonic-exporter](https://github.com/vinted/sonic-exporter) | - | 11 | Oct 2026 | Prometheus exporter for SONiC network switches. |
 | 45 | [Vantage](https://github.com/jp2195/vantage) | - | - | Dec 2026 | BMP (RFC 7854) collector and BGP routing observability platform with live topology, Looking Glass queries, route and... |
 | 44 | [NetOpsKube](https://github.com/CSPDevLabs/NetOpsKube) | - | 6 | Dec 2026 | Kubernetes-based NetOps platform for deploying network automation, observability, and configuration management apps... |
-| 44 | [Thola](https://github.com/inexio/thola) | - | 299 | Dec 2025 | Go-based tool for monitoring network devices, primarily via SNMP. |
-| 43 | [networkdevice-monitor](https://github.com/robotneo/networkdevice-monitor) | - | 176 | May 2025 | Self-hosted network device monitoring stack built on Prometheus and SNMP Exporter. |
-| 43 | [Trishul SNMP Studio](https://github.com/tosumitdhaka/trishul-snmp) | - | 3 | Dec 2026 | Modern web-based SNMP management platform. |
 | 42 | [NetXMS Grafana Datasource](https://github.com/netxms/grafana-datasource) | - | 2 | Dec 2026 | Grafana data source plugin for NetXMS, useful for pulling network and infrastructure monitoring data into Grafana... |
 | 42 | [opennms-api-wrapper](https://github.com/cnewkirk/python-opennms) | - | 1 | Aug 2026 | Unofficial Python 3 client for the OpenNMS REST API (Horizon 35+ / Meridian 2024.3+). |
 | 42 | [Riptide](https://github.com/Riptide-Labs/riptide) | - | 2 | Dec 2026 | Network traffic analysis platform for NetFlow v5/v9, IPFIX, and sFlow backed by ClickHouse and Grafana, with... |
@@ -140,13 +142,11 @@ Collectors, exporters, time-series storage, flow and dashboards. 144 tools, high
 | 40 | [pingraph](https://github.com/vdw/pingraph) | - | - | Oct 2026 | Modern self-hosted network latency monitor for homelabs and small infrastructure estates. |
 | 40 | [Scanlyne](https://github.com/Josperdo/scanlyne) | - | - | Jul 2026 | Lightweight network change detection built on nmap. |
 | 40 | [snmpcollector](https://github.com/toni-moreno/snmpcollector) | - | 303 | Dec 2023 | Generic SNMP collector with web administration for InfluxDB-backed monitoring. |
-| 40 | [Trippy](https://github.com/fujiapple852/trippy) | - | 8.3k | Dec 2026 | Modern network diagnostic tool combining traceroute and ping with a beautiful TUI. |
 | 39 | [NTC NetBox Plugin Metrics Extension](https://github.com/networktocode/ntc-netbox-plugin-metrics-ext) | - | 40 | Sep 2023 | NetBox plugin that improves NetBox instrumentation and exposes additional metrics, including application metrics and RQ... |
 | 39 | [wisp-network-automation-lab](https://github.com/Murashidzi/wisp-network-automation-lab) | - | - | Mar 2026 | Small-scale WISP design and automation lab with MikroTik provisioning, PPPoE/RADIUS workflows, VRRP core design, CGNAT... |
+| 37 | [OpenOTDR](https://github.com/BaldrAI/OpenOTDR) | - | 57 | Aug 2024 | Open source OTDR reporting tool for fiber test results. |
 | 36 | [NetGraf](https://github.com/esnet/netgraf) | - | 7 | May 2022 | End-to-end ML-driven network performance monitoring system from ESnet. |
 | 36 | [networkmonitoring](https://github.com/yzmar4real/networkmonitoring) | - | 3 | Mar 2023 | Python/PYATS-based network monitoring repo focused on observability, assurance, and automation. |
 | 36 | [perspectiv](https://github.com/perspectiv-net/perspectiv) | - | - | May 2026 | Self-hosted network monitoring platform for small and mid-market IT teams. |
 | 36 | [privacynet](https://github.com/cwccie/privacynet) | - | - | Feb 2026 | Privacy-preserving network telemetry toolkit, IP anonymization (prefix-preserving, truncation, random), flow... |
 | 32 | [snmp-to-otel](https://github.com/avozda/snmp-to-otel) | - | - | Nov 2025 | SNMP gauge metric exporter for OpenTelemetry in C++. |
-| 25 | [pcaptoparquet](https://github.com/nokia-steward/pcaptoparquet) | - | 7 | Sep 2026 | CLI and Python package that converts PCAP captures to Parquet, CSV, or JSON for analysis, with GTP-U and VXLAN decoding... |
-| 17 | [OpenOTDR](https://github.com/BaldrAI/OpenOTDR) | - | 57 | Aug 2024 | Open source OTDR reporting tool for fiber test results. |

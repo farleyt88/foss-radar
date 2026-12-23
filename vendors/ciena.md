@@ -36,5 +36,5 @@ These mention Ciena, but I haven't found proof of support in the project itself 
 | 58 | [Itential MCP Server](https://github.com/itential/itential-mcp) | AI & MCP Tools | - | 36 | Dec 2026 | MCP (Model Context Protocol) server providing 56+ tools for connecting LLMs to network automation workflows. |
 | 58 | [Oxidized](https://github.com/ytti/oxidized) | Config Backup & Analysis | - | 3.7k | Dec 2026 | Network device configuration backup tool. |
 | 56 | [GtExporter](https://github.com/automixer/gtexporter) | Telemetry & Monitoring | - | 12 | Oct 2026 | YANG data-model-aware gNMI streaming telemetry exporter for Prometheus. |
+| 54 | [ntc-templates](https://github.com/networktocode/ntc-templates) | Automation & Config Management | - | 1.3k | Dec 2026 | TextFSM templates for parsing network device CLI output. |
 | 41 | [Capsule](https://github.com/modhari/Capsule) | Telemetry & Monitoring | - | - | May 2026 | Multivendor network telemetry and host observability system built on gRPC gNMI, OpenConfig, and incremental capability... |
-| 34 | [ntc-templates](https://github.com/networktocode/ntc-templates) | Automation & Config Management | - | 1.3k | Dec 2026 | TextFSM templates for parsing network device CLI output. |

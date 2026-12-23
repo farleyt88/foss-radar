@@ -161,5 +161,54 @@
     "category": "Network Automation",
     "reason": "archived on GitHub",
     "retired": "2026-12-23"
+  },
+  {
+    "name": "Atuin",
+    "url": "https://github.com/atuinsh/atuin",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Databasus",
+    "url": "https://github.com/databasus/databasus",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Zellij",
+    "url": "https://github.com/zellij-org/zellij",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "AFFiNE",
+    "url": "https://github.com/toeverything/AFFiNE",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Airbyte",
+    "url": "https://github.com/airbytehq/airbyte",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Dremio",
+    "url": "https://github.com/dremio/dremio-oss",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Taiga",
+    "url": "https://github.com/kaleidos-ventures/taiga",
+    "category": "Platform & Self-Hosted",
+    "reason": "off-topic, not a network tool",
+    "retired": "2026-12-23"
   }
 ]

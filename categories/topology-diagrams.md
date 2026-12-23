@@ -10,6 +10,7 @@ Topology discovery, network maps, weathermaps and diagram tools. 28 tools, highe
 | 64 | [Homelable](https://github.com/Pouzor/homelable) | - | 6.1k | Dec 2026 | Self-hosted infrastructure visualization with interactive network diagrams and live status monitoring. |
 | 64 | [Scanopy](https://github.com/scanopy/scanopy) | - | 6.1k | Dec 2026 | Self-hosted network discovery and documentation tool that automatically scans networks, identifies hosts and services... |
 | 60 | [L0p4Map](https://github.com/HaxL0p4/L0p4Map) | - | 1.2k | Jul 2026 | Network monitoring and visualization tool combining high-speed ARP discovery with nmap integration and real-time... |
+| 58 | [Network Sketcher](https://github.com/cisco-open/network-sketcher) | - | 434 | Dec 2026 | AI-powered network diagram generator by Cisco Open. |
 | 58 | [nokia-config-visualizer](https://github.com/20eung/nokia-config-visualizer) | Nokia | 1 | Jun 2026 | Web-based Nokia device configuration visualizer. |
 | 57 | [Circuit Breaker](https://github.com/BlkLeg/CircuitBreaker) | - | 214 | Dec 2026 | Self-hosted homelab/infrastructure visualization platform. |
 | 57 | [openwisp-network-topology](https://github.com/openwisp/openwisp-network-topology) | - | 290 | Dec 2026 | Network topology collector and visualizer. |
@@ -21,7 +22,7 @@ Topology discovery, network maps, weathermaps and diagram tools. 28 tools, highe
 | 51 | [WeathermapNG](https://github.com/lance0/weathermapNG) | - | 17 | Dec 2026 | LibreNMS plugin for real-time topology and traffic visualization, with LLDP/CDP discovery, RRD metrics, alerts... |
 | 50 | [drawthe.net](https://github.com/cidrblock/drawthe.net) | - | 1.2k | Dec 2026 | Draw network diagrams from YAML. |
 | 50 | [NetBox Topology Views](https://github.com/netbox-community/netbox-topology-views) | - | 1.1k | Dec 2026 | NetBox plugin for network topology visualization. |
-| 48 | [Network Sketcher](https://github.com/cisco-open/network-sketcher) | - | 434 | Dec 2026 | AI-powered network diagram generator by Cisco Open. |
+| 48 | [N2G (Need To Graph)](https://github.com/dmulyalin/N2G) | - | 178 | Apr 2025 | Generate network diagrams in GraphML, draw.io or JSON from structured data or CLI output. |
 | 47 | [FossFLOW](https://github.com/Abrar74774/FossFLOW) | - | 239 | Dec 2026 | Open-source isometric infrastructure diagramming tool for creating beautiful, hand-crafted infrastructure diagrams. |
 | 47 | [inet-henge](https://github.com/codeout/inet-henge) | - | 266 | Dec 2026 | Generate d3.js network diagrams from JSON. |
 | 47 | [natlas](https://github.com/MJL85/natlas) | - | 565 | Apr 2023 | Network Atlas - automated network discovery and SVG diagram generation using SNMP, CDP, and LLDP. |
@@ -29,7 +30,6 @@ Topology discovery, network maps, weathermaps and diagram tools. 28 tools, highe
 | 42 | [OpenNetworkDiagram](https://github.com/jcreek/OpenNetworkDiagram) | - | 24 | Nov 2026 | Declarative, self-hosted containerized tool for visualizing and managing network architecture diagrams. |
 | 41 | [netoviz](https://github.com/corestate55/netoviz) | - | 40 | Jan 2023 | RFC8345-based Network Topology Visualizer with multi-layer views (D3.js). |
 | 39 | [NetStruct](https://github.com/IT-4-ALL/NetStruct) | - | 2 | Apr 2025 | Browser-based network planning and visualization tool. |
-| 38 | [N2G (Need To Graph)](https://github.com/dmulyalin/N2G) | - | 178 | Apr 2025 | Generate network diagrams in GraphML, draw.io or JSON from structured data or CLI output. |
 | 37 | [Weathermap-NG](https://github.com/utahsaint-org/weathermap-ng) | - | 5 | Jun 2023 | Modern network weathermap web application showing link utilization, optical power, and link health on logical maps. |
 | 36 | [Atlas](https://github.com/karam-ajaj/atlas) | - | 1.4k | Jul 2026 | Full-stack containerized tool to scan, analyze, and visualize network infrastructure. |
 | 35 | [drawio-network-plot](https://github.com/amrelhusseiny/drawio_network_plot) | - | 32 | Aug 2025 | Python library for programmatically creating Draw.io network topology diagrams. |
