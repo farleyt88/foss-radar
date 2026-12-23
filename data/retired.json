@@ -1,0 +1,165 @@
+[
+  {
+    "name": "Nokia YANG Tree",
+    "url": "https://github.com/hellt/nokia-yangtree",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "ciscoconfparse",
+    "url": "https://github.com/mpenning/ciscoconfparse",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "EasySNMP",
+    "url": "https://github.com/easysnmp/easysnmp",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Jerikan",
+    "url": "https://github.com/jerikan-network/cmdb",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Cidr",
+    "url": "https://github.com/renard/cidr",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Sweet",
+    "url": "https://github.com/AppliedTrust/sweet",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "pyfg",
+    "url": "https://github.com/spotify/pyfg",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "meshnet-cni",
+    "url": "https://github.com/networkop/meshnet-cni",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "fcli",
+    "url": "https://github.com/srl-labs/fcli",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23",
+    "successor": "https://github.com/srl-labs/fcling"
+  },
+  {
+    "name": "Orb",
+    "url": "https://github.com/orb-community/orb",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "OpenFTTH",
+    "url": "https://github.com/DAXGRID/open-ftth-frontend",
+    "category": "Infrastructure",
+    "reason": "repository no longer exists",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "OpenTelemetry eBPF Network",
+    "url": "https://github.com/open-telemetry/opentelemetry-network",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "advanced-network-topology-mapper",
+    "url": "https://github.com/x0VIER/advanced-network-topology-mapper",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "vscode-containerlab",
+    "url": "https://github.com/srl-labs/vscode-containerlab",
+    "category": "Network Simulation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "clio",
+    "url": "https://github.com/openconfig/clio",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Orb Discovery",
+    "url": "https://github.com/netboxlabs/orb-discovery",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "open-scd",
+    "url": "https://github.com/openscd/open-scd",
+    "category": "Utility Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Nokia Ansible Networking Collections",
+    "url": "https://github.com/nokia-steward/ansible-networking-collections",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Grafana Network Weathermap",
+    "url": "https://github.com/knightss27/grafana-network-weathermap",
+    "category": "Observability",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "Gantry",
+    "url": "https://github.com/NLnetLabs/gantry",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "bonsai",
+    "url": "https://github.com/g-arjuna/bonsai",
+    "category": "Observability",
+    "reason": "repository no longer exists",
+    "retired": "2026-12-23"
+  },
+  {
+    "name": "nokia/pygnmi",
+    "url": "https://github.com/nokia/pygnmi",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23",
+    "successor": "https://github.com/jpcuckovi/pygnmi"
+  },
+  {
+    "name": "gnmitest",
+    "url": "https://github.com/openconfig/gnmitest",
+    "category": "Network Automation",
+    "reason": "archived on GitHub",
+    "retired": "2026-12-23"
+  }
+]
