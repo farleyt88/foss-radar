@@ -22,9 +22,9 @@ Model-driven management: clients, libraries, YANG models and tooling. 80 tools, 
 | 72 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Nokia | 18 | Feb 2026 | Web portal for browsing Nokia SR Linux YANG models. |
 | 71 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | Nokia | 18 | Dec 2026 | Official Nokia repository of YANG models for configuration and management across Nokia products, using git submodules... |
 | 69 | [pygnmi-ng](https://github.com/jpcuckovi/pygnmi) | Nokia | 1 | Dec 2026 | Maintained BSD-3-Clause fork of pyGNMI (successor to the stale akarneliuk/pygnmi), published on PyPI as pygnmi-ng. |
-| 67 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | Nokia | 14 | Dec 2025 | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. |
 | 65 | [cienasaos10ncc](https://github.com/lucasw-eng/cienasaos10ncc) | Ciena | 4 | May 2025 | Python library for interacting with Ciena SAOS 10 devices via NETCONF/YANG. |
 | 64 | [OpenConfig gNMI](https://github.com/openconfig/gnmi) | - | 622 | Sep 2026 | gRPC Network Management Interface specification and reference implementation. |
+| 63 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | Nokia | 14 | Dec 2025 | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. |
 | 62 | [Ciena gNMI C++ Client](https://github.com/ciena/gNMI-cpp-client) | Ciena | 5 | Jan 2023 | Official sample gNMI client from Ciena written in C++. |
 | 62 | [libnetconf2](https://github.com/CESNET/libnetconf2) | - | 229 | Dec 2026 | C NETCONF library from CESNET. |
 | 61 | [gnmi-gateway](https://github.com/openconfig/gnmi-gateway) | - | 158 | Sep 2026 | Distributed, highly available gNMI telemetry gateway from OpenConfig. |

@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->625<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->626<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -39,7 +39,7 @@ If you're on my team, start with the top 25, then check the vendor list for what
 | 22 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | 75 | NETCONF, YANG & gNMI | Nokia | 11 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 23 | [moler](https://github.com/nokia-steward/moler) | 74 | Automation & Config Management | Nokia | 59 | Nokia's Python library for building automated network tests. |
 | 24 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | 74 | NETCONF, YANG & gNMI | Nokia | 6 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and... |
-| 25 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | 73 | Telemetry & Monitoring | Nokia | 32 | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics. |
+| 25 | [agentic-netops-srl](https://github.com/mairp/agentic-netops-srl) | 73 | AI & MCP Tools | Nokia | 3 | Agentic NetOps on Nokia SR Linux: a guarded multi-agent intent tier provisions EVPN/VXLAN services... |
 <!-- /radar:top -->
 
 Everything else is in [CATALOG.md](CATALOG.md), or browse by area below.
@@ -97,7 +97,7 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [Labs, Emulation & Testing](categories/labs-testing.md) | 48 | Containerlab and other emulators, simulators, traffic generators and test frameworks. |
 | [Timing & Sync](categories/timing-sync.md) | 9 | PTP, NTP and synchronization. |
 | [Utility & OT Protocols](categories/utility-ot.md) | 19 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
-| [AI & MCP Tools](categories/ai-mcp.md) | 24 | MCP servers and AI assistants aimed at network operations. |
+| [AI & MCP Tools](categories/ai-mcp.md) | 25 | MCP servers and AI assistants aimed at network operations. |
 | [Platform & Self-Hosted](categories/platform-self-hosted.md) | 9 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
 <!-- /radar:areas -->
 
@@ -108,7 +108,7 @@ These only include tools where the project itself shows support for the platform
 <!-- radar:vendors -->
 ### Nokia
 
-78 verified, top 10 shown. [Full page](vendors/nokia.md)
+79 verified, top 10 shown. [Full page](vendors/nokia.md)
 
 | Tool | Score | Area | What it does |
 |------|------:|------|--------------|

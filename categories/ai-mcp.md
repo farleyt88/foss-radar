@@ -1,12 +1,13 @@
 # AI & MCP Tools
 
-MCP servers and AI assistants aimed at network operations. 24 tools, highest score first.
+MCP servers and AI assistants aimed at network operations. 25 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
 | Score | Tool | Verified for | Stars | Last push | What it does |
 |------:|------|--------------|------:|-----------|--------------|
 | 75 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | Nokia | 10 | Dec 2026 | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/version detection... |
+| 73 | [agentic-netops-srl](https://github.com/mairp/agentic-netops-srl) | Nokia | 3 | Dec 2026 | Agentic NetOps on Nokia SR Linux: a guarded multi-agent intent tier provisions EVPN/VXLAN services as declarative... |
 | 70 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | Nokia | - | Sep 2026 | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compatible AI client. |
 | 70 | [nokia-yang-mcp](https://github.com/coolexer/nokia-yang-mcp) | Nokia | - | Sep 2026 | MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's published YANG browser data... |
 | 70 | [yangmap](https://github.com/FODYZ/yangmap) | Nokia | - | Oct 2026 | Offline CLI and MCP server that fetches vendor YANG bundles and searches or validates version-aware gNMI paths for... |

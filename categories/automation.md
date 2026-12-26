@@ -85,7 +85,6 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 52 | [Rconfig](https://github.com/rconfig/rconfig) | - | 227 | Dec 2026 | Free, open source network device configuration management. |
 | 52 | [SR Linux JSON-RPC Ansible Examples](https://github.com/srl-labs/jsonrpc-ansible) | Nokia | 5 | Feb 2024 | Nokia SR Linux automation examples showing how to use Ansible with the SR Linux JSON-RPC API for state collection... |
 | 51 | [Finsy](https://github.com/byllyfish/finsy) | - | 13 | Dec 2026 | Async Python P4Runtime controller library with integrated gNMI support for managing programmable switches and reacting... |
-| 51 | [Network Automation Toolkit](https://github.com/network-automation/toolkit) | - | 132 | Jun 2026 | Ansible content collection for common network functions like dynamic documentation. |
 | 51 | [nornir-nautobot](https://github.com/nautobot/nornir-nautobot) | - | 39 | Dec 2026 | Nornir inventory and plugin bridge for Nautobot, letting Nautobot act as an automation inventory/source-of-truth for... |
 | 50 | [Ansible WebUI](https://github.com/O-X-L/ansible-webui) | - | 96 | Dec 2026 | Lightweight, self-hosted web UI for running Ansible playbooks locally. |
 | 50 | [nautobot-app-nornir](https://github.com/nautobot/nautobot-app-nornir) | - | 28 | Dec 2026 | Official Nautobot app providing a Nornir ORM-based inventory and credential manager. |
@@ -99,6 +98,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 48 | [f5-common-python](https://github.com/F5Networks/f5-common-python) | - | 263 | Apr 2026 | Python SDK for F5 BIG-IP configuration and monitoring via iControl REST API. |
 | 48 | [netconf-rs](https://github.com/jiegec/netconf-rs) | - | 4 | Oct 2026 | Rust library for NETCONF (RFC 6241). |
 | 48 | [Nokia EDA](https://github.com/nokia-eda/docs) | - | 36 | Dec 2026 | Nokia Event Driven Automation (EDA) documentation and examples. |
+| 47 | [Network Automation Toolkit](https://github.com/network-automation/toolkit) | - | 132 | Jun 2026 | Ansible content collection for common network functions like dynamic documentation. |
 | 47 | [nokia-eda-playground](https://github.com/nokia-eda/playground) | - | 25 | Dec 2026 | Official Nokia EDA (Event Driven Automation) playground environment, Makefile-driven lab setup with example topologies... |
 | 47 | [salt-nornir](https://github.com/dmulyalin/salt-nornir) | - | 27 | Oct 2026 | Salt proxy minion for network management using Nornir, Netmiko, NAPALM, Scrapli, etc. |
 | 47 | [Schema Enforcer](https://github.com/networktocode/schema-enforcer) | - | 51 | Dec 2026 | Validate structured data against schemas. |

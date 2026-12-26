@@ -1,6 +1,6 @@
 # Nokia
 
-Tools whose own repo or docs show support for Nokia gear. 78 so far, highest score first.
+Tools whose own repo or docs show support for Nokia gear. 79 so far, highest score first.
 
 [Back to the README](../README.md)
 
@@ -28,6 +28,7 @@ Tools whose own repo or docs show support for Nokia gear. 78 so far, highest sco
 | 75 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | NETCONF, YANG & gNMI | Nokia | 11 | Dec 2026 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 74 | [moler](https://github.com/nokia-steward/moler) | Automation & Config Management | Nokia | 59 | Dec 2026 | Nokia's Python library for building automated network tests. |
 | 74 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | NETCONF, YANG & gNMI | Nokia | 6 | Dec 2026 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NETCONF clients, models... |
+| 73 | [agentic-netops-srl](https://github.com/mairp/agentic-netops-srl) | AI & MCP Tools | Nokia | 3 | Dec 2026 | Agentic NetOps on Nokia SR Linux: a guarded multi-agent intent tier provisions EVPN/VXLAN services as declarative... |
 | 73 | [EDA Telemetry Lab](https://github.com/eda-labs/eda-telemetry-lab) | Telemetry & Monitoring | Nokia | 32 | Dec 2026 | Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics. |
 | 73 | [fcling](https://github.com/srl-labs/fcling) | Telemetry & Monitoring | Nokia | 3 | Dec 2026 | Async gNMI CLI and streaming observability engine for Nokia SR Linux fabrics. |
 | 73 | [netconf-tools](https://github.com/nokia-steward/netconf-tools) | NETCONF, YANG & gNMI | Nokia | 3 | Oct 2026 | Official Nokia Python NETCONF toolkit. |
@@ -49,12 +50,12 @@ Tools whose own repo or docs show support for Nokia gear. 78 so far, highest sco
 | 68 | [Nokia NSP Ansible Collection](https://github.com/nokia-steward/nsp-ansible-integration) | Automation & Config Management | Nokia | 4 | Nov 2026 | Official Nokia NSP Ansible collection and HTTP API plugin for automating Nokia NSP workflows, including authentication... |
 | 68 | [Nokia NSP Automation Examples](https://github.com/nokia-steward/nsp-automation) | Automation & Config Management | Nokia | 4 | Oct 2026 | Official collection of reproducible Nokia Network Services Platform (NSP) examples for Mistral workflows, network... |
 | 67 | [MultiCLI](https://github.com/srl-labs/MultiCLI) | Automation & Config Management | Nokia | 16 | May 2026 | Custom CLI plugins for Nokia SR Linux that emulate familiar show commands from other vendors (Arista EOS, Cisco NX-OS... |
-| 67 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | NETCONF, YANG & gNMI | Nokia | 14 | Dec 2025 | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. |
 | 67 | [vscode-eda](https://github.com/eda-labs/vscode-eda) | Automation & Config Management | Nokia | 5 | Aug 2026 | VS Code extension for Nokia Event-Driven Automation (EDA). |
 | 66 | [frontpanel-cli-plugin](https://github.com/srl-labs/frontpanel-cli-plugin) | Labs, Emulation & Testing | Nokia | 14 | Dec 2026 | SR Linux NDK CLI plugin that renders a terminal image of the switch front panel with live port states overlay. |
 | 66 | [srlconv](https://github.com/srl-labs/srlconv) | Automation & Config Management | Nokia | 11 | Mar 2026 | Convert Nokia SR Linux configuration between major software releases and compute diffs. |
 | 66 | [SROS gRPC Services](https://github.com/nokia-steward/SROS-grpc-services) | Automation & Config Management | Nokia | 31 | Aug 2020 | Official Nokia repository providing an interactive gRPC shell (grpc_shell) and Python service libraries for Nokia SR OS... |
 | 63 | [EDA Topo Builder](https://github.com/eda-labs/topo-builder) | Automation & Config Management | Nokia | 4 | Jul 2026 | GUI-based topology builder for creating NetworkTopology workflows in Nokia EDA. |
+| 63 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | NETCONF, YANG & gNMI | Nokia | 14 | Dec 2025 | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. |
 | 63 | [telemetry-demo](https://github.com/JaakkoRautanen/telemetry-demo) | Telemetry & Monitoring | Nokia | 26 | Jan 2026 | Containerlab-based streaming telemetry demo environment using Nokia SR Linux, gNMIc, InfluxDB, and Grafana to stand up... |
 | 62 | [SR Linux SNMP Framework Lab](https://github.com/srl-labs/srl-snmp-framework-lab) | Labs, Emulation & Testing | Nokia | 7 | Mar 2025 | Nokia SR Linux lab showing SNMP workflows backed by gRPC-era tooling. |
 | 61 | [Nokia Segment Routing Lab](https://github.com/srl-labs/nokia-segment-routing-lab) | Labs, Emulation & Testing | Nokia | 32 | May 2023 | Containerlab-based Nokia lab demonstrating Segment Routing Flex-Algo use cases. |

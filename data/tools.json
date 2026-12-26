@@ -776,6 +776,38 @@
     "last_checked": "2026-12-23"
   },
   {
+    "name": "agentic-netops-srl",
+    "url": "https://github.com/mairp/agentic-netops-srl",
+    "description": "Agentic NetOps on Nokia SR Linux: a guarded multi-agent intent tier provisions EVPN/VXLAN services as declarative Kubernetes resources reconciled onto the fabric over gNMI, with telemetry feedback and drift reporting. SR Linux sibling of agentic-netops (SONiC).",
+    "category": "AI & MCP Tools",
+    "stars": 3,
+    "topics": [
+      "sr-linux",
+      "evpn",
+      "gnmi",
+      "agentic",
+      "network-automation",
+      "containerlab",
+      "telemetry"
+    ],
+    "updated": "2026-12-25",
+    "discovered": "2026-12-26",
+    "vendors": [
+      "Nokia"
+    ],
+    "verified_vendors": [
+      "Nokia"
+    ],
+    "vendor_evidence": {
+      "Nokia": "https://github.com/mairp/agentic-netops-srl#readme"
+    },
+    "license": "Apache-2.0",
+    "fork": false,
+    "last_checked": "2026-12-26",
+    "vendor_verified": true,
+    "relevance_score": 73
+  },
+  {
     "name": "EDA Telemetry Lab",
     "url": "https://github.com/eda-labs/eda-telemetry-lab",
     "description": "Reference lab showing modern telemetry architecture for Nokia EDA + SR Linux data center fabrics. Deploys a full Containerlab topology integrated with Nokia Event Driven Automation and streams telemetry to Prometheus/Grafana.",
@@ -1765,38 +1797,6 @@
     "staple": true
   },
   {
-    "name": "pydantic-srlinux",
-    "url": "https://github.com/srl-labs/pydantic-srlinux",
-    "description": "Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. Provides strongly-typed Python classes for SR Linux config payloads (interfaces, ACL, BFD, BGP, network-instance, etc.). Pairs with pydantify for YANG-to-Pydantic code generation.",
-    "category": "NETCONF, YANG & gNMI",
-    "stars": 14,
-    "topics": [
-      "nokia",
-      "srlinux",
-      "yang",
-      "pydantic",
-      "python",
-      "type-safety",
-      "automation"
-    ],
-    "vendors": [
-      "Nokia"
-    ],
-    "updated": "2025-12-24",
-    "discovered": "2026-03-08",
-    "relevance_score": 67,
-    "vendor_verified": true,
-    "verified_vendors": [
-      "Nokia"
-    ],
-    "vendor_evidence": {
-      "Nokia": "https://github.com/srl-labs/pydantic-srlinux#readme"
-    },
-    "license": null,
-    "fork": false,
-    "last_checked": "2026-12-23"
-  },
-  {
     "name": "vscode-eda",
     "url": "https://github.com/eda-labs/vscode-eda",
     "description": "VS Code extension for Nokia Event-Driven Automation (EDA). Lets you browse EDA namespaces and resources, stream updates over WebSockets, inspect alarms/deviations, and edit/apply resources from the editor.",
@@ -2777,6 +2777,38 @@
     "vendors": [],
     "verified_vendors": [],
     "license": "NOASSERTION",
+    "fork": false,
+    "last_checked": "2026-12-23"
+  },
+  {
+    "name": "pydantic-srlinux",
+    "url": "https://github.com/srl-labs/pydantic-srlinux",
+    "description": "Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. Provides strongly-typed Python classes for SR Linux config payloads (interfaces, ACL, BFD, BGP, network-instance, etc.). Pairs with pydantify for YANG-to-Pydantic code generation.",
+    "category": "NETCONF, YANG & gNMI",
+    "stars": 14,
+    "topics": [
+      "nokia",
+      "srlinux",
+      "yang",
+      "pydantic",
+      "python",
+      "type-safety",
+      "automation"
+    ],
+    "vendors": [
+      "Nokia"
+    ],
+    "updated": "2025-12-24",
+    "discovered": "2026-03-08",
+    "relevance_score": 63,
+    "vendor_verified": true,
+    "verified_vendors": [
+      "Nokia"
+    ],
+    "vendor_evidence": {
+      "Nokia": "https://github.com/srl-labs/pydantic-srlinux#readme"
+    },
+    "license": null,
     "fork": false,
     "last_checked": "2026-12-23"
   },
@@ -9727,30 +9759,6 @@
     "last_checked": "2026-12-23"
   },
   {
-    "name": "Network Automation Toolkit",
-    "url": "https://github.com/network-automation/toolkit",
-    "description": "Ansible content collection for common network functions like dynamic documentation. Handy for reusable automation building blocks and documentation generation in self-hosted NetDevOps workflows.",
-    "category": "Automation & Config Management",
-    "stars": 132,
-    "topics": [
-      "ansible",
-      "network-automation",
-      "documentation",
-      "automation",
-      "self-hosted"
-    ],
-    "vendors": [],
-    "updated": "2026-06-23",
-    "discovered": "2026-05-14",
-    "source": "foss-radar-scan",
-    "relevance_score": 51,
-    "vendor_verified": false,
-    "verified_vendors": [],
-    "license": "GPL-3.0",
-    "fork": false,
-    "last_checked": "2026-12-23"
-  },
-  {
     "name": "nornir-nautobot",
     "url": "https://github.com/nautobot/nornir-nautobot",
     "description": "Nornir inventory and plugin bridge for Nautobot, letting Nautobot act as an automation inventory/source-of-truth for Nornir workflows.",
@@ -11742,6 +11750,30 @@
     "vendors": [],
     "verified_vendors": [],
     "license": null,
+    "fork": false,
+    "last_checked": "2026-12-23"
+  },
+  {
+    "name": "Network Automation Toolkit",
+    "url": "https://github.com/network-automation/toolkit",
+    "description": "Ansible content collection for common network functions like dynamic documentation. Handy for reusable automation building blocks and documentation generation in self-hosted NetDevOps workflows.",
+    "category": "Automation & Config Management",
+    "stars": 132,
+    "topics": [
+      "ansible",
+      "network-automation",
+      "documentation",
+      "automation",
+      "self-hosted"
+    ],
+    "vendors": [],
+    "updated": "2026-06-23",
+    "discovered": "2026-05-14",
+    "source": "foss-radar-scan",
+    "relevance_score": 47,
+    "vendor_verified": false,
+    "verified_vendors": [],
+    "license": "GPL-3.0",
     "fork": false,
     "last_checked": "2026-12-23"
   },
