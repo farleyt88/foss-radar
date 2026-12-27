@@ -1,6 +1,6 @@
 # NETCONF, YANG & gNMI
 
-Model-driven management: clients, libraries, YANG models and tooling. 80 tools, highest score first.
+Model-driven management: clients, libraries, YANG models and tooling. 81 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -19,6 +19,7 @@ Model-driven management: clients, libraries, YANG models and tooling. 80 tools, 
 | 75 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | Nokia | 11 | Dec 2026 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 74 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Nokia | 6 | Dec 2026 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NETCONF clients, models... |
 | 73 | [netconf-tools](https://github.com/nokia-steward/netconf-tools) | Nokia | 3 | Oct 2026 | Official Nokia Python NETCONF toolkit. |
+| 72 | [netmgmt-client-py](https://github.com/yeeyee164/netmgmt-client-py) | Nokia | 1 | Dec 2026 | Python gNMI and NETCONF client engine with CLI and YAML pipeline modes, libyang schema validation, streaming telemetry... |
 | 72 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | Nokia | 18 | Feb 2026 | Web portal for browsing Nokia SR Linux YANG models. |
 | 71 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | Nokia | 18 | Dec 2026 | Official Nokia repository of YANG models for configuration and management across Nokia products, using git submodules... |
 | 69 | [pygnmi-ng](https://github.com/jpcuckovi/pygnmi) | Nokia | 1 | Dec 2026 | Maintained BSD-3-Clause fork of pyGNMI (successor to the stale akarneliuk/pygnmi), published on PyPI as pygnmi-ng. |

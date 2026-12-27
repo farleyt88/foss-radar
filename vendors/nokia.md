@@ -1,6 +1,6 @@
 # Nokia
 
-Tools whose own repo or docs show support for Nokia gear. 79 so far, highest score first.
+Tools whose own repo or docs show support for Nokia gear. 80 so far, highest score first.
 
 [Back to the README](../README.md)
 
@@ -34,6 +34,7 @@ Tools whose own repo or docs show support for Nokia gear. 79 so far, highest sco
 | 73 | [netconf-tools](https://github.com/nokia-steward/netconf-tools) | NETCONF, YANG & gNMI | Nokia | 3 | Oct 2026 | Official Nokia Python NETCONF toolkit. |
 | 73 | [Nokia Validated Designs](https://github.com/nokia-steward/nokia-validated-designs) | Labs, Emulation & Testing | Nokia | 42 | Dec 2026 | Official Nokia Validated Designs (NVDs) repository with deployable digital twins using containerized Nokia SR Linux and... |
 | 73 | [small-isp-lab](https://github.com/abelperezr/small-isp-lab) | Labs, Emulation & Testing | Nokia | 24 | Apr 2026 | Containerlab-based ISP/edge lab with Nokia SR OS and SR Linux, including SRRP redundancy, BGP traffic engineering... |
+| 72 | [netmgmt-client-py](https://github.com/yeeyee164/netmgmt-client-py) | NETCONF, YANG & gNMI | Nokia | 1 | Dec 2026 | Python gNMI and NETCONF client engine with CLI and YAML pipeline modes, libyang schema validation, streaming telemetry... |
 | 72 | [Nokia OpenConfig Ansible Collection](https://github.com/nokia-steward/openconfig-ansible-integration) | Automation & Config Management | Nokia | 2 | Dec 2026 | Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. |
 | 72 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | NETCONF, YANG & gNMI | Nokia | 18 | Feb 2026 | Web portal for browsing Nokia SR Linux YANG models. |
 | 71 | [Nokia OSSMediator](https://github.com/nokia-steward/OSSMediator) | Telemetry & Monitoring | Nokia | 12 | Dec 2026 | Go-based mediator that periodically collects Performance Management (PM) and Fault Management (FM) data from Nokia DAC... |

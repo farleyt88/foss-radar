@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->626<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->627<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -86,7 +86,7 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 <!-- radar:areas -->
 | Area | Tools | Covers |
 |------|------:|--------|
-| [NETCONF, YANG & gNMI](categories/netconf-yang-gnmi.md) | 80 | Model-driven management: clients, libraries, YANG models and tooling. |
+| [NETCONF, YANG & gNMI](categories/netconf-yang-gnmi.md) | 81 | Model-driven management: clients, libraries, YANG models and tooling. |
 | [Telemetry & Monitoring](categories/telemetry-monitoring.md) | 144 | Collectors, exporters, time-series storage, flow and dashboards. |
 | [Logs, Alarms & Events](categories/logs-alarms-events.md) | 15 | Syslog, SNMP traps, alarm handling, event correlation and alert routing. |
 | [Automation & Config Management](categories/automation.md) | 160 | Frameworks, device drivers and SDKs for pushing and pulling config. |
@@ -108,7 +108,7 @@ These only include tools where the project itself shows support for the platform
 <!-- radar:vendors -->
 ### Nokia
 
-79 verified, top 10 shown. [Full page](vendors/nokia.md)
+80 verified, top 10 shown. [Full page](vendors/nokia.md)
 
 | Tool | Score | Area | What it does |
 |------|------:|------|--------------|

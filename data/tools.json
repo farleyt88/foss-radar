@@ -1041,6 +1041,39 @@
     "last_checked": "2026-12-23"
   },
   {
+    "name": "netmgmt-client-py",
+    "url": "https://github.com/yeeyee164/netmgmt-client-py",
+    "description": "Python gNMI and NETCONF client engine with CLI and YAML pipeline modes, libyang schema validation, streaming telemetry subscriptions, and confirmed-commit NETCONF edits. README shows testing against Nokia SR Linux and lists SR OS support alongside Cisco, Juniper and Arista.",
+    "category": "NETCONF, YANG & gNMI",
+    "stars": 1,
+    "topics": [
+      "gnmi",
+      "gnmi-client",
+      "netconf",
+      "netconf-client",
+      "network-telemetry",
+      "yang",
+      "nokia",
+      "srlinux"
+    ],
+    "updated": "2026-12-26",
+    "discovered": "2026-12-27",
+    "vendors": [
+      "Nokia"
+    ],
+    "verified_vendors": [
+      "Nokia"
+    ],
+    "vendor_evidence": {
+      "Nokia": "https://github.com/yeeyee164/netmgmt-client-py#readme"
+    },
+    "license": "BSD-3-Clause",
+    "fork": false,
+    "last_checked": "2026-12-27",
+    "vendor_verified": true,
+    "relevance_score": 72
+  },
+  {
     "name": "Nokia OpenConfig Ansible Collection",
     "url": "https://github.com/nokia-steward/openconfig-ansible-integration",
     "description": "Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. Provides connection plugins and modules for devices exposing OpenConfig gRPC APIs; validated against Nokia SR OS and SR Linux.",
