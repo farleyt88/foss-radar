@@ -23,4 +23,4 @@ These mention SEL, but I haven't found proof of support in the project itself ye
 | 55 | [qtester104](https://github.com/riclolsen/qtester104) | Utility & OT Protocols | - | 114 | Dec 2026 | Cross-platform IEC 60870-5-104 protocol tester for SCADA/utility environments. |
 | 52 | [iec61850_open_server](https://github.com/robidev/iec61850_open_server) | Utility & OT Protocols | - | 141 | Mar 2026 | Open-source IEC 61850 IED/server implementation built on libiec61850. |
 | 50 | [pyiec61850-ng](https://github.com/f0rw4rd/pyiec61850-ng) | Utility & OT Protocols | - | 11 | Dec 2026 | Experimental next-generation Python bindings for libiec61850, packaged as a Python wheel. |
-| 47 | [OpenSCD](https://github.com/com-pas/open-scd) | Utility & OT Protocols | - | 7 | Dec 2026 | Open Substation Communication Designer: a browser-based editor for IEC 61850 SCL files. |
+| 47 | [OpenSCD](https://github.com/com-pas/open-scd) | Utility & OT Protocols | - | 8 | Dec 2026 | Open Substation Communication Designer: a browser-based editor for IEC 61850 SCL files. |

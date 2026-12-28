@@ -15,7 +15,7 @@ Model-driven management: clients, libraries, YANG models and tooling. 81 tools, 
 | 77 | [Nokia SR Linux YANG Models](https://github.com/nokia-steward/srlinux-yang-models) | Nokia | 20 | Nov 2026 | Official Nokia SR Linux YANG model repository. |
 | 77 | [notconf](https://github.com/notconf/notconf) | Nokia | 26 | Nov 2026 | NETCONF/RESTCONF device simulator based on Netopeer2. |
 | 77 | [pySROS](https://github.com/nokia-steward/pysros) | Nokia | 57 | Dec 2026 | Python 3 library for Nokia Service Router Operating System (SR OS). |
-| 75 | [pydantify](https://github.com/pydantify/pydantify) | Nokia | 100 | Nov 2026 | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF payloads. |
+| 75 | [pydantify](https://github.com/pydantify/pydantify) | Nokia | 100 | Dec 2026 | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF payloads. |
 | 75 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | Nokia | 11 | Dec 2026 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 74 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | Nokia | 6 | Dec 2026 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NETCONF clients, models... |
 | 73 | [netconf-tools](https://github.com/nokia-steward/netconf-tools) | Nokia | 3 | Oct 2026 | Official Nokia Python NETCONF toolkit. |
@@ -24,24 +24,24 @@ Model-driven management: clients, libraries, YANG models and tooling. 81 tools, 
 | 71 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | Nokia | 18 | Dec 2026 | Official Nokia repository of YANG models for configuration and management across Nokia products, using git submodules... |
 | 69 | [pygnmi-ng](https://github.com/jpcuckovi/pygnmi) | Nokia | 1 | Dec 2026 | Maintained BSD-3-Clause fork of pyGNMI (successor to the stale akarneliuk/pygnmi), published on PyPI as pygnmi-ng. |
 | 65 | [cienasaos10ncc](https://github.com/lucasw-eng/cienasaos10ncc) | Ciena | 4 | May 2025 | Python library for interacting with Ciena SAOS 10 devices via NETCONF/YANG. |
-| 64 | [OpenConfig gNMI](https://github.com/openconfig/gnmi) | - | 622 | Sep 2026 | gRPC Network Management Interface specification and reference implementation. |
+| 64 | [OpenConfig gNMI](https://github.com/openconfig/gnmi) | - | 624 | Sep 2026 | gRPC Network Management Interface specification and reference implementation. |
 | 63 | [pydantic-srlinux](https://github.com/srl-labs/pydantic-srlinux) | Nokia | 14 | Dec 2025 | Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. |
 | 62 | [Ciena gNMI C++ Client](https://github.com/ciena/gNMI-cpp-client) | Ciena | 5 | Jan 2023 | Official sample gNMI client from Ciena written in C++. |
-| 62 | [libnetconf2](https://github.com/CESNET/libnetconf2) | - | 229 | Dec 2026 | C NETCONF library from CESNET. |
+| 62 | [libnetconf2](https://github.com/CESNET/libnetconf2) | - | 230 | Dec 2026 | C NETCONF library from CESNET. |
 | 61 | [gnmi-gateway](https://github.com/openconfig/gnmi-gateway) | - | 158 | Sep 2026 | Distributed, highly available gNMI telemetry gateway from OpenConfig. |
 | 61 | [nokia-netconf-yang-operations](https://github.com/karneliuk-com/nokia-netconf-yang-operations) | Nokia | 4 | Nov 2022 | Practical examples for operating Nokia SR OS routers via NETCONF/YANG. |
 | 61 | [OpenConfig gNOI](https://github.com/openconfig/gnoi) | - | 197 | Nov 2026 | OpenConfig gRPC Network Operations Interface implementation and definitions for operational tasks such as certificate... |
 | 60 | [Infix](https://github.com/kernelkit/infix) | - | 104 | Dec 2026 | Immutable, YANG-native Linux NOS that turns any ARM or x86 device (Raspberry Pi to enterprise switches) into a... |
 | 60 | [OpenConfig Public Models](https://github.com/openconfig/public) | - | 1k | Dec 2026 | Official vendor-neutral YANG model and documentation repository developed by network operators for programmatic network... |
 | 59 | [pyang](https://github.com/mbj4668/pyang) | - | 573 | Nov 2026 | YANG validator and converter. |
+| 58 | [gNSI](https://github.com/openconfig/gnsi) | - | 31 | Dec 2026 | gRPC Network Security Interface, OpenConfig specification for security infrastructure services on network devices. |
 | 58 | [Lemming](https://github.com/openconfig/lemming) | - | 47 | Dec 2026 | OpenConfig reference device implementation supporting gNMI, gNOI, gRIBI, P4RT, BGP, and IS-IS. |
-| 58 | [libyang](https://github.com/CESNET/libyang) | - | 435 | Dec 2026 | YANG data modeling language parser and toolkit in C. |
-| 58 | [Sysrepo](https://github.com/sysrepo/sysrepo) | - | 395 | Dec 2026 | YANG-based configuration and operational state data store for Unix/Linux applications. |
+| 58 | [libyang](https://github.com/CESNET/libyang) | - | 436 | Dec 2026 | YANG data modeling language parser and toolkit in C. |
+| 58 | [Sysrepo](https://github.com/sysrepo/sysrepo) | - | 396 | Dec 2026 | YANG-based configuration and operational state data store for Unix/Linux applications. |
 | 58 | [ygot](https://github.com/openconfig/ygot) | - | 329 | Dec 2026 | YANG Go Tools - Generate Go structs from YANG models, validate data against schema, render to JSON/gNMI notifications. |
 | 57 | [Ciena YANG Modules](https://github.com/ciena/yang) | Ciena | - | Nov 2025 | Official Ciena YANG data models for NETCONF/RESTCONF automation of Ciena platforms (SAOS, WaveServer, etc.). |
-| 57 | [Cisco YANG Suite](https://github.com/CiscoDevNet/yangsuite) | - | 337 | Jan 2026 | Cisco's YANG tooling workbench for learning, testing, and adopting YANG-based programmable interfaces including... |
+| 57 | [Cisco YANG Suite](https://github.com/CiscoDevNet/yangsuite) | - | 338 | Jan 2026 | Cisco's YANG tooling workbench for learning, testing, and adopting YANG-based programmable interfaces including... |
 | 57 | [gnoic](https://github.com/karimra/gnoic) | - | 28 | Dec 2026 | gNOI (gRPC Network Operations Interface) CLI client. |
-| 57 | [gNSI](https://github.com/openconfig/gnsi) | - | 30 | Dec 2026 | gRPC Network Security Interface, OpenConfig specification for security infrastructure services on network devices. |
 | 57 | [gNXI Tools](https://github.com/google/gnxi) | - | 288 | Aug 2026 | Google's gRPC Network Management/Operations Interface Tools. |
 | 57 | [Goyang](https://github.com/openconfig/goyang) | - | 244 | Oct 2026 | OpenConfig YANG parser/compiler for Go. |
 | 57 | [Inmanta](https://github.com/inmanta/inmanta-core) | - | 28 | Dec 2026 | Infrastructure orchestration and automation tool with intent-based desired-state model. |
@@ -68,8 +68,8 @@ Model-driven management: clients, libraries, YANG models and tooling. 81 tools, 
 | 52 | [SDC (sdctl)](https://github.com/sdcio/sdctl) | - | 2 | Nov 2026 | Schema Driven Configuration - cloud-native declarative config management for network devices using YANG schemas. |
 | 52 | [Splice](https://github.com/Open-Ireland-Testbed/splice) | - | 2 | Dec 2026 | Vendor-agnostic bridge that discovers NETCONF/YANG devices and exposes their telemetry through a gNMI server, with... |
 | 51 | [Arista OpenMgmt](https://github.com/aristanetworks/openmgmt) | - | 86 | May 2026 | Documentation and examples for OpenConfig, NETCONF, RESTCONF, gNMI with Arista EOS. |
-| 50 | [Rousette](https://github.com/CESNET/rousette) | - | 9 | Dec 2026 | Full RFC 8040 RESTCONF server built on top of sysrepo YANG datastore. |
-| 50 | [sysrepo-cpp](https://github.com/sysrepo/sysrepo-cpp) | - | 10 | Dec 2026 | C++23 RAII bindings for sysrepo's YANG-based datastore, covering data edits and retrieval, change/RPC/action... |
+| 50 | [Rousette](https://github.com/CESNET/rousette) | - | 10 | Dec 2026 | Full RFC 8040 RESTCONF server built on top of sysrepo YANG datastore. |
+| 50 | [sysrepo-cpp](https://github.com/sysrepo/sysrepo-cpp) | - | 11 | Dec 2026 | C++23 RAII bindings for sysrepo's YANG-based datastore, covering data edits and retrieval, change/RPC/action... |
 | 50 | [YangScope](https://github.com/jkobierczynski/YangScope) | - | - | Oct 2026 | Cross-platform Qt and libyang YANG explorer with offline schema browsing, NETCONF over SSH, gNMI Get/Set/Subscribe... |
 | 49 | [oc-pyang](https://github.com/openconfig/oc-pyang) | - | 34 | Apr 2026 | OpenConfig plugins for the pyang YANG parser/validator. |
 | 49 | [yang-to-ngsi-ld](https://github.com/giros-dit/yang-to-ngsi-ld) | - | 4 | Jun 2026 | Research tool that translates YANG data models to NGSI-LD format to enable Network Digital Twin (NDT) solutions. |
@@ -79,7 +79,7 @@ Model-driven management: clients, libraries, YANG models and tooling. 81 tools, 
 | 47 | [gRIBIc](https://github.com/karimra/gribic) | - | 14 | Jun 2026 | OpenConfig gRIBI command-line client for programming and inspecting routing information over gRPC. |
 | 47 | [OpenITS Models](https://github.com/Vikasa2M/openits-models) | - | 1 | Dec 2026 | Vendor-neutral YANG data models for intelligent transportation systems, with generated Protobuf, Go, JSON Schema... |
 | 46 | [Stratum](https://github.com/stratum/stratum) | - | 425 | Jul 2024 | Open source silicon-independent switch operating system for software-defined networks. |
-| 45 | [Cambium](https://github.com/signalbreak-labs/cambium) | - | - | Nov 2026 | Order-correct YANG toolkit and Go SDK with a cgo-free schema IR, typed-struct code generation, JSON_IETF/XML... |
+| 45 | [Cambium](https://github.com/signalbreak-labs/cambium) | - | - | Dec 2026 | Order-correct YANG toolkit and Go SDK with a cgo-free schema IR, typed-struct code generation, JSON_IETF/XML... |
 | 43 | [acton-yang](https://github.com/stratoweave/acton-yang) | - | 4 | Dec 2026 | YANG parser and library for Acton language. |
 | 43 | [NTC Rosetta](https://github.com/networktocode/ntc-rosetta) | - | 104 | Aug 2023 | Python bridge between traditional network CLI/state and YANG data models. |
 | 43 | [ygotsrl](https://github.com/srl-labs/ygotsrl) | - | 7 | Feb 2023 | Go API for Nokia SR Linux Network OS generated with ygot (YANG Go Tools). |

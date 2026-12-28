@@ -23,8 +23,8 @@ Tools whose own repo or docs show support for Nokia gear. 81 so far, highest sco
 | 75 | [NAPALM SR Linux](https://github.com/napalm-automation-community/napalm-srlinux) | Automation & Config Management | Nokia | 10 | Jul 2026 | Community NAPALM driver for Nokia SR Linux OS. |
 | 75 | [nokia-netconf-examples](https://github.com/nokia-steward/netconf-examples) | Automation & Config Management | Nokia | 7 | Oct 2026 | Official Nokia NETCONF example scripts and code samples. |
 | 75 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | AI & MCP Tools | Nokia | 10 | Dec 2026 | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including NOS/version detection... |
-| 75 | [pydantify](https://github.com/pydantify/pydantify) | NETCONF, YANG & gNMI | Nokia | 100 | Nov 2026 | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF payloads. |
-| 75 | [SR Linux Container Image](https://github.com/nokia/srlinux-container-image) | Labs, Emulation & Testing | Nokia | 104 | Sep 2026 | Official Nokia repository for the freely distributed SR Linux container image. |
+| 75 | [pydantify](https://github.com/pydantify/pydantify) | NETCONF, YANG & gNMI | Nokia | 100 | Dec 2026 | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF payloads. |
+| 75 | [SR Linux Container Image](https://github.com/nokia/srlinux-container-image) | Labs, Emulation & Testing | Nokia | 105 | Sep 2026 | Official Nokia repository for the freely distributed SR Linux container image. |
 | 75 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | NETCONF, YANG & gNMI | Nokia | 11 | Dec 2026 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 74 | [moler](https://github.com/nokia-steward/moler) | Automation & Config Management | Nokia | 59 | Dec 2026 | Nokia's Python library for building automated network tests. |
 | 74 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | NETCONF, YANG & gNMI | Nokia | 6 | Dec 2026 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and NETCONF clients, models... |
@@ -81,7 +81,7 @@ Tools whose own repo or docs show support for Nokia gear. 81 so far, highest sco
 | 55 | [terraform-provider-netbox-v1alpha1](https://github.com/nokia-eda/terraform-provider-netbox-v1alpha1) | Automation & Config Management | Nokia | - | Oct 2026 | Official Nokia EDA Terraform provider for NetBox resources. |
 | 54 | [Network-Automation-and-Observability](https://github.com/martimy/Network-Automation-and-Observability) | Labs, Emulation & Testing | Nokia | 1 | Nov 2025 | Multi-vendor lab that demonstrates unified automation and observability across Nokia SR Linux and NVIDIA Cumulus Linux... |
 | 54 | [network-secret](https://github.com/antoinekh/network-secret) | Automation & Config Management | Nokia | 5 | Nov 2026 | CLI, Python package, and client-side web utility to encode, decode, hash, and verify Juniper/HPE Junos, Nokia SR OS... |
-| 53 | [DANM](https://github.com/danm-cni/danm) | Platform & Self-Hosted | Nokia | 395 | Dec 2026 | Telco-grade network management for Kubernetes clusters. |
+| 53 | [DANM](https://github.com/danm-cni/danm) | Platform & Self-Hosted | Nokia | 396 | Dec 2026 | Telco-grade network management for Kubernetes clusters. |
 | 52 | [SR Linux JSON-RPC Ansible Examples](https://github.com/srl-labs/jsonrpc-ansible) | Automation & Config Management | Nokia | 5 | Feb 2024 | Nokia SR Linux automation examples showing how to use Ansible with the SR Linux JSON-RPC API for state collection... |
 | 45 | [SR Linux NDK Go](https://github.com/nokia-steward/srlinux-ndk-go) | Automation & Config Management | Nokia | 4 | May 2025 | Official Go bindings for the Nokia SR Linux NetOps Development Kit (NDK). |
 | 44 | [SR OS Docs Lab](https://github.com/nokia/sros-docs-lab) | Labs, Emulation & Testing | Nokia | 11 | Oct 2025 | Official Nokia SR OS reference labs for spinning up repeatable SR OS scenarios, testing workflows, and documenting... |
@@ -95,20 +95,20 @@ These mention Nokia, but I haven't found proof of support in the project itself 
 | Score | Tool | Area | Verified for | Stars | Last push | What it does |
 |------:|------|------|--------------|------:|-----------|--------------|
 | 67 | [NAPALM](https://github.com/napalm-automation/napalm) | Automation & Config Management | - | 2.5k | Dec 2026 | Network Automation and Programmability Abstraction Layer. |
-| 64 | [OpenConfig gNMI](https://github.com/openconfig/gnmi) | NETCONF, YANG & gNMI | - | 622 | Sep 2026 | gRPC Network Management Interface specification and reference implementation. |
+| 64 | [OpenConfig gNMI](https://github.com/openconfig/gnmi) | NETCONF, YANG & gNMI | - | 624 | Sep 2026 | gRPC Network Management Interface specification and reference implementation. |
 | 62 | [containerlab](https://github.com/srl-labs/containerlab) | Labs, Emulation & Testing | - | 3k | Dec 2026 | Container-based networking lab tool. |
-| 62 | [KNE](https://github.com/openconfig/kne) | Labs, Emulation & Testing | - | 261 | Dec 2026 | Kubernetes Network Emulation - deploy multi-vendor network topologies (Arista, Cisco, Juniper, Nokia, Drivenets) as... |
-| 62 | [SR Linux Telemetry Lab](https://github.com/srl-labs/srl-telemetry-lab) | Labs, Emulation & Testing | - | 217 | Nov 2026 | Interactive Streaming Telemetry lab with Nokia SR Linux nodes in Clos topology. |
-| 60 | [hyperglass](https://github.com/hyperglass-community/hyperglass) | Routing, TE & Planning | - | 807 | Dec 2026 | Self-hosted network looking glass that makes BGP route queries, community lookups, AS path queries, ping, and... |
-| 60 | [suzieq](https://github.com/netenglabs/suzieq) | Telemetry & Monitoring | - | 912 | Dec 2026 | Software for network observability and understanding. |
+| 62 | [KNE](https://github.com/openconfig/kne) | Labs, Emulation & Testing | - | 262 | Dec 2026 | Kubernetes Network Emulation - deploy multi-vendor network topologies (Arista, Cisco, Juniper, Nokia, Drivenets) as... |
+| 62 | [SR Linux Telemetry Lab](https://github.com/srl-labs/srl-telemetry-lab) | Labs, Emulation & Testing | - | 218 | Nov 2026 | Interactive Streaming Telemetry lab with Nokia SR Linux nodes in Clos topology. |
+| 60 | [hyperglass](https://github.com/hyperglass-community/hyperglass) | Routing, TE & Planning | - | 806 | Dec 2026 | Self-hosted network looking glass that makes BGP route queries, community lookups, AS path queries, ping, and... |
+| 60 | [suzieq](https://github.com/netenglabs/suzieq) | Telemetry & Monitoring | - | 913 | Dec 2026 | Software for network observability and understanding. |
 | 59 | [gRIBI](https://github.com/openconfig/gribi) | Routing, TE & Planning | - | 66 | Nov 2026 | gRPC Routing Information Base Interface, OpenConfig protocol for programmatically injecting routing entries into a... |
+| 58 | [gNSI](https://github.com/openconfig/gnsi) | NETCONF, YANG & gNMI | - | 31 | Dec 2026 | gRPC Network Security Interface, OpenConfig specification for security infrastructure services on network devices. |
 | 58 | [Itential MCP Server](https://github.com/itential/itential-mcp) | AI & MCP Tools | - | 36 | Dec 2026 | MCP (Model Context Protocol) server providing 56+ tools for connecting LLMs to network automation workflows. |
 | 58 | [Lemming](https://github.com/openconfig/lemming) | NETCONF, YANG & gNMI | - | 47 | Dec 2026 | OpenConfig reference device implementation supporting gNMI, gNOI, gRIBI, P4RT, BGP, and IS-IS. |
 | 58 | [Oxidized](https://github.com/ytti/oxidized) | Config Backup & Analysis | - | 3.7k | Dec 2026 | Network device configuration backup tool. |
 | 58 | [ygot](https://github.com/openconfig/ygot) | NETCONF, YANG & gNMI | - | 329 | Dec 2026 | YANG Go Tools - Generate Go structs from YANG models, validate data against schema, render to JSON/gNMI notifications. |
 | 57 | [Bootz](https://github.com/openconfig/bootz) | Automation & Config Management | - | 27 | Dec 2026 | OpenConfig network device bootstrap APIs and services. |
 | 57 | [gnoic](https://github.com/karimra/gnoic) | NETCONF, YANG & gNMI | - | 28 | Dec 2026 | gNOI (gRPC Network Operations Interface) CLI client. |
-| 57 | [gNSI](https://github.com/openconfig/gnsi) | NETCONF, YANG & gNMI | - | 30 | Dec 2026 | gRPC Network Security Interface, OpenConfig specification for security infrastructure services on network devices. |
 | 57 | [Inmanta](https://github.com/inmanta/inmanta-core) | NETCONF, YANG & gNMI | - | 28 | Dec 2026 | Infrastructure orchestration and automation tool with intent-based desired-state model. |
 | 56 | [Clabernetes](https://github.com/clabernetes/clabernetes) | Labs, Emulation & Testing | - | 156 | Dec 2026 | Containerlab but in Kubernetes. |
 | 56 | [gNPSI](https://github.com/openconfig/gnpsi) | Telemetry & Monitoring | - | 12 | Nov 2026 | gRPC Network Packet Sampling Interface, OpenConfig proposal to replace sFlow/NetFlow with a gRPC-based streaming packet... |

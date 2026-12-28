@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->628<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->630<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -35,7 +35,7 @@ If you're on my team, start with the top 25, then check the vendor list for what
 | 18 | [nokia-sr-skills](https://github.com/antoinekh/nokia-sr-skills) | 75 | AI & MCP Tools | Nokia | 10 | Claude Code skill plugin for inspecting and operating Nokia SR OS and SR Linux, including... |
 | 19 | [pydantify](https://github.com/pydantify/pydantify) | 75 | NETCONF, YANG & gNMI | Nokia | 100 | CLI tool that transforms YANG models into Pydantic datastructures, serializable as RESTCONF... |
 | 20 | [rconfig-sim](https://github.com/rconfig/rconfig-sim) | 75 | Labs, Emulation & Testing | Ciena | 10 | High-density network device simulator for load-testing NMS and configuration collection at scale... |
-| 21 | [SR Linux Container Image](https://github.com/nokia/srlinux-container-image) | 75 | Labs, Emulation & Testing | Nokia | 104 | Official Nokia repository for the freely distributed SR Linux container image. |
+| 21 | [SR Linux Container Image](https://github.com/nokia/srlinux-container-image) | 75 | Labs, Emulation & Testing | Nokia | 105 | Official Nokia repository for the freely distributed SR Linux container image. |
 | 22 | [vscode-sr](https://github.com/srl-labs/vscode-sr) | 75 | NETCONF, YANG & gNMI | Nokia | 11 | VS Code extension for Nokia SR OS and SR Linux configuration files. |
 | 23 | [moler](https://github.com/nokia-steward/moler) | 74 | Automation & Config Management | Nokia | 59 | Nokia's Python library for building automated network tests. |
 | 24 | [yang2sdk](https://github.com/ConsortiumGARR/yang2sdk) | 74 | NETCONF, YANG & gNMI | Nokia | 6 | Generates versioned Pydantic v2 SDKs directly from device YANG modules, including RESTCONF and... |
@@ -54,7 +54,7 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [ncclient](https://github.com/ncclient/ncclient) | NETCONF, YANG & gNMI | 748 | Python library for NETCONF clients. |
 | [pyang](https://github.com/mbj4668/pyang) | NETCONF, YANG & gNMI | 573 | YANG validator and converter. |
 | [gnmic](https://github.com/openconfig/gnmic) | NETCONF, YANG & gNMI | 333 | gNMI CLI client and collector. |
-| [Grafana](https://github.com/grafana/grafana) | Telemetry & Monitoring | 78.7k | Dashboards and alerting for metrics, logs and traces. |
+| [Grafana](https://github.com/grafana/grafana) | Telemetry & Monitoring | 78.6k | Dashboards and alerting for metrics, logs and traces. |
 | [Prometheus](https://github.com/prometheus/prometheus) | Telemetry & Monitoring | 68.5k | Open-source monitoring and alerting toolkit. |
 | [InfluxDB](https://github.com/influxdata/influxdb) | Telemetry & Monitoring | 31.9k | Time-series database for metrics, events, and real-time analytics. |
 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Telemetry & Monitoring | 18.4k | Fast, cost-effective, and scalable time series database and monitoring solution. |
@@ -66,19 +66,19 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [Grafana Loki](https://github.com/grafana/loki) | Logs, Alarms & Events | 29.7k | Self-hosted log aggregation system designed to pair with Grafana and Prometheus-style workflows. |
 | [Alertmanager](https://github.com/prometheus/alertmanager) | Logs, Alarms & Events | 8.8k | Alert routing for Prometheus: grouping, silencing and inhibition, then delivery to email, chat or... |
 | [rsyslog](https://github.com/rsyslog/rsyslog) | Logs, Alarms & Events | 2.4k | Syslog daemon and log processing engine. |
-| [Ansible](https://github.com/ansible/ansible) | Automation & Config Management | 72k | Agentless automation engine. |
+| [Ansible](https://github.com/ansible/ansible) | Automation & Config Management | 72.2k | Agentless automation engine. |
 | [Netmiko](https://github.com/ktbyers/netmiko) | Automation & Config Management | 4.4k | Multi-vendor SSH library for network devices. |
 | [NAPALM](https://github.com/napalm-automation/napalm) | Automation & Config Management | 2.5k | Network Automation and Programmability Abstraction Layer. |
 | [Nornir](https://github.com/nornir-automation/nornir) | Automation & Config Management | 1.6k | Python automation framework for network devices. |
-| [scrapli](https://github.com/carlmontanari/scrapli) | Automation & Config Management | 710 | Fast, flexible screen scraping for network devices. |
+| [scrapli](https://github.com/carlmontanari/scrapli) | Automation & Config Management | 712 | Fast, flexible screen scraping for network devices. |
 | [Oxidized](https://github.com/ytti/oxidized) | Config Backup & Analysis | 3.7k | Network device configuration backup tool. |
 | [batfish](https://github.com/batfish/batfish) | Config Backup & Analysis | 1.6k | Network configuration analysis. |
 | [Netbox](https://github.com/netbox-community/netbox) | Inventory & Source of Truth | 22.2k | Network source of truth and IPAM. |
-| [Grist](https://github.com/gristlabs/grist-core) | Inventory & Source of Truth | 12.2k | Relational spreadsheet with Python formulas and a REST API. |
+| [Grist](https://github.com/gristlabs/grist-core) | Inventory & Source of Truth | 12.3k | Relational spreadsheet with Python formulas and a REST API. |
 | [Nautobot](https://github.com/nautobot/nautobot) | Inventory & Source of Truth | 1.7k | Network automation platform built on NetBox. |
 | [FRRouting (FRR)](https://github.com/FRRouting/frr) | Routing, TE & Planning | 4.4k | Open source routing protocol suite supporting BGP, OSPF, IS-IS, LDP, BFD, PIM, EIGRP, and more. |
 | [containerlab](https://github.com/srl-labs/containerlab) | Labs, Emulation & Testing | 3k | Container-based networking lab tool. |
-| [linuxptp](https://github.com/richardcochran/linuxptp) | Timing & Sync | 449 | User-space implementation of IEEE 1588 Precision Time Protocol for Linux. |
+| [linuxptp](https://github.com/richardcochran/linuxptp) | Timing & Sync | 451 | User-space implementation of IEEE 1588 Precision Time Protocol for Linux. |
 <!-- /radar:staples -->
 
 ## Browse by area
@@ -95,8 +95,8 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [Topology & Diagrams](categories/topology-diagrams.md) | 28 | Topology discovery, network maps, weathermaps and diagram tools. |
 | [Routing, TE & Planning](categories/routing-te-planning.md) | 38 | Routing stacks, BGP and PCE tooling, RPKI, looking glasses and optical planning. |
 | [Labs, Emulation & Testing](categories/labs-testing.md) | 48 | Containerlab and other emulators, simulators, traffic generators and test frameworks. |
-| [Timing & Sync](categories/timing-sync.md) | 9 | PTP, NTP and synchronization. |
-| [Utility & OT Protocols](categories/utility-ot.md) | 19 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
+| [Timing & Sync](categories/timing-sync.md) | 10 | PTP, NTP and synchronization. |
+| [Utility & OT Protocols](categories/utility-ot.md) | 20 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
 | [AI & MCP Tools](categories/ai-mcp.md) | 26 | MCP servers and AI assistants aimed at network operations. |
 | [Platform & Self-Hosted](categories/platform-self-hosted.md) | 9 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
 <!-- /radar:areas -->

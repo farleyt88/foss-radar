@@ -34,10 +34,10 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 61 | [ansible.netcommon](https://github.com/ansible-collections/ansible.netcommon) | - | 176 | Dec 2026 | Shared Ansible network plumbing: the network_cli, netconf and httpapi connection plugins that most vendor collections... |
 | 61 | [ciena.saos6](https://github.com/ciena/ciena.saos6) | Ciena | 4 | Jun 2021 | Official Ciena Ansible Collection for SAOS 6.x devices. |
 | 61 | [sros-enable-netconf](https://github.com/h4ndzdatm0ld/sros-enable-netconf) | Nokia | 4 | Feb 2023 | Python tool to programmatically enable NETCONF and MD-CLI on Nokia SROS devices at scale. |
-| 60 | [Ansible](https://github.com/ansible/ansible) | - | 72k | Dec 2026 | Agentless automation engine. |
+| 60 | [Ansible](https://github.com/ansible/ansible) | - | 72.2k | Dec 2026 | Agentless automation engine. |
 | 60 | [srlinux-ndk-py](https://github.com/nokia-steward/srlinux-ndk-py) | Nokia | 4 | Jul 2025 | Python bindings for Nokia SR Linux NetOps Development Kit (NDK). |
 | 59 | [nokia-sros-automation](https://github.com/karneliuk-com/nokia-sros-automation) | Nokia | 13 | Dec 2021 | Demo collection of Python scripts showing Nokia SR OS automation via all major interfaces: pySROS (YANG data model... |
-| 59 | [Peering Manager](https://github.com/peering-manager/peering-manager) | - | 581 | Dec 2026 | BGP session management and source-of-truth platform for external BGP sessions, Internet exchanges, transit, customers... |
+| 59 | [Peering Manager](https://github.com/peering-manager/peering-manager) | - | 582 | Dec 2026 | BGP session management and source-of-truth platform for external BGP sessions, Internet exchanges, transit, customers... |
 | 59 | [Rundeck](https://github.com/rundeck/rundeck) | - | 6.4k | Dec 2026 | Job scheduler and runbook automation. |
 | 59 | [sros-ansible-automation](https://github.com/ters-golemi/sros-ansible-automation) | Nokia | 1 | Oct 2025 | Ansible-based Nokia SR OS router configuration template repo. |
 | 58 | [Netmiko](https://github.com/ktbyers/netmiko) | - | 4.4k | Dec 2026 | Multi-vendor SSH library for network devices. |
@@ -54,7 +54,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 55 | [Capirca](https://github.com/google/capirca) | - | 861 | Dec 2026 | Google's multi-platform ACL generation system. |
 | 55 | [ciena.saos8](https://github.com/ciena/ciena.saos8) | Ciena | 2 | Jul 2021 | Official Ansible Collection for Ciena SAOS 8.x devices. |
 | 55 | [data-server](https://github.com/sdcio/data-server) | - | 11 | Dec 2026 | Schema Driven Configuration (SDC) data server component for cloud-native network automation. |
-| 55 | [NetBox Proxmox Automation](https://github.com/netboxlabs/netbox-proxmox-automation) | - | 115 | Aug 2026 | Event-driven automation stack that ties NetBox changes to Proxmox actions. |
+| 55 | [NetBox Proxmox Automation](https://github.com/netboxlabs/netbox-proxmox-automation) | - | 116 | Aug 2026 | Event-driven automation stack that ties NetBox changes to Proxmox actions. |
 | 55 | [netbox-config-diff](https://github.com/miaow2/netbox-config-diff) | - | 100 | Nov 2026 | NetBox plugin that finds diffs between rendered device configurations in NetBox and the actual running configs on... |
 | 55 | [Nokia Network as Code SDKs](https://github.com/nokia-steward/network-as-code-sdks) | Nokia | 7 | Nov 2026 | Official Nokia SDKs for the Network as Code platform. |
 | 55 | [Nokia VS Code Intent Manager](https://github.com/nokia-steward/vscode-intent-manager) | Nokia | 8 | Aug 2026 | Official VS Code extension for Nokia NSP Intent Manager. |
@@ -67,14 +67,14 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 54 | [ntc-templates](https://github.com/networktocode/ntc-templates) | - | 1.3k | Dec 2026 | TextFSM templates for parsing network device CLI output. |
 | 54 | [rustnetconf](https://github.com/mechubsec/rustnetconf) | - | 5 | Dec 2026 | Rust network automation platform with async NETCONF client library, YANG code generation, vendor profiles, connection... |
 | 54 | [schema-server](https://github.com/sdcio/schema-server) | - | 6 | Dec 2026 | Schema Driven Configuration (SDC) schema server for cloud-native network automation. |
-| 54 | [scrapli](https://github.com/carlmontanari/scrapli) | - | 710 | Dec 2026 | Fast, flexible screen scraping for network devices. |
+| 54 | [scrapli](https://github.com/carlmontanari/scrapli) | - | 712 | Dec 2026 | Fast, flexible screen scraping for network devices. |
 | 54 | [ttp_templates](https://github.com/dmulyalin/ttp_templates) | - | 72 | Dec 2026 | Community library of TTP (Template Text Parser) templates for parsing network device CLI output into structured data. |
-| 54 | [VyManager](https://github.com/Community-VyProjects/VyManager) | - | 524 | Dec 2026 | Modern web UI for centralized configuration, deployment, and monitoring of multi-site VyOS routers. |
-| 53 | [ansible-junos-stdlib](https://github.com/Juniper/ansible-junos-stdlib) | - | 340 | Dec 2026 | Junos OS modules for Ansible. |
+| 54 | [VyManager](https://github.com/Community-VyProjects/VyManager) | - | 528 | Dec 2026 | Modern web UI for centralized configuration, deployment, and monitoring of multi-site VyOS routers. |
+| 53 | [ansible-junos-stdlib](https://github.com/Juniper/ansible-junos-stdlib) | - | 341 | Dec 2026 | Junos OS modules for Ansible. |
 | 53 | [Ciena-SAOS Automation](https://github.com/Akintund3/Ciena-SAOS) | Ciena | - | Jul 2023 | Community automation scripts for Ciena SAOS devices. |
 | 53 | [Infrahub Optical Transport Demo](https://github.com/opsmill/infrahub-demo-otn) | - | 4 | Dec 2026 | Infrahub reference implementation for modelling and automating an optical transport network down to fiber spans and... |
 | 53 | [junos-ops](https://github.com/shigechika/junos-ops) | - | 3 | Dec 2026 | Python CLI for Junos operations over NETCONF with model-aware upgrades, rollback, reboot, config push, and RSI/SCF... |
-| 53 | [OpenWISP Controller](https://github.com/openwisp/openwisp-controller) | - | 847 | Dec 2026 | Open-source network and Wi-Fi controller for provisioning, configuration management, firmware updates, and PKI-backed... |
+| 53 | [OpenWISP Controller](https://github.com/openwisp/openwisp-controller) | - | 858 | Dec 2026 | Open-source network and Wi-Fi controller for provisioning, configuration management, firmware updates, and PKI-backed... |
 | 52 | [Aerleon](https://github.com/aerleon/aerleon) | - | 268 | Dec 2026 | Multi-platform ACL generation system. |
 | 52 | [FreeZTP](https://github.com/PackeTsar/freeztp) | - | 228 | Dec 2026 | Zero-Touch Provisioning for Cisco IOS campus switches and routers. |
 | 52 | [Genie Parser](https://github.com/CiscoTestAutomation/genieparser) | - | 285 | Dec 2026 | Cisco Genie device output parsers. |
@@ -88,7 +88,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 51 | [nornir-nautobot](https://github.com/nautobot/nornir-nautobot) | - | 39 | Dec 2026 | Nornir inventory and plugin bridge for Nautobot, letting Nautobot act as an automation inventory/source-of-truth for... |
 | 50 | [Ansible WebUI](https://github.com/O-X-L/ansible-webui) | - | 96 | Dec 2026 | Lightweight, self-hosted web UI for running Ansible playbooks locally. |
 | 50 | [nautobot-app-nornir](https://github.com/nautobot/nautobot-app-nornir) | - | 28 | Dec 2026 | Official Nautobot app providing a Nornir ORM-based inventory and credential manager. |
-| 50 | [Netutils](https://github.com/networktocode/netutils) | - | 258 | Dec 2026 | Network automation utility functions. |
+| 50 | [Netutils](https://github.com/networktocode/netutils) | - | 259 | Dec 2026 | Network automation utility functions. |
 | 49 | [FaucetAgent](https://github.com/faucetsdn/faucetagent) | - | 6 | Dec 2026 | gNMI agent for Faucet configuration. |
 | 49 | [Infoblox Ansible](https://github.com/infobloxopen/infoblox-ansible) | - | 66 | Jul 2026 | Ansible module for Infoblox integration. |
 | 49 | [netpalm](https://github.com/tbotnz/netpalm) | - | 453 | Mar 2026 | REST broker and abstraction layer for NAPALM, Netmiko, NCCLIENT. |
@@ -127,7 +127,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 41 | [Kubenet](https://github.com/kubenet-dev/kubenet) | - | 35 | Nov 2024 | Nokia-backed community project using Kubernetes as a network automation engine for managing physical, virtual, or... |
 | 40 | [network.backup](https://github.com/redhat-cop/network.backup) | - | 6 | Feb 2026 | Ansible Validated Content for network config backup and restore. |
 | 40 | [network.telemetry (Red Hat CoP)](https://github.com/redhat-cop/network.telemetry) | - | 4 | Jan 2025 | Ansible Validated Content collection for managing streaming telemetry on network devices. |
-| 40 | [OpenTofu](https://github.com/opentofu/opentofu) | - | 31.3k | Dec 2026 | Open-source fork of Terraform for declarative infrastructure management. |
+| 40 | [OpenTofu](https://github.com/opentofu/opentofu) | - | 31.4k | Dec 2026 | Open-source fork of Terraform for declarative infrastructure management. |
 | 40 | [Pulumi](https://github.com/pulumi/pulumi) | - | 26.1k | Dec 2026 | Infrastructure as Code with real programming languages - Python, TypeScript, Go. |
 | 40 | [SEL_RDB](https://github.com/AoufNihed/SEL_RDB) | SEL | 3 | Sep 2025 | Python toolkit for working with SEL (Schweitzer Engineering Laboratories) .rdb relay database files. |
 | 39 | [NCM (Network Config Management)](https://github.com/lijianqiao/ncm) | - | 3 | Feb 2026 | Enterprise network config management - Vue 3 + FastAPI. |
@@ -139,7 +139,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 38 | [srl-labs ansible-core](https://github.com/srl-labs/ansible-core) | - | 12 | Dec 2025 | Containerized ansible-core image from srl-labs for running playbooks in repeatable lab and automation workflows. |
 | 37 | [srlinux-scrapli](https://github.com/srl-labs/srlinux-scrapli) | - | 6 | Mar 2023 | SR Linux convenience functions for Scrapligo. |
 | 36 | [netxms-python](https://github.com/netxms/netxms-python) | - | - | Feb 2026 | Pure-Python NetXMS NXCP client library implementing message marshaling, compression, and encryption for programmatic... |
-| 34 | [Infrahub](https://github.com/opsmill/infrahub) | - | 563 | Dec 2026 | New approach to Infrastructure Management. |
+| 34 | [Infrahub](https://github.com/opsmill/infrahub) | - | 568 | Dec 2026 | New approach to Infrastructure Management. |
 | 34 | [jsnac](https://github.com/commitconfirmed/jsnac) | - | 2 | Nov 2025 | JSON Schema (for) Network Automation Creator. |
 | 34 | [py-junos-eznc](https://github.com/Juniper/py-junos-eznc) | - | 713 | Nov 2026 | Python library for Junos automation (PyEZ). |
 | 33 | [Flowpipe](https://github.com/turbot/flowpipe) | - | 483 | Dec 2026 | Cloud scripting engine for automation and workflow orchestration. |
@@ -148,7 +148,7 @@ Frameworks, device drivers and SDKs for pushing and pulling config. 160 tools, h
 | 33 | [pandevice](https://github.com/PaloAltoNetworks/pan-os-python) | - | 402 | Jul 2026 | Device framework for interacting with Palo Alto Networks devices. |
 | 33 | [sros](https://github.com/g0053/sros) | - | 10 | Aug 2018 | Small Python/Netmiko automation repo for Nokia 7750 SR OS routers. |
 | 32 | [napalm-install-formula](https://github.com/saltstack-formulas/napalm-install-formula) | - | 6 | May 2022 | Salt formula to simplify NAPALM installation and dependencies. |
-| 31 | [eNMS](https://github.com/eNMS-automation/eNMS) | - | 847 | May 2026 | Vendor-agnostic NMS for carrier-grade network visualization and automation. |
+| 31 | [eNMS](https://github.com/eNMS-automation/eNMS) | - | 848 | May 2026 | Vendor-agnostic NMS for carrier-grade network visualization and automation. |
 | 31 | [Nephio](https://github.com/nephio-project/nephio) | - | 185 | Oct 2026 | Kubernetes-based automation platform for deploying and managing distributed network functions and the underlying... |
 | 31 | [pyeapi](https://github.com/arista-eosplus/pyeapi) | - | 156 | Dec 2026 | Python library for Arista EOS eAPI. |
 | 30 | [dnacentersdk](https://github.com/cisco-en-programmability/dnacentersdk) | - | 84 | Dec 2026 | Python library for Cisco DNA Center Platform API. |

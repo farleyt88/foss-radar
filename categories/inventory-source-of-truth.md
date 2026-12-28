@@ -9,24 +9,24 @@ NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest sco
 | 86 | [NetBox DeviceType Library](https://github.com/netbox-community/devicetype-library) | Ciena, Nokia | 1.7k | Dec 2026 | Community-sourced device type definitions for NetBox. |
 | 65 | [Netbox](https://github.com/netbox-community/netbox) | - | 22.2k | Dec 2026 | Network source of truth and IPAM. |
 | 61 | [Nautobot](https://github.com/nautobot/nautobot) | - | 1.7k | Dec 2026 | Network automation platform built on NetBox. |
-| 60 | [Netdisco](https://github.com/netdisco/netdisco) | - | 965 | Dec 2026 | Web-based network management tool. |
+| 60 | [Netdisco](https://github.com/netdisco/netdisco) | - | 967 | Dec 2026 | Web-based network management tool. |
 | 58 | [HybridOps Core](https://github.com/hybridops-tech/hybridops-core) | - | 372 | Dec 2026 | Contract-driven automation platform for hybrid infrastructure across Proxmox, Hetzner, GCP, AWS, Azure and local. |
 | 57 | [nautobot-app-circuit-maintenance](https://github.com/nautobot/nautobot-app-circuit-maintenance) | - | 30 | Dec 2026 | Nautobot plugin for tracking circuit maintenance windows from ISP/carrier notification emails (Zayo, Verizon, Lumen... |
 | 57 | [NetBox FMS](https://github.com/jsenecal/netbox-fms) | - | 28 | Dec 2026 | NetBox fiber management plugin for cable construction, strand and splice planning, analyzed fiber paths, circuit... |
 | 57 | [netbox-wdm](https://github.com/jsenecal/netbox-wdm) | - | 19 | Dec 2026 | NetBox plugin for ITU DWDM/CWDM channel plans, ROADM editing, modular WDM chassis, wavelength services, and end-to-end... |
 | 56 | [NetBox Optical](https://github.com/eronlloyd/netbox-optical) | - | 17 | Dec 2026 | NetBox plugin for optical network modeling and testing. |
 | 56 | [Validity](https://github.com/amyasnikov/validity) | - | 185 | Oct 2026 | NetBox plugin for writing compliance 'auto-tests' for network devices. |
-| 55 | [Grist](https://github.com/gristlabs/grist-core) | - | 12.2k | Dec 2026 | Relational spreadsheet with Python formulas and a REST API. |
-| 55 | [netbox-librenms-plugin](https://github.com/bonzo81/netbox-librenms-plugin) | - | 116 | Dec 2026 | NetBox plugin that syncs data bidirectionally between LibreNMS and NetBox. |
+| 55 | [Grist](https://github.com/gristlabs/grist-core) | - | 12.3k | Dec 2026 | Relational spreadsheet with Python formulas and a REST API. |
+| 55 | [netbox-librenms-plugin](https://github.com/bonzo81/netbox-librenms-plugin) | - | 117 | Dec 2026 | NetBox plugin that syncs data bidirectionally between LibreNMS and NetBox. |
 | 55 | [Orb Agent (NetBox Labs)](https://github.com/netboxlabs/orb-agent) | - | 113 | Dec 2026 | Lightweight network observability and discovery agent from NetBox Labs, part of the NetBox Discovery solution. |
 | 54 | [Diode](https://github.com/netboxlabs/diode) | - | 170 | Dec 2026 | Data ingestion service for NetBox from NetBox Labs. |
 | 52 | [NetBox BGP](https://github.com/netbox-community/netbox-bgp) | - | 309 | Dec 2026 | NetBox plugin for documenting BGP-related objects, useful for transport engineering and routing inventory inside a... |
 | 52 | [NetBox Docker](https://github.com/netbox-community/netbox-docker) | - | 2.9k | Dec 2026 | Docker deployment for NetBox. |
 | 52 | [turnup-check](https://github.com/turnup-dev/turnup-check) | - | 24 | Oct 2026 | Read-only infrastructure acceptance checker that compares NetBox or Nautobot intent with live LLDP, Redfish, DCGM... |
 | 51 | [RackPeek](https://github.com/Timmoth/RackPeek) | - | 1.9k | Dec 2026 | CLI tool to discover, manage, and document IT infrastructure and home lab environments. |
-| 50 | [spatiumddi](https://github.com/spatiumnorth/spatiumddi) | - | 97 | Dec 2026 | Self-hosted open-source DDI/IPAM platform with BIND9, PowerDNS, and Kea service containers plus a FastAPI control plane... |
+| 50 | [spatiumddi](https://github.com/spatiumnorth/spatiumddi) | - | 103 | Dec 2026 | Self-hosted open-source DDI/IPAM platform with BIND9, PowerDNS, and Kea service containers plus a FastAPI control plane... |
 | 48 | [circuit-maintenance-parser](https://github.com/networktocode/circuit-maintenance-parser) | - | 92 | Dec 2026 | Parses circuit maintenance notification emails from ISP/carrier NOC teams (Zayo, Verizon, Lumen, Cogent, etc.). |
-| 47 | [annet](https://github.com/annetutil/annet) | - | 205 | Dec 2026 | Configuration generation and deployment utility translating config diffs into command sequences. |
+| 47 | [annet](https://github.com/annetutil/annet) | - | 206 | Dec 2026 | Configuration generation and deployment utility translating config diffs into command sequences. |
 | 47 | [phpIPAM](https://github.com/phpipam/phpipam) | - | 2.8k | Dec 2026 | Open-source web IP address management (IPAM). |
 | 46 | [NetBox Lifecycle](https://github.com/DanSheps/netbox-lifecycle) | - | 126 | Nov 2026 | NetBox plugin for tracking hardware End-of-Life (EOL), End-of-Support (EOS), and support contracts. |
 | 46 | [Network Importer](https://github.com/networktocode/network-importer) | - | 181 | Nov 2025 | Tool/library to analyze and synchronize an existing network with a Network Source of Truth (SOT). |

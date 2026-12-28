@@ -15,9 +15,9 @@ Syslog, SNMP traps, alarm handling, event correlation and alert routing. 15 tool
 | 62 | [rsyslog](https://github.com/rsyslog/rsyslog) | - | 2.4k | Dec 2026 | Syslog daemon and log processing engine. |
 | 61 | [Nerdlog](https://github.com/dimonomid/nerdlog) | - | 1.6k | Oct 2026 | Fast, remote-first, multi-host TUI log viewer with timeline histogram and no central server. |
 | 60 | [syslog-ng](https://github.com/syslog-ng/syslog-ng) | - | 2.4k | Dec 2026 | Syslog daemon with parsing, filtering and forwarding to files, databases and log pipelines. |
-| 58 | [LogTide](https://github.com/logtide-dev/logtide) | - | 470 | Dec 2026 | Open-source, self-hosted log management platform. |
-| 58 | [Sloggo](https://github.com/phare/sloggo) | - | 467 | Oct 2026 | Minimal RFC 5424 syslog collector and viewer powered by DuckDB. |
+| 58 | [LogTide](https://github.com/logtide-dev/logtide) | - | 471 | Dec 2026 | Open-source, self-hosted log management platform. |
+| 58 | [Sloggo](https://github.com/phare/sloggo) | - | 470 | Oct 2026 | Minimal RFC 5424 syslog collector and viewer powered by DuckDB. |
 | 57 | [napalm-logs](https://github.com/napalm-automation/napalm-logs) | - | 146 | Apr 2026 | Cross-vendor normalisation for network syslog messages. |
 | 56 | [SEC](https://github.com/simple-evcorr/sec) | - | 187 | Dec 2026 | Simple Event Correlator - Advanced event processing for log monitoring, security, fraud detection. |
-| 54 | [sig](https://github.com/ynqa/sig) | - | 775 | Oct 2026 | Interactive grep for streaming data. |
+| 54 | [sig](https://github.com/ynqa/sig) | - | 774 | Oct 2026 | Interactive grep for streaming data. |
 | 54 | [snmp_notifier](https://github.com/maxwo/snmp_notifier) | - | 75 | Dec 2026 | Webhook bridge that converts Prometheus Alertmanager alerts into SNMP traps. |
