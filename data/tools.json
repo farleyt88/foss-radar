@@ -1334,6 +1334,41 @@
     "last_checked": "2026-12-23"
   },
   {
+    "name": "netmcp",
+    "url": "https://github.com/giancarlo3g/netmcp",
+    "description": "MCP server that lets an AI agent query and configure multi-vendor routers through vendor-neutral tools for BGP, EVPN and interfaces. Nokia SR OS (system, interfaces, BGP, EVPN) and SR Linux (EVPN) are implemented over gNMI, alongside Arista, Juniper, Cisco NX-OS and NVIDIA Cumulus; inventory comes from a containerlab topology or a YAML file, with dry-run confirmation before changes.",
+    "category": "AI & MCP Tools",
+    "stars": 0,
+    "topics": [
+      "mcp",
+      "gnmi",
+      "netconf",
+      "nokia",
+      "sr-os",
+      "sr-linux",
+      "evpn",
+      "bgp",
+      "containerlab",
+      "network-automation"
+    ],
+    "updated": "2026-10-14",
+    "discovered": "2026-12-28",
+    "vendors": [
+      "Nokia"
+    ],
+    "verified_vendors": [
+      "Nokia"
+    ],
+    "vendor_evidence": {
+      "Nokia": "https://github.com/giancarlo3g/netmcp/blob/main/ARCHITECTURE.md"
+    },
+    "license": "Apache-2.0",
+    "fork": false,
+    "last_checked": "2026-12-28",
+    "vendor_verified": true,
+    "relevance_score": 70
+  },
+  {
     "name": "network-xray",
     "url": "https://github.com/rclab-dev/network-xray",
     "description": "Read-only live-state troubleshooting and visualization for containerlab and netlab labs. Explains BGP best-path decisions and OSPF state for FRR, Nokia SR Linux, and Cisco IOS-XE IOL devices, with topology and per-router deep-dive views.",

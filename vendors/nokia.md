@@ -1,6 +1,6 @@
 # Nokia
 
-Tools whose own repo or docs show support for Nokia gear. 80 so far, highest score first.
+Tools whose own repo or docs show support for Nokia gear. 81 so far, highest score first.
 
 [Back to the README](../README.md)
 
@@ -41,6 +41,7 @@ Tools whose own repo or docs show support for Nokia gear. 80 so far, highest sco
 | 71 | [Nokia SONiC Platform Support](https://github.com/nokia-steward/sonic-platform) | Telemetry & Monitoring | Nokia | 12 | Dec 2026 | Official Nokia SONiC platform monitoring implementation for Nokia data-center hardware, including platform health and... |
 | 71 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | NETCONF, YANG & gNMI | Nokia | 18 | Dec 2026 | Official Nokia repository of YANG models for configuration and management across Nokia products, using git submodules... |
 | 70 | [gNMI MCP Server (Nokia SR OS)](https://github.com/coolexer/gnmi-mcp-server) | AI & MCP Tools | Nokia | - | Sep 2026 | MCP server for managing Nokia SR OS devices via gNMI (gRPC) from Claude Desktop or any MCP-compatible AI client. |
+| 70 | [netmcp](https://github.com/giancarlo3g/netmcp) | AI & MCP Tools | Nokia | - | Oct 2026 | MCP server that lets an AI agent query and configure multi-vendor routers through vendor-neutral tools for BGP, EVPN... |
 | 70 | [network-xray](https://github.com/rclab-dev/network-xray) | Routing, TE & Planning | Nokia | 8 | Dec 2026 | Read-only live-state troubleshooting and visualization for containerlab and netlab labs. |
 | 70 | [nokia-yang-mcp](https://github.com/coolexer/nokia-yang-mcp) | AI & MCP Tools | Nokia | - | Sep 2026 | MIT-licensed Python MCP server and CLI backed by SQLite/FTS5 databases built from Nokia's published YANG browser data... |
 | 70 | [yangmap](https://github.com/FODYZ/yangmap) | AI & MCP Tools | Nokia | - | Oct 2026 | Offline CLI and MCP server that fetches vendor YANG bundles and searches or validates version-aware gNMI paths for... |

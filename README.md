@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->627<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->628<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -97,7 +97,7 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 | [Labs, Emulation & Testing](categories/labs-testing.md) | 48 | Containerlab and other emulators, simulators, traffic generators and test frameworks. |
 | [Timing & Sync](categories/timing-sync.md) | 9 | PTP, NTP and synchronization. |
 | [Utility & OT Protocols](categories/utility-ot.md) | 19 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
-| [AI & MCP Tools](categories/ai-mcp.md) | 25 | MCP servers and AI assistants aimed at network operations. |
+| [AI & MCP Tools](categories/ai-mcp.md) | 26 | MCP servers and AI assistants aimed at network operations. |
 | [Platform & Self-Hosted](categories/platform-self-hosted.md) | 9 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
 <!-- /radar:areas -->
 
@@ -108,7 +108,7 @@ These only include tools where the project itself shows support for the platform
 <!-- radar:vendors -->
 ### Nokia
 
-80 verified, top 10 shown. [Full page](vendors/nokia.md)
+81 verified, top 10 shown. [Full page](vendors/nokia.md)
 
 | Tool | Score | Area | What it does |
 |------|------:|------|--------------|
