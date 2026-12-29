@@ -1,6 +1,6 @@
 # Nokia
 
-Tools whose own repo or docs show support for Nokia gear. 81 so far, highest score first.
+Tools whose own repo or docs show support for Nokia gear. 82 so far, highest score first.
 
 [Back to the README](../README.md)
 
@@ -37,6 +37,7 @@ Tools whose own repo or docs show support for Nokia gear. 81 so far, highest sco
 | 72 | [netmgmt-client-py](https://github.com/yeeyee164/netmgmt-client-py) | NETCONF, YANG & gNMI | Nokia | 1 | Dec 2026 | Python gNMI and NETCONF client engine with CLI and YAML pipeline modes, libyang schema validation, streaming telemetry... |
 | 72 | [Nokia OpenConfig Ansible Collection](https://github.com/nokia-steward/openconfig-ansible-integration) | Automation & Config Management | Nokia | 2 | Dec 2026 | Official Nokia Ansible collection for vendor-agnostic OpenConfig gNMI automation. |
 | 72 | [SR Linux YANG Browser](https://github.com/srl-labs/yang-browser) | NETCONF, YANG & gNMI | Nokia | 18 | Feb 2026 | Web portal for browsing Nokia SR Linux YANG models. |
+| 72 | [srl-hud](https://github.com/andywhitaker/srl-hud) | NETCONF, YANG & gNMI | Nokia | 1 | Dec 2026 | On-box TUI wrapper for Nokia SR Linux sr_cli with a contextual HUD, click-to-inspect YANG X-Ray over the compiled SR... |
 | 71 | [Nokia OSSMediator](https://github.com/nokia-steward/OSSMediator) | Telemetry & Monitoring | Nokia | 12 | Dec 2026 | Go-based mediator that periodically collects Performance Management (PM) and Fault Management (FM) data from Nokia DAC... |
 | 71 | [Nokia SONiC Platform Support](https://github.com/nokia-steward/sonic-platform) | Telemetry & Monitoring | Nokia | 12 | Dec 2026 | Official Nokia SONiC platform monitoring implementation for Nokia data-center hardware, including platform health and... |
 | 71 | [Nokia YangModels](https://github.com/nokia-steward/YangModels) | NETCONF, YANG & gNMI | Nokia | 18 | Dec 2026 | Official Nokia repository of YANG models for configuration and management across Nokia products, using git submodules... |

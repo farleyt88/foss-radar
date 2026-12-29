@@ -1169,6 +1169,39 @@
     "last_checked": "2026-12-28"
   },
   {
+    "name": "srl-hud",
+    "url": "https://github.com/andywhitaker/srl-hud",
+    "description": "On-box TUI wrapper for Nokia SR Linux sr_cli with a contextual HUD, click-to-inspect YANG X-Ray over the compiled SR Linux schema, fuzzy YANG path search, and a live gNMI Subscribe telemetry dock for interfaces, BGP, OSPF, IS-IS, EVPN and VXLAN. Ships as a static binary or .deb for the switch or a containerlab node.",
+    "category": "NETCONF, YANG & gNMI",
+    "stars": 1,
+    "topics": [
+      "nokia",
+      "sr-linux",
+      "srlinux",
+      "gnmi",
+      "yang",
+      "telemetry",
+      "sr-cli",
+      "tui"
+    ],
+    "updated": "2026-12-02",
+    "discovered": "2026-12-29",
+    "vendors": [
+      "Nokia"
+    ],
+    "verified_vendors": [
+      "Nokia"
+    ],
+    "vendor_evidence": {
+      "Nokia": "https://github.com/andywhitaker/srl-hud#readme"
+    },
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2026-12-29",
+    "vendor_verified": true,
+    "relevance_score": 72
+  },
+  {
     "name": "Nokia OSSMediator",
     "url": "https://github.com/nokia-steward/OSSMediator",
     "description": "Go-based mediator that periodically collects Performance Management (PM) and Fault Management (FM) data from Nokia DAC (Digital Automation Cloud) APIs and forwards it to third-party NMS systems like OpenNMS or Elasticsearch/OpenSearch. Includes Grafana dashboards for PM/FM visualization.",
@@ -8722,6 +8755,33 @@
     "last_checked": "2026-12-28"
   },
   {
+    "name": "industrial-aiops-energy",
+    "url": "https://github.com/industrial-aiops/industrial-aiops-energy",
+    "description": "Read-only MCP server for substation and utility telemetry over IEC 60870-5-104, DNP3 and IEC 61850 MMS, with governed, audited tools for point values and quality and no control-direction writes. Energy edition of Industrial-AIOps; native protocol dependencies vary by platform.",
+    "category": "AI & MCP Tools",
+    "stars": 3,
+    "topics": [
+      "mcp",
+      "iec61850",
+      "iec60870",
+      "dnp3",
+      "substation",
+      "utility",
+      "ot",
+      "telemetry",
+      "scada"
+    ],
+    "updated": "2026-12-27",
+    "discovered": "2026-12-29",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2026-12-29",
+    "vendor_verified": false,
+    "relevance_score": 53
+  },
+  {
     "name": "Infrahub Optical Transport Demo",
     "url": "https://github.com/opsmill/infrahub-demo-otn",
     "description": "Infrahub reference implementation for modelling and automating an optical transport network down to fiber spans and wavelengths. Includes intent-driven wavelength provisioning, optical link budgets, OTN grooming, spectrum capacity analysis, fiber-cut impact reporting, diversity checks, and change-gated validation.",
@@ -10480,6 +10540,33 @@
     "license": "GPL-3.0",
     "fork": false,
     "last_checked": "2026-12-28"
+  },
+  {
+    "name": "py61850",
+    "url": "https://github.com/GuilhermeMarini/py61850",
+    "description": "Pure-Python IEC 61850 toolkit, standard library only: MMS (ISO 9506) client over a hand-built OSI stack to scan an IED data model, read values and transfer files, plus an SCL toolkit that reads .scd/.cid/.icd files and writes them back byte-for-byte where untouched. GOOSE and Sampled Values planned.",
+    "category": "Utility & OT Protocols",
+    "stars": 7,
+    "topics": [
+      "iec61850",
+      "mms",
+      "scl",
+      "goose",
+      "sampled-values",
+      "substation",
+      "scada",
+      "ied",
+      "python"
+    ],
+    "updated": "2026-12-26",
+    "discovered": "2026-12-29",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "AGPL-3.0",
+    "fork": false,
+    "last_checked": "2026-12-29",
+    "vendor_verified": false,
+    "relevance_score": 50
   },
   {
     "name": "pyATS MCP Server",

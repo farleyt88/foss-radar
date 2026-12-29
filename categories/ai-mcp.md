@@ -1,6 +1,6 @@
 # AI & MCP Tools
 
-MCP servers and AI assistants aimed at network operations. 26 tools, highest score first.
+MCP servers and AI assistants aimed at network operations. 27 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -16,6 +16,7 @@ MCP servers and AI assistants aimed at network operations. 26 tools, highest sco
 | 56 | [aiNOC](https://github.com/pdudotdev/aiNOC) | - | 14 | Aug 2026 | AI-powered network troubleshooting framework for multi-vendor, multi-protocol, multi-area enterprise networks. |
 | 56 | [gNMIBuddy](https://github.com/jillesca/gNMIBuddy) | - | 14 | Jul 2026 | Opinionated gNMI collector with a CLI and MCP server for LLM agents; pulls structured network data (routing, MPLS... |
 | 53 | [agentic-netops](https://github.com/mairp/agentic-netops) | - | 3 | Oct 2026 | Self-contained network automation lab where agents translate intent into Kubernetes resources that controllers... |
+| 53 | [industrial-aiops-energy](https://github.com/industrial-aiops/industrial-aiops-energy) | - | 3 | Dec 2026 | Read-only MCP server for substation and utility telemetry over IEC 60870-5-104, DNP3 and IEC 61850 MMS, with governed... |
 | 52 | [network-mcp-docker-suite](https://github.com/pamosima/network-mcp-docker-suite) | - | 63 | Dec 2026 | Docker-based MCP server suite for AI-driven network operations. |
 | 51 | [h-cli](https://github.com/h-network/h-cli) | - | 3 | Aug 2026 | AI-powered network infrastructure management CLI with SSH, NETCONF, NetBox, and EVE-NG integration. |
 | 50 | [NetworkOps Platform](https://github.com/E-Conners-Lab/NetworkOps_Platform) | - | 11 | Nov 2026 | AI-powered network automation platform using NetBox and Model Context Protocol (MCP). |

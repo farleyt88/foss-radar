@@ -1,6 +1,6 @@
 # Utility & OT Protocols
 
-Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 20 tools, highest score first.
+Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 21 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -21,6 +21,7 @@ Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 20 tool
 | 53 | [conduitscope](https://github.com/jkobierczynski/conduitscope) | - | 3 | Oct 2026 | Offline-first OT/ICS packet-capture auditing tool that decodes industrial and utility protocols, infers asset and... |
 | 52 | [iec61850_open_server](https://github.com/robidev/iec61850_open_server) | - | 141 | Mar 2026 | Open-source IEC 61850 IED/server implementation built on libiec61850. |
 | 50 | [Process Bus Multi Tool](https://github.com/Victor-Shapoval/Process-Bus-Multi-Tool) | - | - | Sep 2026 | IEC 61850 process-bus lab and compliance tool with Wireshark integration, PCAP analysis, GOOSE and Sampled Values... |
+| 50 | [py61850](https://github.com/GuilhermeMarini/py61850) | - | 7 | Dec 2026 | Pure-Python IEC 61850 toolkit, standard library only: MMS (ISO 9506) client over a hand-built OSI stack to scan an IED... |
 | 50 | [pyiec61850-ng](https://github.com/f0rw4rd/pyiec61850-ng) | - | 11 | Dec 2026 | Experimental next-generation Python bindings for libiec61850, packaged as a Python wheel. |
 | 48 | [ICS Incident Response Framework](https://github.com/ridpath/ics-incident-response-framework) | - | 17 | Nov 2025 | Open-source incident response automation for ICS/SCADA environments. |
 | 47 | [iec61850_open_gateway](https://github.com/robidev/iec61850_open_gateway) | - | 17 | May 2026 | Minimal Python gateway bridging IEC 61850 to IEC 60870-5-104. |
