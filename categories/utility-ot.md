@@ -1,6 +1,6 @@
 # Utility & OT Protocols
 
-Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 21 tools, highest score first.
+Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 22 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -9,6 +9,7 @@ Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 21 tool
 | 64 | [json-scada](https://github.com/riclolsen/json-scada) | - | 539 | Dec 2026 | Portable and scalable SCADA/IIoT gateway and observability platform with drivers for IEC 61850, IEC 60870-5-101/104... |
 | 64 | [lib60870](https://github.com/mz-automation/lib60870) | - | 616 | Aug 2026 | Open-source IEC 60870-5-101/104 protocol library in C. |
 | 64 | [rdb-tool](https://github.com/danyill/rdb-tool) | SEL | 17 | Nov 2020 | Python tool for manipulating Schweitzer Engineering Laboratories (SEL) relay database files (.RDB). |
+| 63 | [ProtoForge](https://github.com/suoten/ProtoForge) | - | 372 | Dec 2026 | Zero-hardware industrial protocol simulator and master for testing SCADA, HMI and gateways, covering IEC 60870-5-104... |
 | 61 | [libiec61850](https://github.com/mz-automation/libiec61850) | - | 1.3k | Dec 2026 | Open-source (GPLv3) C library implementing IEC 61850 client and server protocols including MMS, GOOSE, and Sampled... |
 | 61 | [openPDC](https://github.com/GridProtectionAlliance/openPDC) | - | 162 | Dec 2026 | Open-source phasor data concentrator for utility environments. |
 | 60 | [EMS Simulate](https://github.com/600888/ems_simulate) | - | 85 | Dec 2026 | Utility and substation protocol simulator with client/server support for IEC 61850 MMS, GOOSE, reports and files, IEC... |

@@ -1,6 +1,6 @@
 # NETCONF, YANG & gNMI
 
-Model-driven management: clients, libraries, YANG models and tooling. 82 tools, highest score first.
+Model-driven management: clients, libraries, YANG models and tooling. 83 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -33,6 +33,7 @@ Model-driven management: clients, libraries, YANG models and tooling. 82 tools, 
 | 61 | [nokia-netconf-yang-operations](https://github.com/karneliuk-com/nokia-netconf-yang-operations) | Nokia | 4 | Nov 2022 | Practical examples for operating Nokia SR OS routers via NETCONF/YANG. |
 | 61 | [OpenConfig gNOI](https://github.com/openconfig/gnoi) | - | 197 | Nov 2026 | OpenConfig gRPC Network Operations Interface implementation and definitions for operational tasks such as certificate... |
 | 60 | [Infix](https://github.com/kernelkit/infix) | - | 104 | Dec 2026 | Immutable, YANG-native Linux NOS that turns any ARM or x86 device (Raspberry Pi to enterprise switches) into a... |
+| 60 | [Muxus](https://github.com/FloSch62/muxus) | - | 93 | Dec 2026 | Cross-platform SSH workspace and SecureCRT/MobaXterm alternative with serial and Telnet consoles, multi-device command... |
 | 60 | [OpenConfig Public Models](https://github.com/openconfig/public) | - | 1k | Dec 2026 | Official vendor-neutral YANG model and documentation repository developed by network operators for programmatic network... |
 | 59 | [pyang](https://github.com/mbj4668/pyang) | - | 573 | Nov 2026 | YANG validator and converter. |
 | 58 | [gNSI](https://github.com/openconfig/gnsi) | - | 31 | Dec 2026 | gRPC Network Security Interface, OpenConfig specification for security infrastructure services on network devices. |

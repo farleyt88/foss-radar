@@ -2882,6 +2882,32 @@
     "last_checked": "2026-12-28"
   },
   {
+    "name": "ProtoForge",
+    "url": "https://github.com/suoten/ProtoForge",
+    "description": "Zero-hardware industrial protocol simulator and master for testing SCADA, HMI and gateways, covering IEC 60870-5-104, IEC 61850 MMS/SCL import, DNP3, Modbus, OPC UA, BACnet and MQTT, with device templates, fault injection, record and replay, and an MCP server.",
+    "category": "Utility & OT Protocols",
+    "stars": 372,
+    "topics": [
+      "dnp3",
+      "iec-104",
+      "iec61850",
+      "mcp-server",
+      "modbus-simulator",
+      "opcua-server",
+      "scada",
+      "substation"
+    ],
+    "updated": "2026-12-28",
+    "discovered": "2026-12-30",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2026-12-30",
+    "vendor_verified": false,
+    "relevance_score": 63
+  },
+  {
     "name": "pydantic-srlinux",
     "url": "https://github.com/srl-labs/pydantic-srlinux",
     "description": "Experimental Pydantic model library auto-generated from Nokia SR Linux YANG schemas. Provides strongly-typed Python classes for SR Linux config payloads (interfaces, ACL, BFD, BGP, network-instance, etc.). Pairs with pydantify for YANG-to-Pydantic code generation.",
@@ -3921,6 +3947,32 @@
     "license": "GPL-3.0",
     "fork": false,
     "last_checked": "2026-12-28"
+  },
+  {
+    "name": "Muxus",
+    "url": "https://github.com/FloSch62/muxus",
+    "description": "Cross-platform SSH workspace and SecureCRT/MobaXterm alternative with serial and Telnet consoles, multi-device command execution, and a NETCONF/gNMI/gNOI workbench for watching gNMI telemetry and editing NETCONF configuration beside a network device CLI. Containerlab labs appear in the sidebar.",
+    "category": "NETCONF, YANG & gNMI",
+    "stars": 93,
+    "topics": [
+      "containerlab",
+      "gnmi",
+      "netconf",
+      "network-automation",
+      "network-engineering",
+      "serial-port",
+      "ssh",
+      "ssh-client"
+    ],
+    "updated": "2026-12-29",
+    "discovered": "2026-12-30",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "Apache-2.0",
+    "fork": false,
+    "last_checked": "2026-12-30",
+    "vendor_verified": false,
+    "relevance_score": 60
   },
   {
     "name": "Netdisco",
@@ -5205,6 +5257,32 @@
     "fork": false,
     "last_checked": "2026-12-28",
     "staple": true
+  },
+  {
+    "name": "Rackpad",
+    "url": "https://github.com/Kobii-git/rackpad",
+    "description": "Self-hosted infrastructure inventory and operations app for labs and network rooms: racks, devices, ports, cables, IPAM, VLANs, discovery, SNMP monitoring, reports and topology visualization in one Docker container with SQLite.",
+    "category": "Inventory & Source of Truth",
+    "stars": 485,
+    "topics": [
+      "dcim",
+      "docker",
+      "inventory",
+      "ipam",
+      "network-monitoring",
+      "self-hosted",
+      "snmp",
+      "topology"
+    ],
+    "updated": "2026-12-29",
+    "discovered": "2026-12-30",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2026-12-30",
+    "vendor_verified": false,
+    "relevance_score": 58
   },
   {
     "name": "Retina",

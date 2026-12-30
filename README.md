@@ -2,7 +2,7 @@
 
 Open source tools for running a utility telecom transport network, ranked for the gear I work with: Nokia (SR OS, SR Linux, NSP), Ciena SAOS, Ribbon, Aviat microwave and SEL ICON.
 
-It tracks <!-- radar:count -->633<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
+It tracks <!-- radar:count -->636<!-- /radar:count --> tools right now. Stars, last push dates and archive status are refreshed from GitHub every week.
 
 ## Why I keep this
 
@@ -86,17 +86,17 @@ The top 25 leans toward vendor-specific tools, so the big general-purpose projec
 <!-- radar:areas -->
 | Area | Tools | Covers |
 |------|------:|--------|
-| [NETCONF, YANG & gNMI](categories/netconf-yang-gnmi.md) | 82 | Model-driven management: clients, libraries, YANG models and tooling. |
+| [NETCONF, YANG & gNMI](categories/netconf-yang-gnmi.md) | 83 | Model-driven management: clients, libraries, YANG models and tooling. |
 | [Telemetry & Monitoring](categories/telemetry-monitoring.md) | 144 | Collectors, exporters, time-series storage, flow and dashboards. |
 | [Logs, Alarms & Events](categories/logs-alarms-events.md) | 15 | Syslog, SNMP traps, alarm handling, event correlation and alert routing. |
 | [Automation & Config Management](categories/automation.md) | 160 | Frameworks, device drivers and SDKs for pushing and pulling config. |
 | [Config Backup & Analysis](categories/config-backup-analysis.md) | 13 | Config backup, parsing, diffing, compliance and network modeling. |
-| [Inventory & Source of Truth](categories/inventory-source-of-truth.md) | 38 | NetBox and friends, IPAM, CMDB and circuit/asset tracking. |
+| [Inventory & Source of Truth](categories/inventory-source-of-truth.md) | 39 | NetBox and friends, IPAM, CMDB and circuit/asset tracking. |
 | [Topology & Diagrams](categories/topology-diagrams.md) | 28 | Topology discovery, network maps, weathermaps and diagram tools. |
 | [Routing, TE & Planning](categories/routing-te-planning.md) | 38 | Routing stacks, BGP and PCE tooling, RPKI, looking glasses and optical planning. |
 | [Labs, Emulation & Testing](categories/labs-testing.md) | 48 | Containerlab and other emulators, simulators, traffic generators and test frameworks. |
 | [Timing & Sync](categories/timing-sync.md) | 10 | PTP, NTP and synchronization. |
-| [Utility & OT Protocols](categories/utility-ot.md) | 21 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
+| [Utility & OT Protocols](categories/utility-ot.md) | 22 | Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. |
 | [AI & MCP Tools](categories/ai-mcp.md) | 27 | MCP servers and AI assistants aimed at network operations. |
 | [Platform & Self-Hosted](categories/platform-self-hosted.md) | 9 | General infrastructure the rest runs on: databases, containers, CI and self-hosted apps. |
 <!-- /radar:areas -->

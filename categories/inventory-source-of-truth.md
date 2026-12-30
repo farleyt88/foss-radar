@@ -1,6 +1,6 @@
 # Inventory & Source of Truth
 
-NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest score first.
+NetBox and friends, IPAM, CMDB and circuit/asset tracking. 39 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -11,6 +11,7 @@ NetBox and friends, IPAM, CMDB and circuit/asset tracking. 38 tools, highest sco
 | 61 | [Nautobot](https://github.com/nautobot/nautobot) | - | 1.7k | Dec 2026 | Network automation platform built on NetBox. |
 | 60 | [Netdisco](https://github.com/netdisco/netdisco) | - | 967 | Dec 2026 | Web-based network management tool. |
 | 58 | [HybridOps Core](https://github.com/hybridops-tech/hybridops-core) | - | 372 | Dec 2026 | Contract-driven automation platform for hybrid infrastructure across Proxmox, Hetzner, GCP, AWS, Azure and local. |
+| 58 | [Rackpad](https://github.com/Kobii-git/rackpad) | - | 485 | Dec 2026 | Self-hosted infrastructure inventory and operations app for labs and network rooms: racks, devices, ports, cables... |
 | 57 | [nautobot-app-circuit-maintenance](https://github.com/nautobot/nautobot-app-circuit-maintenance) | - | 30 | Dec 2026 | Nautobot plugin for tracking circuit maintenance windows from ISP/carrier notification emails (Zayo, Verizon, Lumen... |
 | 57 | [NetBox FMS](https://github.com/jsenecal/netbox-fms) | - | 28 | Dec 2026 | NetBox fiber management plugin for cable construction, strand and splice planning, analyzed fiber paths, circuit... |
 | 57 | [netbox-wdm](https://github.com/jsenecal/netbox-wdm) | - | 19 | Dec 2026 | NetBox plugin for ITU DWDM/CWDM channel plans, ROADM editing, modular WDM chassis, wavelength services, and end-to-end... |
