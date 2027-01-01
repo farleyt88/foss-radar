@@ -7748,6 +7748,32 @@
     "last_checked": "2026-12-28"
   },
   {
+    "name": "clabgen",
+    "url": "https://github.com/ripnet/clabgen",
+    "description": "Packet generator and protocol emulator node for containerlab labs: BGP, IS-IS and OSPF neighbors with networks behind them, CFM MEPs, and traffic flows measuring loss and outages, driven from web UI, CLI, API, YAML scenarios or pytest. Interop verified against Nokia SR-SIM.",
+    "category": "Labs, Emulation & Testing",
+    "stars": 6,
+    "topics": [
+      "clab",
+      "containerlab",
+      "traffic-generator",
+      "bgp",
+      "isis",
+      "cfm"
+    ],
+    "updated": "2026-12-28",
+    "discovered": "2027-01-01",
+    "vendors": [
+      "Nokia"
+    ],
+    "verified_vendors": [],
+    "license": "BSD-3-Clause",
+    "fork": false,
+    "last_checked": "2027-01-01",
+    "vendor_verified": false,
+    "relevance_score": 54
+  },
+  {
     "name": "containerlab-app",
     "url": "https://github.com/srl-labs/containerlab-app",
     "description": "Graphical containerlab application delivered as a containerized web app or Electron desktop app. Connects to clab-api-server to authenticate, list topologies, deploy/destroy labs, stream events, and open interactive sessions.",
@@ -8915,6 +8941,31 @@
     "license": "Apache-2.0",
     "fork": false,
     "last_checked": "2026-12-28"
+  },
+  {
+    "name": "NetworkTime",
+    "url": "https://github.com/thiagodefreitas/NetworkTime",
+    "description": "NTP/PTP analysis toolkit (ntpstats) computing Allan deviation, TDEV, MTIE and telecom time error (max|TE|, cTE, dTE) from chrony, ntpd, ntpd-rs and linuxptp logs and NTP/PTP packet captures, with a ground-truth simulator for boundary-clock chains.",
+    "category": "Timing & Sync",
+    "stars": 4,
+    "topics": [
+      "ptp",
+      "ntp",
+      "ieee1588",
+      "linuxptp",
+      "mtie",
+      "tdev",
+      "timing"
+    ],
+    "updated": "2026-12-29",
+    "discovered": "2027-01-01",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2027-01-01",
+    "vendor_verified": false,
+    "relevance_score": 53
   },
   {
     "name": "nfdump",

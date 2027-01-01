@@ -1,6 +1,6 @@
 # Labs, Emulation & Testing
 
-Containerlab and other emulators, simulators, traffic generators and test frameworks. 48 tools, highest score first.
+Containerlab and other emulators, simulators, traffic generators and test frameworks. 49 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -29,6 +29,7 @@ Containerlab and other emulators, simulators, traffic generators and test framew
 | 56 | [SR Linux ELK Lab](https://github.com/srl-labs/srl-elk-lab) | Nokia | 6 | Jul 2025 | Containerlab-based reference lab for integrating Nokia SR Linux with the ELK stack. |
 | 55 | [Netreplica Graphite](https://github.com/netreplica/graphite) | - | 91 | Dec 2026 | Interactive network topology visualization for NetBox, Containerlab, and Netlab. |
 | 55 | [sros-peering](https://github.com/sajusal/sros-peering) | Nokia | 25 | Jan 2024 | Practical Nokia SR OS peering configuration guide and lab repo with MD-CLI examples for 7750 routers, useful for... |
+| 54 | [clabgen](https://github.com/ripnet/clabgen) | - | 6 | Dec 2026 | Packet generator and protocol emulator node for containerlab labs: BGP, IS-IS and OSPF neighbors with networks behind... |
 | 54 | [containerlab-app](https://github.com/srl-labs/containerlab-app) | - | 57 | Dec 2026 | Graphical containerlab application delivered as a containerized web app or Electron desktop app. |
 | 54 | [Edgeshark](https://github.com/siemens/edgeshark) | - | 596 | Dec 2026 | Discover and capture container network traffic from desktop Wireshark with a single click. |
 | 54 | [Network-Automation-and-Observability](https://github.com/martimy/Network-Automation-and-Observability) | Nokia | 1 | Nov 2025 | Multi-vendor lab that demonstrates unified automation and observability across Nokia SR Linux and NVIDIA Cumulus Linux... |

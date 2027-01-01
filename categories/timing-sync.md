@@ -1,6 +1,6 @@
 # Timing & Sync
 
-PTP, NTP and synchronization. 10 tools, highest score first.
+PTP, NTP and synchronization. 11 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -15,4 +15,5 @@ PTP, NTP and synchronization. 10 tools, highest score first.
 | 55 | [libptpmgmt](https://github.com/erezgeva/libptpmgmt) | - | 27 | Dec 2026 | Library and tools for communicating with linuxptp using IEEE 1588 management messages. |
 | 55 | [NTPsec](https://github.com/ntpsec/ntpsec) | - | 289 | Dec 2026 | Security-focused refactor of the classic NTP suite. |
 | 54 | [SatPulse](https://github.com/jclark/satpulse) | - | 77 | Dec 2026 | Software suite for using a GPS/GNSS receiver on Linux, macOS or Windows. |
+| 53 | [NetworkTime](https://github.com/thiagodefreitas/NetworkTime) | - | 4 | Dec 2026 | NTP/PTP analysis toolkit (ntpstats) computing Allan deviation, TDEV, MTIE and telecom time error (max/TE/, cTE, dTE)... |
 | 50 | [ptp_message_count](https://github.com/nick-prater/ptp_message_count) | - | - | Nov 2026 | Go CLI that monitors and summarizes PTP traffic on an IP network. |

@@ -119,6 +119,7 @@ These mention Nokia, but I haven't found proof of support in the project itself 
 | 55 | [Containerz (gNOI)](https://github.com/openconfig/containerz) | NETCONF, YANG & gNMI | - | 7 | Nov 2026 | OpenConfig reference implementation for the gNOI Containerz service, enables deploying, starting, stopping, listing... |
 | 55 | [Netreplica Graphite](https://github.com/netreplica/graphite) | Labs, Emulation & Testing | - | 91 | Dec 2026 | Interactive network topology visualization for NetBox, Containerlab, and Netlab. |
 | 54 | [clab-io-draw](https://github.com/srl-labs/clab-io-draw) | Topology & Diagrams | - | 67 | Aug 2026 | Bi-directional conversion between Containerlab YAML files and Draw.io diagrams. |
+| 54 | [clabgen](https://github.com/ripnet/clabgen) | Labs, Emulation & Testing | - | 6 | Dec 2026 | Packet generator and protocol emulator node for containerlab labs: BGP, IS-IS and OSPF neighbors with networks behind... |
 | 54 | [Ondatra](https://github.com/openconfig/ondatra) | NETCONF, YANG & gNMI | - | 72 | Dec 2026 | Open Network Device Automated Test Runner and API by OpenConfig. |
 | 54 | [ttp_templates](https://github.com/dmulyalin/ttp_templates) | Automation & Config Management | - | 72 | Dec 2026 | Community library of TTP (Template Text Parser) templates for parsing network device CLI output into structured data. |
 | 53 | [clab-api-server](https://github.com/srl-labs/clab-api-server) | Labs, Emulation & Testing | - | 32 | Dec 2026 | RESTful API server for Containerlab. |
