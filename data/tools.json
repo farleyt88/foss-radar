@@ -10341,6 +10341,33 @@
     "last_checked": "2026-12-28"
   },
   {
+    "name": "go-iec61850",
+    "url": "https://github.com/otfabric/go-iec61850",
+    "description": "Pure-Go IEC 61850 stack with no cgo: MMS client and server, GOOSE and Sampled Values publishers and subscribers, SCL parsing and validation, report control blocks, IED controls and raw Ethernet, with IEC 61850 semantics as first-class Go types.",
+    "category": "Utility & OT Protocols",
+    "stars": 10,
+    "topics": [
+      "iec61850",
+      "mms",
+      "goose",
+      "sampled-values",
+      "scl",
+      "substation-automation",
+      "scada",
+      "ied",
+      "golang"
+    ],
+    "updated": "2027-01-01",
+    "discovered": "2027-01-02",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "MIT",
+    "fork": false,
+    "last_checked": "2027-01-02",
+    "vendor_verified": false,
+    "relevance_score": 50
+  },
+  {
     "name": "IPFIXcol2",
     "url": "https://github.com/CESNET/ipfixcol2",
     "description": "High-performance, modular NetFlow v5/v9 and IPFIX collector from CESNET. Plugin-based architecture with enterprise-focused flow ingestion, storage, and export pipelines for carrier and transport monitoring use cases.",
@@ -11071,6 +11098,30 @@
     "verified_vendors": [],
     "fork": false,
     "last_checked": "2026-12-28"
+  },
+  {
+    "name": "netlab-ui",
+    "url": "https://github.com/Muddyblack/netlab-ui",
+    "description": "Web GUI and visual topology editor for ipspace netlab: build, edit and deploy network labs with containerlab and libvirt, published on PyPI, GHCR and the VS Code Marketplace.",
+    "category": "Labs, Emulation & Testing",
+    "stars": 6,
+    "topics": [
+      "netlab",
+      "containerlab",
+      "libvirt",
+      "topology-editor",
+      "network-labs",
+      "network-automation"
+    ],
+    "updated": "2027-01-01",
+    "discovered": "2027-01-02",
+    "vendors": [],
+    "verified_vendors": [],
+    "license": "Apache-2.0",
+    "fork": false,
+    "last_checked": "2027-01-02",
+    "vendor_verified": false,
+    "relevance_score": 49
   },
   {
     "name": "netpalm",

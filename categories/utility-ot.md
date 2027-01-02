@@ -1,6 +1,6 @@
 # Utility & OT Protocols
 
-Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 22 tools, highest score first.
+Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 23 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -21,6 +21,7 @@ Substation and SCADA protocols: IEC 61850, DNP3, IEC 60870, SEL tooling. 22 tool
 | 54 | [iec61850-kit](https://github.com/hupe1980/iec61850-kit) | - | 6 | Dec 2026 | Rust library for IEC 61850. |
 | 53 | [conduitscope](https://github.com/jkobierczynski/conduitscope) | - | 3 | Oct 2026 | Offline-first OT/ICS packet-capture auditing tool that decodes industrial and utility protocols, infers asset and... |
 | 52 | [iec61850_open_server](https://github.com/robidev/iec61850_open_server) | - | 141 | Mar 2026 | Open-source IEC 61850 IED/server implementation built on libiec61850. |
+| 50 | [go-iec61850](https://github.com/otfabric/go-iec61850) | - | 10 | Jan 2027 | Pure-Go IEC 61850 stack with no cgo: MMS client and server, GOOSE and Sampled Values publishers and subscribers, SCL... |
 | 50 | [Process Bus Multi Tool](https://github.com/Victor-Shapoval/Process-Bus-Multi-Tool) | - | - | Sep 2026 | IEC 61850 process-bus lab and compliance tool with Wireshark integration, PCAP analysis, GOOSE and Sampled Values... |
 | 50 | [py61850](https://github.com/GuilhermeMarini/py61850) | - | 7 | Dec 2026 | Pure-Python IEC 61850 toolkit, standard library only: MMS (ISO 9506) client over a hand-built OSI stack to scan an IED... |
 | 50 | [pyiec61850-ng](https://github.com/f0rw4rd/pyiec61850-ng) | - | 11 | Dec 2026 | Experimental next-generation Python bindings for libiec61850, packaged as a Python wheel. |

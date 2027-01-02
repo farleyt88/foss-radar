@@ -1,6 +1,6 @@
 # Labs, Emulation & Testing
 
-Containerlab and other emulators, simulators, traffic generators and test frameworks. 49 tools, highest score first.
+Containerlab and other emulators, simulators, traffic generators and test frameworks. 50 tools, highest score first.
 
 [Back to the README](../README.md) · [Full catalog](../CATALOG.md)
 
@@ -42,6 +42,7 @@ Containerlab and other emulators, simulators, traffic generators and test framew
 | 52 | [SR Linux Controller](https://github.com/srl-labs/srl-controller) | - | 19 | Oct 2026 | Kubernetes controller for managing Nokia SR Linux nodes in KNE (Kubernetes Network Emulation) topologies. |
 | 52 | [TopoViewer](https://github.com/asadarafat/topoViewer) | - | 25 | Dec 2026 | Network topology visualization tool that converts Containerlab topology data into interactive Cytoscape.js graphs. |
 | 50 | [GNS3](https://github.com/GNS3/gns3-server) | - | 1.1k | Dec 2026 | Graphical Network Simulator-3. |
+| 49 | [netlab-ui](https://github.com/Muddyblack/netlab-ui) | - | 6 | Jan 2027 | Web GUI and visual topology editor for ipspace netlab: build, edit and deploy network labs with containerlab and... |
 | 46 | [NUTS](https://github.com/network-unit-testing-system/nuts) | - | 180 | Aug 2026 | Network Unit Testing System - Pytest plugin for writing network tests with YAML. |
 | 46 | [snmpsim](https://github.com/etingof/snmpsim) | - | 461 | Jul 2023 | SNMP simulator for recording and replaying SNMP agents. |
 | 45 | [snappi](https://github.com/open-traffic-generator/snappi) | - | 93 | Dec 2026 | Open Traffic Generator SDK for Python and Go. |
